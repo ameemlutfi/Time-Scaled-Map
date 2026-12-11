@@ -1,0 +1,724 @@
+{
+ "version": "v1 (pre-calibration)",
+ "sea_speed": {
+  "fair": 120.0,
+  "reach": 85.0,
+  "working": 60.0,
+  "coastal": 60.0
+ },
+ "handling_days": 1.0,
+ "access_scale": 1.0,
+ "land": {
+  "plains": [
+   28.0,
+   1.25
+  ],
+  "hill": [
+   22.0,
+   1.35
+  ],
+  "mountain": [
+   16.0,
+   1.5
+  ],
+  "desert": [
+   24.0,
+   1.3
+  ],
+  "river_flat": [
+   30.0,
+   1.3
+  ]
+ },
+ "chain_scale": 1.0,
+ "river": {
+  "indus_down": 36.0,
+  "indus_up": 26.0,
+  "ganges_down": 36.0,
+  "ganges_up_factor": 3.0,
+  "scale": 1.0
+ },
+ "attested_river": {
+  "PAT-RAJ": [
+   6,
+   "TAVTL"
+  ],
+  "PAT-HUG": [
+   5.5,
+   "ANJ2010"
+  ],
+  "RAJ-DHK": [
+   7,
+   "TAVTL"
+  ],
+  "LHR-MUL": [
+   11,
+   "ANJ2010"
+  ]
+ },
+ "ferry_days": {
+  "BAB-HRM": 1.0,
+  "JAF-NAG": 2.0
+ },
+ "monsoon": {
+  "start": [
+   6,
+   15
+  ],
+  "end": [
+   9,
+   30
+  ],
+  "penalty": 1.5
+ },
+ "winter_slow_pairs": [
+  [
+   "KDH",
+   "KBL"
+  ],
+  [
+   "KBL",
+   "PSH"
+  ]
+ ],
+ "winter_penalty": 1.3,
+ "seasonal_closures_land": [
+  [
+   "LHR",
+   "SXR",
+   12,
+   1,
+   3,
+   31
+  ]
+ ],
+ "closures": {
+  "GJ": {
+   "dep": [
+    [
+     5,
+     10,
+     8,
+     15
+    ]
+   ],
+   "arr": [
+    [
+     5,
+     10,
+     8,
+     15
+    ]
+   ],
+   "source": "BAR1584;GUJ2024"
+  },
+  "SI": {
+   "dep": [
+    [
+     5,
+     10,
+     8,
+     15
+    ]
+   ],
+   "arr": [
+    [
+     5,
+     10,
+     8,
+     15
+    ]
+   ],
+   "source": "BAR1584;GUJ2024"
+  },
+  "KK": {
+   "dep": [
+    [
+     5,
+     15,
+     8,
+     10
+    ]
+   ],
+   "arr": [
+    [
+     5,
+     15,
+     8,
+     10
+    ]
+   ],
+   "source": "BAR1584"
+  },
+  "ML": {
+   "dep": [
+    [
+     5,
+     15,
+     8,
+     10
+    ]
+   ],
+   "arr": [
+    [
+     5,
+     15,
+     8,
+     10
+    ]
+   ],
+   "source": "BAR1584"
+  },
+  "CO": {
+   "dep": [
+    [
+     10,
+     15,
+     12,
+     10
+    ]
+   ],
+   "arr": [
+    [
+     10,
+     15,
+     12,
+     10
+    ]
+   ],
+   "source": "CTP;MODEL"
+  }
+ },
+ "rules": {
+  "R13 same coast": {
+   "windows": [
+    [
+     1,
+     1,
+     12,
+     31,
+     "fair"
+    ]
+   ],
+   "source": "MODEL"
+  },
+  "R13c same coast": {
+   "windows": [
+    [
+     1,
+     1,
+     12,
+     31,
+     "coastal"
+    ]
+   ],
+   "source": "MODEL"
+  },
+  "R12 short coastal": {
+   "windows": [
+    [
+     1,
+     1,
+     12,
+     31,
+     "coastal"
+    ]
+   ],
+   "source": "MODEL"
+  },
+  "R12 around Comorin": {
+   "windows": [
+    [
+     1,
+     1,
+     12,
+     31,
+     "working"
+    ]
+   ],
+   "source": "MODEL"
+  },
+  "R01 India to Gulf": {
+   "windows": [
+    [
+     10,
+     1,
+     2,
+     28,
+     "fair"
+    ]
+   ],
+   "source": "TAV1676"
+  },
+  "R02 Gulf to India": {
+   "windows": [
+    [
+     3,
+     1,
+     4,
+     25,
+     "fair"
+    ],
+    [
+     9,
+     1,
+     2,
+     28,
+     "working"
+    ]
+   ],
+   "source": "TAV1676;BAR1584;GUJ2024;BEA2019"
+  },
+  "R03 India to Red Sea/Aden": {
+   "windows": [
+    [
+     8,
+     25,
+     2,
+     15,
+     "fair"
+    ]
+   ],
+   "source": "BAR1584;BEA2019"
+  },
+  "R04 Red Sea/Aden to India": {
+   "windows": [
+    [
+     3,
+     1,
+     4,
+     20,
+     "fair"
+    ],
+    [
+     7,
+     20,
+     9,
+     10,
+     "fair"
+    ]
+   ],
+   "source": "BEA2019;BAR1584"
+  },
+  "R05a Gulf to Arabia": {
+   "windows": [
+    [
+     11,
+     1,
+     3,
+     15,
+     "fair"
+    ]
+   ],
+   "source": "BAR1584;MODEL"
+  },
+  "R05b Arabia to Gulf": {
+   "windows": [
+    [
+     4,
+     1,
+     5,
+     20,
+     "working"
+    ],
+    [
+     8,
+     15,
+     10,
+     15,
+     "working"
+    ]
+   ],
+   "source": "MODEL"
+  },
+  "R06a India/Gulf to East Africa": {
+   "windows": [
+    [
+     11,
+     1,
+     2,
+     28,
+     "fair"
+    ]
+   ],
+   "source": "BAR1584"
+  },
+  "R06b East Africa to India/Gulf": {
+   "windows": [
+    [
+     3,
+     25,
+     5,
+     5,
+     "fair"
+    ],
+    [
+     8,
+     1,
+     9,
+     15,
+     "fair"
+    ]
+   ],
+   "source": "BAR1584;MODEL"
+  },
+  "R06c Arabia to East Africa": {
+   "windows": [
+    [
+     10,
+     15,
+     3,
+     31,
+     "fair"
+    ]
+   ],
+   "source": "MODEL"
+  },
+  "R06d East Africa to Arabia": {
+   "windows": [
+    [
+     4,
+     1,
+     9,
+     30,
+     "fair"
+    ]
+   ],
+   "source": "MODEL"
+  },
+  "R15a into the Red Sea": {
+   "windows": [
+    [
+     10,
+     1,
+     5,
+     15,
+     "working"
+    ]
+   ],
+   "source": "MODEL"
+  },
+  "R15b out of the Red Sea": {
+   "windows": [
+    [
+     1,
+     1,
+     12,
+     31,
+     "fair"
+    ]
+   ],
+   "source": "MODEL"
+  },
+  "R07 west to Bay/Straits": {
+   "windows": [
+    [
+     3,
+     20,
+     5,
+     5,
+     "fair"
+    ],
+    [
+     8,
+     8,
+     9,
+     30,
+     "fair"
+    ]
+   ],
+   "source": "BEA2019;BAR1584"
+  },
+  "R08 Bay/Straits to west": {
+   "windows": [
+    [
+     12,
+     1,
+     3,
+     1,
+     "reach"
+    ],
+    [
+     9,
+     1,
+     9,
+     25,
+     "reach"
+    ]
+   ],
+   "source": "BAR1584"
+  },
+  "R09 Bay west to east": {
+   "windows": [
+    [
+     1,
+     15,
+     2,
+     15,
+     "fair"
+    ],
+    [
+     4,
+     1,
+     9,
+     20,
+     "fair"
+    ]
+   ],
+   "source": "CTP;VGL2008;PRA"
+  },
+  "R10 Bay east to west": {
+   "windows": [
+    [
+     11,
+     15,
+     3,
+     22,
+     "fair"
+    ]
+   ],
+   "source": "VGL2008;CTP;PRA"
+  },
+  "R11a Bengal to Coromandel": {
+   "windows": [
+    [
+     10,
+     15,
+     3,
+     31,
+     "fair"
+    ]
+   ],
+   "source": "MODEL"
+  },
+  "R11b Coromandel to Bengal": {
+   "windows": [
+    [
+     3,
+     1,
+     9,
+     30,
+     "fair"
+    ]
+   ],
+   "source": "MODEL"
+  }
+ },
+ "profiles": {
+  "merchant": {
+   "land": 1.0,
+   "source": "base profile: merchant with caravans or on merchant ships"
+  }
+ },
+ "param_sources": {
+  "sea_speed.fair": "MODEL; calibrated against TAV1676, BAR1584, PRA",
+  "sea_speed.reach": "MODEL; calibrated against BAR1584",
+  "sea_speed.working": "MODEL; calibrated against TAV1676",
+  "sea_speed.coastal": "MODEL",
+  "handling_days": "MODEL",
+  "access_scale": "MODEL",
+  "land.plains": "MODEL; Agra-Surat 35-40 d (TAV1676) implies c. 29 km/day",
+  "land.hill": "MODEL",
+  "land.mountain": "MODEL",
+  "land.desert": "MODEL",
+  "land.river_flat": "MODEL",
+  "river.indus_down": "ANJ2010 (Bomford 1639 Lahore-Multan 11 d)",
+  "river.indus_up": "ANJ2010 (Hamilton: Thatta-Lahore 6-7 weeks)",
+  "river.ganges_down": "MODEL (set equal to Indus downstream)",
+  "river.ganges_up_factor": "ANJ2010 (Portuguese frigates c.3x; Mundy c.5x)",
+  "river.scale": "MODEL",
+  "chain_scale": "attested chains used as given",
+  "monsoon.penalty": "TAV1676 (rains 3-4 months; rivers unfordable 6 weeks-2 months); MODEL"
+ },
+ "calibration_checks": [
+  [
+   "SUR",
+   "HRM",
+   [
+    12,
+    15
+   ],
+   "15-20",
+   "TAV1676",
+   "NE monsoon"
+  ],
+  [
+   "HRM",
+   "SUR",
+   [
+    3,
+    15
+   ],
+   "14-15",
+   "TAV1676",
+   "March/early April, wind astern"
+  ],
+  [
+   "HRM",
+   "SUR",
+   [
+    1,
+    15
+   ],
+   "30-35",
+   "TAV1676",
+   "Nov-Feb, merchants plan 30-35 days"
+  ],
+  [
+   "BAB",
+   "SUR",
+   [
+    3,
+    20
+   ],
+   "<=21",
+   "GUJ2024",
+   "leaving at Navroz"
+  ],
+  [
+   "GOA",
+   "MLK",
+   [
+    9,
+    20
+   ],
+   "c.35-45",
+   "BAR1584",
+   "dep 15-30 Sep, arr end Oct"
+  ],
+  [
+   "GOA",
+   "MLK",
+   [
+    5,
+    5
+   ],
+   "c.41",
+   "BAR1584",
+   "dep c.5 May, arr c.15 Jun"
+  ],
+  [
+   "MLK",
+   "GOA",
+   [
+    2,
+    10
+   ],
+   "c.48",
+   "BAR1584",
+   "dep c.10 Feb, arr end Mar"
+  ],
+  [
+   "MLK",
+   "GOA",
+   [
+    9,
+    10
+   ],
+   "c.50",
+   "BAR1584",
+   "dep c.10 Sep, arr end Oct"
+  ],
+  [
+   "SYR",
+   "GOA",
+   [
+    1,
+    20
+   ],
+   "c.60-75",
+   "BAR1584",
+   "Pegu dep 15-25 Jan, arr c.25 Mar-early Apr"
+  ],
+  [
+   "MSP",
+   "SYR",
+   [
+    9,
+    10
+   ],
+   "14-21",
+   "PRA;VGL2008",
+   "Bay crossing, best 10 Sep"
+  ],
+  [
+   "SYR",
+   "MSP",
+   [
+    12,
+    12
+   ],
+   "14-21",
+   "PRA;VGL2008",
+   "Pegu-Coromandel 6-18 Dec"
+  ],
+  [
+   "AGR",
+   "SUR",
+   [
+    12,
+    1
+   ],
+   "35-40",
+   "TAV1676;ANJ2010",
+   "Withington 37, Mundy 47"
+  ],
+  [
+   "AGR",
+   "PAT",
+   [
+    11,
+    25
+   ],
+   "25 (Tavernier 1665); normal 30-35",
+   "TAVTL;ANJ2010",
+   ""
+  ],
+  [
+   "AGR",
+   "LHR",
+   [
+    11,
+    15
+   ],
+   "20-22",
+   "ANJ2010",
+   ""
+  ],
+  [
+   "BAB",
+   "ISF",
+   [
+    1,
+    15
+   ],
+   "c.24 (stage sum)",
+   "POSO",
+   ""
+  ],
+  [
+   "LHR",
+   "THA",
+   [
+    11,
+    15
+   ],
+   "18 (Hamilton) - 40 (Finch) by boat",
+   "ANJ2010",
+   ""
+  ],
+  [
+   "SUR",
+   "GOL",
+   [
+    1,
+    19
+   ],
+   "27",
+   "TAV1676",
+   "Tavernier left Surat 19 Jan 1645"
+  ]
+ ],
+ "monsoon_applies_to_rivers": true,
+ "through_sailing": false
+}

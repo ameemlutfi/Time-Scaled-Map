@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indian Ocean time map</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a research instrument for historians, exact and quiet
+   IDEA a pilot's chart redrawn so that distance means days under sail or on the road, once per monsoon
+   PICTURE the rubber-sheet map fills the screen, morphing between geography and time and between perspectives
+   COLOUR pale sea field to every edge, ink coast, prussian for days and faster, carmine for slower and fit failure
+   TYPE Literata for the name and figures, Source Sans 3 for controls
+   LAYOUT laptop: map full screen, name top left, journeys panel right, controls along the bottom; phone: map, controls, panel on demand */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e8e4dc);--mute:light-dark(#5b6170,#9aa1ad);--sea:light-dark(#dcecf1,#11303c);--coast:light-dark(#3b3226,#e6dcc8);--grat:light-dark(#b5d1da,#22495a);--line:light-dark(#e3e6ea,#262c35);--red:light-dark(#c1121f,#ff5a5f);--blue:light-dark(#0b4f8a,#6fb0ee);--card:light-dark(#fffffff0,#161b22f0);--mtn:light-dark(#cdb89c,#5e4c39);--sand:light-dark(#efdcaa,#5b4c2b);--river:light-dark(#3f8fc0,#5aa9d6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%}
+body{background:var(--sea);color:var(--ink);font:15px/1.45 "Source Sans 3",system-ui,sans-serif;overflow:hidden}
+#fig{position:fixed;inset:0;touch-action:manipulation}
+#fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:600 12px "Source Sans 3",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--sea);stroke-width:4px;pointer-events:none}
+svg text.r{font-weight:400;fill:var(--mute)}
+.card{position:absolute;background:var(--card);border:1px solid var(--line);border-radius:6px;box-shadow:0 1px 6px #0001}
+#head{left:12px;top:12px;padding:9px 12px;max-width:min(420px,calc(100% - 24px))}
+#head h1{font:600 20px/1.15 Literata,Georgia,serif;letter-spacing:-.01em;margin:0}
+#head p{margin:2px 0 6px;color:var(--mute);font-size:13px}
+#head a{color:var(--blue);font-weight:600;font-size:14px}
+#legend{font-size:12.5px;display:flex;gap:4px 8px;flex-wrap:wrap;align-items:center;margin-top:6px}
+.sw{display:inline-block;width:13px;height:9px;border-radius:2px;vertical-align:middle;margin-right:3px}
+#scale{font-size:12.5px;margin-top:5px}
+#scale i{display:inline-block;height:3px;background:var(--ink);vertical-align:middle;margin-left:6px}
+#side{right:12px;top:12px;width:300px;max-height:calc(100% - 24px);overflow:auto;padding:10px 12px}
+#side h3{font:600 19px/1.2 Literata,Georgia,serif;margin:0}
+.sub{font-size:12.5px;color:var(--mute);margin:2px 0 6px}
+.kp{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;margin:8px 0 2px}
+.kp div{font-size:12px;color:var(--mute);line-height:1.2}.kp b{display:block;font:600 18px/1.1 Literata,Georgia,serif;color:var(--ink)}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:3px 4px;border-bottom:1px solid var(--line);text-align:left}
+th{font-weight:600;color:var(--mute);font-size:12px}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+td.on{font-weight:600}
+#ctl{left:12px;bottom:12px;padding:8px 10px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;max-width:calc(100% - 336px)}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.seg button{font:inherit;font-size:14px;border:0;background:transparent;color:var(--ink);padding:0 10px;min-height:44px;cursor:pointer;line-height:1.1}
+.seg button small{display:block;font-size:11.5px;opacity:.75}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.seg button:focus-visible,input:focus-visible,select:focus-visible,#more:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+label{display:flex;align-items:center;gap:6px;font-size:14px}
+input[type=range]{width:120px;accent-color:var(--blue);height:44px}
+select{font:inherit;font-size:16px;min-height:44px;padding:0 6px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);max-width:170px}
+.tsw{display:inline-block;width:14px;height:9px;border-radius:2px;vertical-align:middle;margin-right:3px}
+svg text.t{font:italic 400 11.5px "Source Sans 3",sans-serif;fill:var(--mute)}
+#more{display:none;font:inherit;font-weight:600;font-size:14px;min-height:44px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);padding:0 10px;cursor:pointer}
+#load{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute)}
+.tip{position:absolute;pointer-events:none;background:var(--bg);border:1px solid var(--line);padding:6px 9px;border-radius:3px;font-size:13px;line-height:1.35;display:none;max-width:260px;box-shadow:0 2px 8px #0002;z-index:5}
+@media(max-width:860px){#ctl{max-width:calc(100% - 24px)}#side{display:none;top:auto;bottom:12px;left:12px;right:12px;width:auto;max-height:60%;z-index:4;background:var(--bg)}#side.open{display:block}#more{display:inline-block}#head p{display:none}}
+@media(max-width:520px){#head h1{font-size:17px}#ctl{gap:6px 8px;padding:6px}.seg button{font-size:13px;padding:0 8px}.seg button small{display:none}input[type=range]{width:90px}}
+</style>
+</head>
+<body>
+<div id="fig"><svg id="map" role="img" aria-label="Map of the Indian Ocean redrawn by travel time"></svg><div id="load">Loading map data…</div><div class="tip" id="tip"></div>
+  <div class="card" id="head"><h1>Indian Ocean time map</h1><p>Distance stands for days of travel for a merchant before engines.</p><a href="about.html">About this map, its data and method</a><div id="legend"></div><div id="tleg" style="font-size:12.5px;margin-top:4px"><span><span class="tsw" style="background:var(--mtn)"></span>Mountains</span> <span><span class="tsw" style="background:var(--sand)"></span>Desert</span> <span><span class="tsw" style="background:var(--river);height:3px"></span>River</span></div><div id="scale"></div></div>
+  <div class="card" id="side"></div>
+  <div class="card" id="ctl">
+    <div class="seg" role="group" aria-label="Season"><button id="sW" aria-pressed="true">Winter monsoon<small>leave Nov to Feb</small></button><button id="sS" aria-pressed="false">Summer monsoon<small>leave Jun to Sep</small></button></div>
+    <div class="seg" role="group" aria-label="View"><button id="vFrom" aria-pressed="true">From one place</button><button id="vFit" aria-pressed="false">Best fit</button></div>
+    <select id="pick" aria-label="Place"></select>
+    <label for="morph">Map <input id="morph" type="range" min="0" max="100" value="100"> Days</label>
+    <div class="seg" role="group" aria-label="Colour places by"><button id="cDays" aria-pressed="true">Days</button><button id="cDiff" aria-pressed="false">Summer vs winter</button><button id="cStress" aria-pressed="false">Fit failure</button></div>
+    <div class="seg"><button id="tTer" aria-pressed="true">Terrain</button></div>
+    <button id="more" aria-expanded="false">Journeys</button>
+  </div>
+</div>
+<script>
+{
+const LBL=new Set(['ISF','BAB','MCT','KDH','KBL','LHR','DEL','AGR','SUR','GOA','CLT','COL','MSP','HUG','SYR','ACH','MLK','ADN','MOC','JED','MOM','KLT','THA','PAT','GWD','KEC','ZFR','SOC','MLE','SXR','AYU','DHK']);
+const BANDS=[[15,'≤15'],[30,'≤30'],[60,'≤60'],[90,'≤90'],[150,'≤150'],[1e9,'more']];
+const BC=['#08306b','#2171b5','#6baed6','#bdd7e7','#f0c7a0','#c1121f'];
+const DIF=[[-30,'#0b4f8a','30+ faster'],[-10,'#6fa3cf','10 to 30 faster'],[10,'#b9bec6','within 10'],[30,'#e99a8f','10 to 30 slower'],[1e9,'#c1121f','30+ slower']];
+const S={s:'winter',view:'from',t:1,mode:'days',sel:0,cur:null,D:null,T:null,ter:true};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const svg=$('map'),fig=$('fig'),tip=$('tip');
+const R=Math.PI/180;
+function stressCol(v){const a=Math.max(0,Math.min(1,(v-.05)/.2));const c1=[243,227,160],c2=[193,18,31];return `rgb(${c1.map((x,i)=>Math.round(x+(c2[i]-x)*a)).join(',')})`}
+function bandCol(d){for(let i=0;i<BANDS.length;i++)if(d<=BANDS[i][0])return BC[i];return BC[5]}
+function difCol(d){for(const b of DIF)if(d<=b[0])return b[1];return DIF[4][1]}
+function bd(la0,lo0,la,lo){const p1=la0*R,p2=la*R,dl=(lo-lo0)*R;const b=Math.atan2(Math.sin(dl)*Math.cos(p2),Math.cos(p1)*Math.sin(p2)-Math.sin(p1)*Math.cos(p2)*Math.cos(dl));
+  const a=Math.sin((p2-p1)/2)**2+Math.cos(p1)*Math.cos(p2)*Math.sin(dl/2)**2;return[b,2*6371*Math.asin(Math.sqrt(a))]}
+const tt=(s,i,j)=>S.D.seasons[s].tt[i*S.D.ids.length+j];
+function geom(view,s,t,o){
+  const D=S.D,n=D.ids.length,kd=D.kmday,V=D.coast_near_km.length,nodes=new Float32Array(2*n),land=new Float32Array(2*V),mask=new Uint8Array(V);
+  const TT=S.T,NT=TT?TT.geo.length/2:0,ter=new Float32Array(2*NT);
+  if(view==='fit'){const g=D.geo,F=D.seasons[s];for(let i=0;i<2*n;i++)nodes[i]=g.nodes[i]+(F.nodes[i]-g.nodes[i])*t;for(let i=0;i<2*V;i++)land[i]=g.land[i]+(F.land[i]-g.land[i])*t;mask.fill(1);
+    if(TT){const a=TT.geo,b=TT.seasons[s];for(let i=0;i<2*NT;i++)ter[i]=a[i]+(b[i]-a[i])*t}return{nodes,land,mask,ter}}
+  const la0=D.lat[o],lo0=D.lon[o],P=[],sl=[];
+  for(let j=0;j<n;j++){const[b,d]=bd(la0,lo0,D.lat[j],D.lon[j]);const r=d+(tt(s,o,j)*kd-d)*t;nodes[2*j]=r*Math.sin(b);nodes[2*j+1]=r*Math.cos(b);if(j!==o&&d>1){P.push([d*Math.sin(b),d*Math.cos(b)]);sl.push(tt(s,o,j)*kd/d)}}
+  const move=(lon,lat,out,v)=>{const[b,d]=bd(la0,lo0,lat,lon);const x=d*Math.sin(b),y=d*Math.cos(b);let w=0,a=0;
+    for(let k=0;k<P.length;k++){const q=(P[k][0]-x)**2+(P[k][1]-y)**2+1;const u=1/(q*q);w+=u;a+=u*sl[k]}
+    const r=d+(d*a/w-d)*t;out[2*v]=r*Math.sin(b);out[2*v+1]=r*Math.cos(b)};
+  const c=D.coast_ll;
+  for(let v=0;v<V;v++){move(c[2*v],c[2*v+1],land,v);mask[v]=D.coast_near_km[v]<650?1:0}
+  if(TT){const l=TT.ll;for(let v=0;v<NT;v++)move(l[2*v],l[2*v+1],ter,v)}
+  return{nodes,land,mask,ter}}
+function boxOf(view,o){const D=S.D;let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;const add=a=>{for(let i=0;i<a.length;i+=2){x0=Math.min(x0,a[i]);x1=Math.max(x1,a[i]);y0=Math.min(y0,a[i+1]);y1=Math.max(y1,a[i+1])}};
+  if(view==='fit'){add(D.geo.nodes);for(const k in D.seasons)add(D.seasons[k].nodes)}else{for(const k of['winter','summer'])add(geom('from',k,S.t,o).nodes)}
+  const px=(x1-x0)*.03,py=(y1-y0)*.03;return[x0-px,x1+px,y0-py,y1+py]}
+function target(){const g=geom(S.view,S.s,S.t,S.sel);g.box=boxOf(S.view,S.sel);return g}
+function insets(W,H){const r=fig.getBoundingClientRect(),h=$('head').getBoundingClientRect(),c=$('ctl').getBoundingClientRect(),s=$('side').getBoundingClientRect(),wide=W>860;
+  let L=8,T=h.bottom-r.top+6,Rt=8,B=H-(c.top-r.top)+6;if(wide)Rt=W-(s.left-r.left)+6;
+  return[L,T,Math.max(8,Rt),Math.max(8,B)]}
+function draw(){
+  if(!S.cur)return;const D=S.D,W=fig.clientWidth,H=fig.clientHeight,[x0,x1,y0,y1]=S.cur.box,n=D.ids.length,small=W<520;
+  const[L,T,Rt,B]=insets(W,H),aw=Math.max(80,W-L-Rt),ah=Math.max(80,H-T-B);
+  const k=Math.min(aw/(x1-x0),ah/(y1-y0)),ox=L+(aw-(x1-x0)*k)/2,oy=T+(ah-(y1-y0)*k)/2;
+  const X=x=>(ox+(x-x0)*k),Y=y=>(oy+(y1-y)*k);
+  let h='';
+  if(S.view==='fit'){const a=S.t>.5?D.seasons[S.s].grat:D.geo.grat,off=D.grat;let p='';for(let j=0;j<off.length-1;j++)for(let i=off[j];i<off[j+1];i++)p+=(i===off[j]?'M':'L')+X(a[2*i]).toFixed(1)+' '+Y(a[2*i+1]).toFixed(1);h+=`<path d="${p}" fill="none" stroke="var(--grat)" stroke-width=".7"/>`}
+  else{const kd=D.kmday,cx=X(0),cy=Y(0),rmax=Math.hypot(W,H)/k;for(let r=20;r*kd<rmax;r+=20){const rr=r*kd*k;h+=`<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="${rr.toFixed(1)}" fill="none" stroke="var(--grat)" stroke-width="${r%60?.7:1.3}"/>`;
+      if(!small||r%40===0)h+=`<text class="r" x="${(cx+4).toFixed(1)}" y="${(cy-rr-3).toFixed(1)}">${S.t>=.5?r+' days':Math.round(r*kd/10)*10+' km'}</text>`}
+    for(let a=0;a<360;a+=45){const b=a*R;h+=`<line x1="${cx.toFixed(1)}" y1="${cy.toFixed(1)}" x2="${(cx+Math.sin(b)*rmax*k).toFixed(1)}" y2="${(cy-Math.cos(b)*rmax*k).toFixed(1)}" stroke="var(--grat)" stroke-width=".6"/>`}}
+  const tlabs=[];
+  if(S.T&&S.ter&&S.cur.ter&&S.cur.ter.length){const a=S.cur.ter,P=v=>X(a[2*v]).toFixed(1)+' '+Y(a[2*v+1]).toFixed(1);let pm='',pd='',pr1='',pr2='';
+    for(const f of S.T.feats){let p='';for(const[s0,s1]of f.parts){for(let v=s0;v<s1;v++)p+=(v===s0?'M':'L')+P(v);if(f.kind!=='river')p+='Z'}
+      if(f.kind==='mtn')pm+=p;else if(f.kind==='desert')pd+=p;else if(f.rank<=4)pr1+=p;else pr2+=p;
+      if(f.lab!==null&&!small)tlabs.push([f.name,X(a[2*f.lab]),Y(a[2*f.lab+1]),f.rank])}
+    h+=`<path d="${pd}" fill="var(--sand)" fill-opacity=".75" fill-rule="evenodd"/><path d="${pm}" fill="var(--mtn)" fill-opacity=".7" fill-rule="evenodd"/><path d="${pr2}" fill="none" stroke="var(--river)" stroke-width=".9"/><path d="${pr1}" fill="none" stroke="var(--river)" stroke-width="1.6"/>`}
+  {const a=S.cur.land,m=S.cur.mask,off=D.rings;let p='';for(let j=0;j<off.length-1;j++){let pen=false;for(let i=off[j];i<off[j+1];i++){if(!m[i]){pen=false;continue}p+=(pen?'L':'M')+X(a[2*i]).toFixed(1)+' '+Y(a[2*i+1]).toFixed(1);pen=true}}
+    h+=`<path d="${p}" fill="none" stroke="var(--coast)" stroke-width="1.1" stroke-linejoin="round"/>`}
+  const c=S.cur.nodes,sel=S.sel,F=D.seasons[S.s];
+  for(let i=0;i<n;i++){let col;if(i===sel)col='var(--ink)';else if(S.mode==='stress')col=stressCol(F.ls[i]);else if(S.mode==='diff')col=difCol(tt('summer',sel,i)-tt('winter',sel,i));else col=bandCol(tt(S.s,sel,i));
+    h+=`<circle data-i="${i}" cx="${X(c[2*i]).toFixed(1)}" cy="${Y(c[2*i+1]).toFixed(1)}" r="${i===sel?7:small?4.5:5.5}" fill="${col}" stroke="${i===sel?'var(--bg)':'#0007'}" stroke-width="${i===sel?2.5:.6}" style="cursor:pointer"/>`}
+  const want=[sel,...[...Array(n).keys()].filter(i=>i!==sel&&((LBL.has(D.ids[i])&&!small)||(small&&['SUR','MLK','ISF','AGR','ADN','HUG','KDH'].includes(D.ids[i]))))],placed=[];
+  for(const i of want){const w=D.names[i].length*6.4+4,x=X(c[2*i])+7,y=Y(c[2*i+1])-6,b=[x,y-12,x+w,y+3];
+    if(i!==sel&&(b[2]>W-4||b[1]<2||placed.some(q=>b[0]<q[2]&&b[2]>q[0]&&b[1]<q[3]&&b[3]>q[1])))continue;
+    placed.push(b);h+=`<text x="${x.toFixed(1)}" y="${y.toFixed(1)}">${esc(D.names[i])}</text>`}
+  tlabs.sort((p,q)=>p[3]-q[3]);
+  for(const[nm,x0_,y0_]of tlabs){const w=nm.length*5.6,x=x0_-w/2,y=y0_+4,b=[x,y-11,x+w,y+3];
+    if(b[0]<2||b[2]>W-2||placed.some(q=>b[0]<q[2]&&b[2]>q[0]&&b[1]<q[3]&&b[3]>q[1]))continue;placed.push(b);h+=`<text class="t" x="${x.toFixed(1)}" y="${y.toFixed(1)}">${esc(nm)}</text>`}
+  svg.innerHTML=h;
+  const px=30*D.kmday*k;$('scale').innerHTML=(S.t>=.5?'30 days':`${Math.round(30*D.kmday/10)*10} km`)+`<i style="width:${px.toFixed(0)}px"></i>`;
+}
+const ro=new ResizeObserver(draw);ro.observe(fig);
+let anim=0;
+function go(){const from=S.cur,to=target();ui();
+  if(!from||matchMedia('(prefers-reduced-motion: reduce)').matches){S.cur=to;draw();return}
+  const t0=performance.now(),id=++anim,dur=700;
+  const step=now=>{if(id!==anim)return;let a=Math.min(1,(now-t0)/dur);a=a<.5?2*a*a:1-(-2*a+2)**2/2;
+    const o={mask:a<.5&&from.mask?from.mask:to.mask};for(const key of['nodes','land','box','ter']){const A=from[key]&&from[key].length===to[key].length?from[key]:to[key],B=to[key],r=new Float32Array(B.length);for(let i=0;i<B.length;i++)r[i]=A[i]+(B[i]-A[i])*a;o[key]=r}
+    S.cur=o;draw();if(a<1)requestAnimationFrame(step)};requestAnimationFrame(step)}
+function ui(){
+  const D=S.D,F=D.seasons[S.s],n=D.ids.length,i=S.sel;
+  $('sW').setAttribute('aria-pressed',S.s==='winter');$('sS').setAttribute('aria-pressed',S.s==='summer');
+  $('vFrom').setAttribute('aria-pressed',S.view==='from');$('vFit').setAttribute('aria-pressed',S.view==='fit');
+  for(const[id,m]of[['cDays','days'],['cDiff','diff'],['cStress','stress']])$(id).setAttribute('aria-pressed',S.mode===m);
+  $('pick').value=String(i);$('tTer').setAttribute('aria-pressed',S.ter);$('tleg').style.display=S.ter&&S.T?'block':'none';$('more').textContent='Journeys from '+D.names[i];
+  $('legend').innerHTML=S.mode==='stress'?`Fit failure <span><span class="sw" style="background:${stressCol(.05)}"></span>low</span><span><span class="sw" style="background:${stressCol(.25)}"></span>high</span>`:
+    S.mode==='diff'?`Summer against winter `+DIF.map(b=>`<span><span class="sw" style="background:${b[1]}"></span>${b[2]}</span>`).join(''):
+    `Days `+BANDS.map((b,q)=>`<span><span class="sw" style="background:${BC[q]}"></span>${b[1]}</span>`).join('');
+  const row=j=>tt(S.s,i,j),ord=[...Array(n).keys()].filter(j=>j!==i).sort((a,b)=>row(a)-row(b)),pick=[...ord.slice(0,8),...ord.slice(-3)];
+  const on=s=>s===S.s?' on':'';
+  $('side').innerHTML=`<h3>${esc(D.names[i])}</h3><div class="sub">Days from here, averaged over departures in each season</div>
+  <div style="overflow-x:auto"><table><thead><tr><th>To</th><th class="n">Winter</th><th class="n">Summer</th><th class="n">Back</th></tr></thead><tbody>${pick.map((j,q)=>`<tr${q===8?' style="border-top:2px solid var(--line)"':''}><td>${esc(D.names[j])}</td><td class="n${on('winter')}">${tt('winter',i,j)}</td><td class="n${on('summer')}">${tt('summer',i,j)}</td><td class="n">${tt(S.s,j,i)}</td></tr>`).join('')}</tbody></table></div>
+  <div class="sub" style="margin-top:5px">Eight nearest and three farthest in the ${S.s} monsoon. Back is the return in this season.</div>
+  <div class="kp"><div><b>${Math.round(F.median)} d</b>median journey, ${S.s}</div><div><b>${F.stress.toFixed(2)}</b>best fit stress</div></div>`;
+}
+svg.addEventListener('click',e=>{const c=e.target.closest('circle');if(!c)return;S.sel=+c.dataset.i;if(S.mode==='stress')S.mode='days';if(S.view==='from')go();else{ui();draw()}});
+svg.addEventListener('mousemove',e=>{const c=e.target.closest('circle');if(!c){tip.style.display='none';return}
+  const D=S.D,i=+c.dataset.i,n=D.ids.length,r=fig.getBoundingClientRect(),o=S.sel,F=D.seasons[S.s];
+  let t=`<b>${esc(D.names[i])}</b>`;
+  if(i!==o)t+=`<br>${tt(S.s,o,i)} days from ${esc(D.names[o])}, ${F.wt[o*n+i]} of them waiting<br>best and worst departure ${F.tmin[o*n+i]} to ${F.tmax[o*n+i]} days<br>${tt(S.s,i,o)} days back · ${tt(S.s==='winter'?'summer':'winter',o,i)} in the other season`;
+  if(S.view==='fit')t+=`<br>fit failure ${F.ls[i].toFixed(2)}`;
+  tip.innerHTML=t;tip.style.display='block';const x=e.clientX-r.left+12,y=e.clientY-r.top+12;tip.style.left=Math.min(x,r.width-270)+'px';tip.style.top=Math.min(y,r.height-110)+'px'});
+svg.addEventListener('mouseleave',()=>tip.style.display='none');
+$('morph').addEventListener('input',e=>{anim++;S.t=e.target.value/100;S.cur=target();draw()});
+$('sW').addEventListener('click',()=>{S.s='winter';go()});$('sS').addEventListener('click',()=>{S.s='summer';go()});
+$('vFrom').addEventListener('click',()=>{S.view='from';if(S.mode==='stress')S.mode='days';go()});$('vFit').addEventListener('click',()=>{S.view='fit';go()});
+$('cDays').addEventListener('click',()=>{S.mode='days';ui();draw()});$('cDiff').addEventListener('click',()=>{S.mode='diff';ui();draw()});$('cStress').addEventListener('click',()=>{S.mode='stress';ui();draw()});
+$('pick').addEventListener('change',e=>{S.sel=+e.target.value;go()});
+$('tTer').addEventListener('click',()=>{S.ter=!S.ter;ui();draw()});
+$('more').addEventListener('click',()=>{const o=$('side').classList.toggle('open');$('more').setAttribute('aria-expanded',o)});
+$('side').addEventListener('click',e=>{if(fig.clientWidth<=860&&!e.target.closest('table'))$('side').classList.remove('open'),$('more').setAttribute('aria-expanded','false')});
+async function load(){
+  const res=await fetch('data.json');const tot=+res.headers.get('Content-Length')||0;const rd=res.body.getReader();const parts=[];let got=0;
+  for(;;){const{done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;$('load').textContent=`Loading map data… ${(got/1048576).toFixed(1)} MB${tot?' of '+(tot/1048576).toFixed(1)+' MB':''}`}
+  const buf=new Uint8Array(got);let o=0;for(const p of parts){buf.set(p,o);o+=p.length}
+  S.D=JSON.parse(new TextDecoder().decode(buf));$('load').remove();
+  const D=S.D,ord=[...D.ids.keys()].sort((a,b)=>D.names[a].localeCompare(D.names[b]));
+  $('pick').innerHTML=ord.map(i=>`<option value="${i}">${esc(D.names[i])}</option>`).join('');
+  S.sel=Math.max(0,D.ids.indexOf('GWD'));ui();S.cur=target();draw();
+  fetch('terrain.json').then(r=>r.json()).then(t=>{S.T=t;S.cur=target();ui();draw()}).catch(()=>{$('tTer').disabled=true});
+}
+load().catch(err=>{$('load').textContent='Map data could not load: '+err.message});
+}
+</script>
+</body>
+</html>

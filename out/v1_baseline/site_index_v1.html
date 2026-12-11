@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Indian Ocean time map</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a research figure for a historian, exact and quiet
+   IDEA a pilot's chart redrawn so that distance means days under sail or on the road
+   PICTURE the rubber-sheet map itself, morphing from geography to travel time, month by month
+   COLOUR white ground, pale sea field, ink coast, carmine for fit failure, prussian for days
+   TYPE Literata for titles and figures, Source Sans 3 for text
+   LAYOUT laptop: map left two thirds, figures and place panel right; phone: title, map, month strip, panel */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e8e4dc);--mute:light-dark(#5b6170,#9aa1ad);--sea:light-dark(#dcecf1,#11303c);--coast:light-dark(#3b3226,#e6dcc8);--grat:light-dark(#b5d1da,#22495a);--line:light-dark(#e3e6ea,#262c35);--red:light-dark(#c1121f,#ff5a5f);--blue:light-dark(#0b4f8a,#6fb0ee);--panel:light-dark(#f5f7f9,#161b22)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3vw,40px) max(4vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+h1{font:600 clamp(28px,3.6vw,44px)/1.08 Literata,Georgia,serif;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance;max-width:24em}
+h2{font:600 24px/1.2 Literata,Georgia,serif;letter-spacing:-.01em;margin:0 0 12px}
+.lede{color:var(--mute);max-width:70ch;margin:0}
+.top{display:grid;grid-template-columns:minmax(0,2.1fr) minmax(0,1fr);gap:20px;margin-top:18px}
+.fig{position:relative;min-height:520px;background:var(--sea);border-radius:4px;overflow:hidden;touch-action:manipulation}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:600 12px "Source Sans 3",sans-serif;fill:var(--ink);paint-order:stroke;stroke:var(--sea);stroke-width:4px;pointer-events:none}
+.legend{position:absolute;left:10px;bottom:10px;background:color-mix(in srgb,var(--bg) 88%,transparent);padding:6px 10px;border-radius:3px;font-size:13px;display:flex;gap:8px;align-items:center;flex-wrap:wrap;max-width:calc(100% - 20px)}
+.sw{display:inline-block;width:14px;height:10px;border-radius:2px;vertical-align:middle;margin-right:3px}
+.scale{position:absolute;right:12px;bottom:12px;font-size:13px;text-align:right}
+.scale i{display:block;height:3px;background:var(--ink);margin-top:3px;margin-left:auto}
+#load{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute)}
+.tip{position:absolute;pointer-events:none;background:var(--bg);border:1px solid var(--line);padding:6px 9px;border-radius:3px;font-size:13px;line-height:1.35;display:none;max-width:240px;box-shadow:0 2px 8px #0002}
+.ctl{display:flex;flex-wrap:wrap;gap:14px 22px;align-items:center;margin-top:12px}
+.months{display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:3px;margin-top:12px}
+.months button{all:unset;cursor:pointer;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;height:64px;border-radius:3px;font-size:13px;color:var(--mute);padding-bottom:3px}
+.months button .b{width:62%;background:var(--grat);border-radius:2px 2px 0 0;margin-bottom:3px}
+.months button[aria-pressed=true]{color:var(--ink);font-weight:600;background:var(--panel)}
+.months button[aria-pressed=true] .b{background:var(--blue)}
+.months button:focus-visible,.seg button:focus-visible,input:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.seg button{font:inherit;font-size:15px;border:0;background:transparent;color:var(--ink);padding:0 12px;min-height:40px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+label.rng{display:flex;align-items:center;gap:8px;font-size:15px}
+input[type=range]{width:160px;accent-color:var(--blue);height:40px}
+aside{display:flex;flex-direction:column;gap:16px}
+.kpis{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.k{background:var(--panel);padding:10px 12px;border-radius:4px}
+.k b{display:block;font:600 26px/1.1 Literata,Georgia,serif;white-space:nowrap}
+.k span{font-size:13px;color:var(--mute)}
+.place{background:var(--panel);padding:12px 14px;border-radius:4px;flex:1}
+.place h3{font:600 20px/1.2 Literata,Georgia,serif;margin:0 0 2px}
+.place .sub{font-size:13px;color:var(--mute);margin-bottom:8px}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:4px 6px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-weight:600;color:var(--mute);font-size:13px}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.find{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:18px 28px}
+.find div b{display:block;font:600 30px/1.1 Literata,Georgia,serif;color:var(--blue)}
+.find div.r b{color:var(--red)}
+.note{font-size:14px;color:var(--mute);max-width:80ch}
+.scroll{overflow-x:auto}
+@media(max-width:900px){.top{grid-template-columns:minmax(0,1fr)}.fig{min-height:420px}}
+@media(max-width:600px){.fig{min-height:360px}.cols{grid-template-columns:minmax(0,1fr)}.months button{font-size:12px;height:54px}.legend{font-size:12px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<section class="band"><div class="wrap">
+<h1>Measured in days, the Arabian Sea shrinks and the Afghan road runs long</h1>
+<p class="lede">A best-fit map of 87 places, c. 1600 to 1650, where distance on the page stands for travel time by sail, road and river. The fit holds on the overland north and fails at sea, worst in June and July. Pick a month, drag between geography and time, and click any place to see journeys from it.</p>
+<div class="top">
+  <div>
+    <div class="fig" id="fig"><svg id="map" role="img" aria-label="Warped map of the Indian Ocean scaled by travel time"></svg><div id="load">Loading map data…</div><div class="legend" id="legend"></div><div class="scale" id="scale"></div><div class="tip" id="tip"></div></div>
+    <div class="months" id="months" role="group" aria-label="Fit"></div>
+    <div class="ctl">
+      <label class="rng" for="morph">Geography <input id="morph" type="range" min="0" max="100" value="100"> Travel time</label>
+      <div class="seg" role="group" aria-label="Colour places by"><button id="cStress" aria-pressed="true">Fit failure</button><button id="cFrom" aria-pressed="false">Days from place</button></div>
+    </div>
+  </div>
+  <aside>
+    <div class="kpis" id="kpis"></div>
+    <div class="place" id="place"></div>
+  </aside>
+</div>
+</div></section>
+
+<section class="band" style="border-top:1px solid var(--line)"><div class="wrap">
+<h2>What the fit shows</h2>
+<div class="find">
+  <div><b>0.13</b>Kruskal stress for the annual map. A flat sheet holds travel time moderately well across the year. Single months range from 0.12 in December to 0.21 in June.</div>
+  <div><b>67 to 120 days</b>Median journey between two places, smallest in January, August and September, largest in April and May, when most sea lanes wait on the monsoon.</div>
+  <div><b>0.06 to 0.07</b>Local stress at Lahore, Delhi, Peshawar, Kabul and Kandahar. The Mughal and Afghan road corridor is the part of this world that a plane draws best.</div>
+  <div class="r"><b>1,200 to 1,900 km</b>How far the fit moves Aceh, Massawa, Jeddah and Malacca from where they really are. The maritime rim is where the flat map breaks.</div>
+  <div class="r"><b>64 days</b>Mean gap between outbound and return journeys in March. The map averages both directions, so in transition months it hides most of the monsoon.</div>
+  <div class="r"><b>0.33</b>Share of the sheet that folds over itself when the March map is fitted exactly (0.09 in May). Neighbours swap order most when the winds change.</div>
+</div>
+</div></section>
+
+<section class="band" style="border-top:1px solid var(--line)"><div class="wrap">
+<h2>Where the annual map is most wrong</h2>
+<div class="cols">
+  <div><p class="note">Journeys that take longer than the map can show. Pulling Arabia towards Gujarat brings Yemen and the Red Sea too close to the Swahili coast.</p><div class="scroll"><table id="tClose"></table></div></div>
+  <div><p class="note">Journeys faster than the map shows. Kashmir, Persia and Siam end up pushed too far apart.</p><div class="scroll"><table id="tFar"></table></div></div>
+</div>
+</div></section>
+
+<section class="band" style="border-top:1px solid var(--line)"><div class="wrap cols">
+<div><h2>How it was made</h2>
+<p class="note">Travel times come from the seasonal network model: sea legs routed on a 0.1° ocean grid with departure windows from Barret's 1584 monsoon calendar, Tavernier, al-Mahri and Bay of Bengal sources, and land and river legs from Tavernier and English factory records. For each month and the annual mean, outbound and return times are averaged, then fitted to a plane by metric MDS (SMACOF) started from the real layout. The annual fit is rotated and scaled onto geography (1 day = 28 km of map) and every month uses the same scale, so a slower month draws larger. Coastlines are stretched with a smoothed thin-plate spline. Dots sit at their exact fitted places, while the coast is a smoothed approximation.</p></div>
+<div><h2>Read with care</h2>
+<p class="note">Times are for a merchant moving with caravans or merchant ships, leaving on the 15th. Makran, Balochistan and the Kerman to Kandahar routes are estimates with no recorded times. Some Red Sea, Bengal coast and East Africa windows are modelling assumptions. Averaging both directions throws away the asymmetry the monsoon creates, so a directional fit is the next step. Dots off the coastline mean the spline could not follow the fit without tearing.</p></div>
+</div></section>
+
+<script>
+{
+const M=['Annual','Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const LBL=new Set(['ISF','BAB','MCT','KDH','LHR','DEL','AGR','SUR','GOA','CLT','COL','MSP','HUG','SYR','ACH','MLK','ADN','JED','MOM','KLT','THA','PAT','TRM','GWD']);
+const BANDS=[[15,'≤15'],[30,'≤30'],[60,'≤60'],[90,'≤90'],[150,'≤150'],[1e9,'more']];
+const BC=['#08306b','#2171b5','#6baed6','#bdd7e7','#f0c7a0','#c1121f'];
+const S={f:0,t:1,mode:'stress',sel:null,cur:null,D:null,box:null};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const svg=$('map'),fig=$('fig'),tip=$('tip');
+function stressCol(v){const a=Math.max(0,Math.min(1,(v-.05)/.2));const c1=[243,227,160],c2=[193,18,31];return `rgb(${c1.map((x,i)=>Math.round(x+(c2[i]-x)*a)).join(',')})`}
+function bandCol(d){for(let i=0;i<BANDS.length;i++)if(d<=BANDS[i][0])return BC[i];return BC[5]}
+function target(f,t){const D=S.D,g=D.geo,F=D.fits[f],o={};for(const k of ['land','grat','nodes']){const a=g[k],b=F[k],r=new Float32Array(a.length);for(let i=0;i<a.length;i++)r[i]=a[i]+(b[i]-a[i])*t;o[k]=r}return o}
+function bounds(){const D=S.D;let x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;const add=a=>{for(let i=0;i<a.length;i+=2){x0=Math.min(x0,a[i]);x1=Math.max(x1,a[i]);y0=Math.min(y0,a[i+1]);y1=Math.max(y1,a[i+1])}};add(D.geo.nodes);D.fits.forEach(F=>add(F.nodes));const px=(x1-x0)*.04,py=(y1-y0)*.04;return[x0-px,x1+px,y0-py,y1+py]}
+function draw(){
+  if(!S.cur)return;const W=fig.clientWidth,H=fig.clientHeight,[x0,x1,y0,y1]=S.box;
+  const k=Math.min((W-20)/(x1-x0),(H-20)/(y1-y0)),ox=(W-(x1-x0)*k)/2,oy=(H-(y1-y0)*k)/2;
+  const X=x=>(ox+(x-x0)*k).toFixed(1),Y=y=>(oy+(y1-y)*k).toFixed(1);
+  const path=(arr,off)=>{let s='';for(let j=0;j<off.length-1;j++){for(let i=off[j];i<off[j+1];i++)s+=(i===off[j]?'M':'L')+X(arr[2*i])+' '+Y(arr[2*i+1])}return s};
+  const D=S.D,F=D.fits[S.f],n=D.ids.length,c=S.cur.nodes,small=W<520;
+  let h=`<path d="${path(S.cur.grat,D.grat)}" fill="none" stroke="var(--grat)" stroke-width=".7"/><path d="${path(S.cur.land,D.rings)}" fill="none" stroke="var(--coast)" stroke-width="1.1" stroke-linejoin="round"/>`;
+  const sel=S.sel,row=sel==null?null:F.tt.slice(sel*n,sel*n+n);
+  for(let i=0;i<n;i++){const col=S.mode==='from'&&row?(i===sel?'var(--ink)':bandCol(row[i])):stressCol(F.ls[i]);
+    h+=`<circle data-i="${i}" cx="${X(c[2*i])}" cy="${Y(c[2*i+1])}" r="${i===sel?7:small?4:5}" fill="${col}" stroke="${i===sel?'var(--bg)':'#0007'}" stroke-width="${i===sel?2.5:.6}" style="cursor:pointer"/>`}
+  for(let i=0;i<n;i++)if((LBL.has(D.ids[i])&&!small)||i===sel||(small&&['SUR','MLK','ISF','AGR','ADN','HUG'].includes(D.ids[i])))h+=`<text x="${+X(c[2*i])+7}" y="${+Y(c[2*i+1])-6}">${esc(D.names[i])}</text>`;
+  svg.innerHTML=h;
+  const px=30*D.kmday/10*k;$('scale').innerHTML=S.t>0.5?`30 days<i style="width:${px.toFixed(0)}px"></i>`:`${(30*D.kmday).toFixed(0)} km<i style="width:${px.toFixed(0)}px"></i>`;
+}
+const ro=new ResizeObserver(draw);ro.observe(fig);
+let anim=0;
+function go(f,t){const from=S.cur,to=target(f,t);S.f=f;S.t=t;
+  if(!from||matchMedia('(prefers-reduced-motion: reduce)').matches){S.cur=to;draw();ui();return}
+  const t0=performance.now(),id=++anim,dur=650;
+  const step=now=>{if(id!==anim)return;let a=Math.min(1,(now-t0)/dur);a=a<.5?2*a*a:1-(-2*a+2)**2/2;const o={};for(const k in to){const A=from[k],B=to[k],r=new Float32Array(B.length);for(let i=0;i<B.length;i++)r[i]=A[i]+(B[i]-A[i])*a;o[k]=r}S.cur=o;draw();if(a<1)requestAnimationFrame(step)};
+  requestAnimationFrame(step);ui()}
+function ui(){
+  const D=S.D,F=D.fits[S.f];
+  [...$('months').children].forEach((b,i)=>b.setAttribute('aria-pressed',i===S.f));
+  $('cStress').setAttribute('aria-pressed',S.mode==='stress');$('cFrom').setAttribute('aria-pressed',S.mode==='from');
+  $('kpis').innerHTML=[[F.stress.toFixed(2),'stress-1 (0 = perfect)'],[Math.round(F.median)+' d','median journey'],[Math.round(F.asym)+' d','mean outbound vs return gap'],[F.tear.toFixed(2),'share of sheet folded']].map(([b,s])=>`<div class="k"><b>${b}</b><span>${s}</span></div>`).join('');
+  $('legend').innerHTML=S.mode==='stress'?`Fit failure <span><span class="sw" style="background:${stressCol(.05)}"></span>low</span><span><span class="sw" style="background:${stressCol(.15)}"></span></span><span><span class="sw" style="background:${stressCol(.25)}"></span>high</span>`:
+    (S.sel==null?'Click a place':'Days from '+esc(D.names[S.sel])+' '+BANDS.map((b,i)=>`<span><span class="sw" style="background:${BC[i]}"></span>${b[1]}</span>`).join(''));
+  const P=$('place');
+  if(S.sel==null){P.innerHTML=`<h3>Click a place</h3><div class="sub">${esc(F.label)} fit. Dots are coloured by local stress: how badly the flat map serves that place's journeys.</div>`;return}
+  const n=D.ids.length,i=S.sel,tt=F.tt.slice(i*n,i*n+n),wt=F.wt.slice(i*n,i*n+n);
+  const ord=[...tt.keys()].filter(j=>j!==i).sort((a,b)=>tt[a]-tt[b]);
+  const pick=[...ord.slice(0,6),...ord.slice(-3)];
+  P.innerHTML=`<h3>${esc(D.names[i])}</h3><div class="sub">${esc(F.label)}${S.f?' departure on the 15th':' mean of 12 months'} · local stress ${F.ls[i].toFixed(2)} · moved ${F.disp[i].toLocaleString()} km by the fit</div>
+  <table><thead><tr><th>To</th><th class="n">Days</th><th class="n">Waiting</th></tr></thead><tbody>${pick.map((j,q)=>`<tr${q===6?' style="border-top:2px solid var(--line)"':''}><td>${esc(D.names[j])}</td><td class="n">${tt[j]}</td><td class="n">${wt[j]}</td></tr>`).join('')}</tbody></table><div class="sub" style="margin-top:6px">Six nearest in time, then the three farthest.</div>`;
+}
+svg.addEventListener('click',e=>{const c=e.target.closest('circle');if(!c)return;S.sel=+c.dataset.i;S.mode='from';draw();ui()});
+svg.addEventListener('mousemove',e=>{const c=e.target.closest('circle');if(!c){tip.style.display='none';return}
+  const D=S.D,F=D.fits[S.f],i=+c.dataset.i,n=D.ids.length,r=fig.getBoundingClientRect();
+  let t=`<b>${esc(D.names[i])}</b><br>local stress ${F.ls[i].toFixed(2)}`;
+  if(S.sel!=null&&S.sel!==i)t+=`<br>${F.tt[S.sel*n+i]} days from ${esc(D.names[S.sel])} (${F.wt[S.sel*n+i]} waiting)<br>${F.tt[i*n+S.sel]} days back`;
+  tip.innerHTML=t;tip.style.display='block';const x=e.clientX-r.left+12,y=e.clientY-r.top+12;tip.style.left=Math.min(x,r.width-250)+'px';tip.style.top=Math.min(y,r.height-90)+'px'});
+svg.addEventListener('mouseleave',()=>tip.style.display='none');
+$('morph').addEventListener('input',e=>{anim++;S.t=e.target.value/100;S.cur=target(S.f,S.t);draw()});
+$('cStress').addEventListener('click',()=>{S.mode='stress';draw();ui()});
+$('cFrom').addEventListener('click',()=>{S.mode='from';if(S.sel==null)S.sel=S.D.ids.indexOf('SUR');draw();ui()});
+document.addEventListener('keydown',e=>{if(!S.D||e.target.tagName==='INPUT')return;if(e.key==='ArrowRight')go((S.f+1)%13,S.t);if(e.key==='ArrowLeft')go((S.f+12)%13,S.t)});
+async function load(){
+  const res=await fetch('data.json');const tot=+res.headers.get('Content-Length')||0;const rd=res.body.getReader();const parts=[];let got=0;
+  for(;;){const{done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;$('load').textContent=`Loading map data… ${(got/1048576).toFixed(1)} MB${tot?' of '+(tot/1048576).toFixed(1)+' MB':''}`}
+  const buf=new Uint8Array(got);let o=0;for(const p of parts){buf.set(p,o);o+=p.length}
+  S.D=JSON.parse(new TextDecoder().decode(buf));$('load').remove();
+  const mx=Math.max(...S.D.fits.map(F=>F.median));
+  $('months').innerHTML=S.D.fits.map((F,i)=>`<button aria-pressed="false" title="median journey ${Math.round(F.median)} days, stress ${F.stress.toFixed(2)}"><span class="b" style="height:${(F.median/mx*34).toFixed(0)}px"></span>${esc(F.label==='Annual'?'Year':F.label)}</button>`).join('');
+  [...$('months').children].forEach((b,i)=>b.addEventListener('click',()=>go(i,S.t)));
+  const tr=(rows,head)=>`<thead><tr><th>Between</th><th class="n">Journey</th><th class="n">On map</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(r[0])} and ${esc(r[1])}</td><td class="n">${Math.round(r[2])} d</td><td class="n">${Math.round(r[3])} d</td></tr>`).join('')}</tbody>`;
+  $('tClose').innerHTML=tr(S.D.close);$('tFar').innerHTML=tr(S.D.far);
+  S.box=bounds();S.cur=target(0,1);draw();ui();
+}
+load().catch(err=>{$('load').textContent='Map data could not load: '+err.message});
+}
+</script>
+</body>
+</html>

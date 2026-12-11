@@ -1,0 +1,64 @@
+name: New journey
+description: Add a dated or stated journey to the register
+title: "Journey: origin to destination, year"
+labels: ["new journey"]
+body:
+  - type: input
+    id: traveller
+    attributes:
+      label: Traveller and party
+      description: Who travelled, and with what (caravan, carts, fleet, embassy, courier)
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options: [Traveller, Merchant, Navigator or fleet, Army, Religious, Courier]
+    validations:
+      required: true
+  - type: input
+    id: route
+    attributes:
+      label: From and to
+      description: Place names as the source gives them, with modern names
+    validations:
+      required: true
+  - type: input
+    id: dates
+    attributes:
+      label: Dates or duration as printed
+      description: Departure and arrival dates, or the number of days stated. Say which calendar.
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Means of travel
+      options: [Land, Sea, Coastal sailing, River downstream, River upstream, Mixed, Not stated]
+    validations:
+      required: true
+  - type: textarea
+    id: quote
+    attributes:
+      label: The words that give the date or days
+      description: A short phrase is enough for editions in copyright
+    validations:
+      required: true
+  - type: input
+    id: edition
+    attributes:
+      label: Edition and page
+      description: Edition read, page or chapter, and a link to an online copy if there is one
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
+      description: Halts on the way, storms, detours, doubts about the reading
+  - type: input
+    id: credit
+    attributes:
+      label: Name for credit
+      description: How you would like to be credited in the release notes

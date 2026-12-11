@@ -1,0 +1,88 @@
+id,name,alt_names,lat,lon,kind,zone,active_from,active_to,port_access_days,coord_note
+ISF,Isfahan,Ispahan,32.657,51.677,inland,PERSIA,1598,1722,,Safavid capital from 1598
+SHZ,Shiraz,Siras,29.610,52.540,inland,PERSIA,,,,
+LAR,Lar,Lhor,27.680,54.340,inland,PERSIA,,,,
+KRM,Kerman,,30.283,57.083,inland,PERSIA,,,,
+BAB,Bandar Abbas,Gombroon; Gamru,27.186,56.276,port,PG,1622,,0,main Gulf port after 1622
+HRM,Hormuz,Ormus,27.065,56.460,port,PG,,1622,0,island town; Portuguese until 1622
+BSR,Basra,Bussorah,30.500,47.815,port,PG,,,2,upstream on Shatt al-Arab
+MCT,Muscat,Mascate,23.614,58.593,port,OM,,,0,
+GWD,Gwadar,,25.122,62.325,port,OM,,,0,Makran coast
+KEC,Kech,Turbat; Kech-Makran,26.004,63.044,inland,MAKRAN,,,,Kech valley
+KLT,Kalat,Qalat,29.027,66.590,inland,MAKRAN,,,,Baloch khanate seat (later 17th c.)
+KDH,Kandahar,Candahar; Qandahar,31.613,65.710,inland,AFGH,,,,
+KBL,Kabul,Caboul,34.528,69.172,inland,AFGH,,,,
+PSH,Peshawar,,34.008,71.578,inland,PUNJAB,,,,
+SXR,Srinagar,Kashmir,34.083,74.797,inland,PUNJAB,,,,
+LHR,Lahore,Labor,31.582,74.329,inland,PUNJAB,,,,
+MUL,Multan,,30.198,71.471,inland,SIND,,,,
+BHK,Bhakkar,Bukkur; Rohri-Sukkur,27.705,68.870,inland,SIND,,,,Indus island fort
+SEH,Sehwan,,26.425,67.860,inland,SIND,,,,
+THA,Thatta,Tatta,24.747,67.924,inland,SIND,,,,
+LHB,Lahri Bandar,Lowribunder; Lahori Bandar,24.500,67.350,port,SI,,,0,approximate: site in Indus delta not securely located
+DEL,Delhi,Shahjahanabad; Jahanabad,28.656,77.241,inland,HIND,,,,
+AGR,Agra,Akbarabad,27.180,78.021,inland,HIND,,,,
+AJM,Ajmer,Agimere,26.450,74.640,inland,HIND,,,,
+GWL,Gwalior,,26.218,78.182,inland,HIND,,,,
+SRJ,Sironj,Seronge,24.103,77.692,inland,HIND,,,,
+BUR,Burhanpur,Brampour,21.309,76.230,inland,DECCAN,,,,
+AUR,Aurangabad,Daulatabad; Dultabat,19.877,75.343,inland,DECCAN,,,,
+AHM,Ahmadabad,Amadabat,23.026,72.587,inland,GUJ,,,,
+CMB,Cambay,Khambhat,22.312,72.620,port,GJ,,,1,silting upper Gulf of Cambay
+BRC,Broach,Bharuch,21.705,72.998,port,GJ,,,1,on Narmada estuary
+SUR,Surat,Suratt; Swally,21.170,72.831,port,GJ,,,1,ships load at Swally Hole
+DIU,Diu,Din,20.714,70.982,port,GJ,,,0,Portuguese
+DAM,Daman,Damaun,20.414,72.833,port,GJ,,,0,Portuguese
+BAS,Bassein,Vasai; Basseen,19.330,72.814,port,GJ,,,0,Portuguese
+CHL,Chaul,Chaoul,18.548,72.927,port,GJ,,,0,Portuguese
+DAB,Dabhol,Daboul,17.590,73.170,port,KK,,,0,
+GOA,Goa,Old Goa; Velha Goa,15.503,73.912,port,KK,,,1,bar of Goa closes in SW monsoon
+BIJ,Bijapur,Visapour,16.830,75.710,inland,DECCAN,,,,
+GOL,Golconda,Bhagnagar; Hyderabad,17.383,78.401,inland,DECCAN,,,,
+BTK,Bhatkal,,13.967,74.565,port,KK,,,0,
+MNG,Mangalore,,12.870,74.842,port,KK,,,0,
+CLT,Calicut,Kozhikode,11.250,75.780,port,ML,,,0,open roadstead
+COK,Cochin,Kochi,9.964,76.243,port,ML,,,0,
+QLN,Quilon,Kollam,8.881,76.592,port,ML,,,0,
+TUT,Tuticorin,Thoothukudi; Fishery Coast,8.805,78.134,port,CY,,,0,
+MLE,Male,Maldives,4.175,73.509,port,CY,,,0,
+COL,Colombo,,6.935,79.845,port,CY,,,0,
+GAL,Galle,Point de Galle,6.033,80.217,port,CY,,,0,
+JAF,Jaffna,Jaffnapatam,9.662,80.010,port,CY,,,0,
+KDY,Kandy,,7.291,80.635,inland,CEYLON,,,,
+NAG,Nagapattinam,Negapatam,10.766,79.843,port,CO,,,0,
+MAD,Madras-San Thome,Mylapore; Fort St George,13.033,80.274,port,CO,,,0,San Thome (Portuguese); Fort St George from 1640
+PUL,Pulicat,Pallacatta,13.418,80.318,port,CO,,,0,VOC Geldria
+MSP,Masulipatnam,Masulipatam; Machilipatnam,16.170,81.130,port,CO,,,0,
+BLS,Balasore,Baleshwar; Pipli,21.494,86.933,port,BE,,,1,Pipli nearby on Subarnarekha
+HUG,Hughli,Hugli; Ugolim,22.910,88.390,port,BE,,,3,river port; 3 days from sea
+RAJ,Rajmahal,,25.050,87.840,inland,BENGAL,,,,
+PAT,Patna,,25.611,85.144,inland,HIND,,,,
+BEN,Benares,Varanasi,25.318,83.010,inland,HIND,,,,
+ALL,Allahabad,Ilahabad,25.435,81.846,inland,HIND,,,,
+DHK,Dhaka,Daca; Jahangirnagar,23.710,90.407,inland,BENGAL,,,,river city
+CTG,Chittagong,Chatigam; Porto Grande,22.335,91.832,port,BE,,,1,Arakanese until 1666
+MRU,Mrauk U,Arakan,20.593,93.193,port,BE,,,2,Arakan capital up the Kaladan
+SYR,Syriam,Thanlyin,16.767,96.240,port,BU,,,1,
+PEG,Pegu,Bago,17.336,96.479,inland,BURMA,,,,
+MRG,Mergui,Myeik,12.440,98.600,port,BU,,,0,
+TEN,Tenasserim,Tanintharyi,12.093,99.010,inland,BURMA,,,,upriver from Mergui
+AYU,Ayutthaya,Siam; Iudea,14.355,100.568,inland,SIAM,,,,overland from Tenasserim
+ACH,Aceh,Achin; Banda Aceh,5.553,95.317,port,ST,,,0,
+KED,Kedah,Queda; Kuala Kedah,6.100,100.290,port,ST,,,0,
+MLK,Malacca,Melaka,2.194,102.249,port,ST,,,0,Portuguese until 1641
+ADN,Aden,,12.785,45.018,port,SA,,,0,
+MOC,Mocha,Mokha,13.320,43.250,port,SA,,,0,inside Bab al-Mandab
+SAN,Sana'a,Zenan,15.354,44.207,inland,YEMEN,,,,
+SHR,Shihr,Esh-Shihr,14.760,49.606,port,SA,,,0,Hadhramaut port
+TRM,Tarim,,16.054,48.998,inland,YEMEN,,,,Hadhramaut valley
+ZFR,Zafar,Dhofar; al-Baleed,17.017,54.123,port,SA,,,0,
+SOC,Socotra,Hadibu,12.651,54.023,port,SA,,,0,
+JED,Jeddah,Judda; Jiddah,21.485,39.192,port,RS,,,0,
+MEC,Mecca,,21.423,39.826,inland,HIJAZ,,,,
+MSW,Massawa,,15.609,39.450,port,RS,,,0,
+ZEI,Zeila,Zayla,11.353,43.474,port,HA,,,0,
+BER,Berbera,,10.439,45.014,port,HA,,,0,
+MOG,Mogadishu,,2.046,45.342,port,HA,,,0,
+MAL,Malindi,Melinde,-3.219,40.117,port,HA,,,0,
+MOM,Mombasa,,-4.062,39.668,port,HA,,,0,

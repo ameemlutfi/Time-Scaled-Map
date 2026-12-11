@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About the time map</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: the notes that go with a research figure, calm and exact
+   IDEA the explanatory leaf printed opposite a plate in an atlas
+   PICTURE the findings as large figures, then the tables of misfit
+   COLOUR white ground, pale sea band at the top, prussian and carmine figures
+   TYPE Literata for headings and figures, Source Sans 3 for text
+   LAYOUT laptop: findings grid, two table columns, two text columns; phone: one column */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1217);--ink:light-dark(#10131a,#e8e4dc);--mute:light-dark(#5b6170,#9aa1ad);--sea:light-dark(#dcecf1,#11303c);--line:light-dark(#e3e6ea,#262c35);--red:light-dark(#c1121f,#ff5a5f);--blue:light-dark(#0b4f8a,#6fb0ee)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+.band{padding:clamp(20px,3vw,40px) max(4vw,16px)}
+.wrap{max-width:1100px;margin:0 auto}
+.top{background:var(--sea)}
+h1{font:600 clamp(28px,3.6vw,42px)/1.08 Literata,Georgia,serif;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance;max-width:24em}
+h2{font:600 23px/1.2 Literata,Georgia,serif;margin:0 0 12px}
+a{color:var(--blue);font-weight:600}
+.lede{max-width:70ch;margin:0 0 12px}
+.find{display:grid;grid-template-columns:repeat(auto-fit,minmax(15em,1fr));gap:18px 28px}
+.find div b{display:block;font:600 30px/1.1 Literata,Georgia,serif;color:var(--blue)}
+.find div.r b{color:var(--red)}
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}
+.note{font-size:15px;color:var(--mute);max-width:75ch}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th,td{padding:4px 6px;border-bottom:1px solid var(--line);text-align:left}
+th{font-weight:600;color:var(--mute);font-size:13px}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+h3{font:600 18px/1.2 Literata,Georgia,serif;margin:18px 0 6px}
+@media(max-width:700px){.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<section class="band top"><div class="wrap">
+<p><a href="index.html">Back to the map</a></p>
+<h1>In the southwest monsoon the Indian Ocean world grows by a quarter</h1>
+<p class="lede">The map redraws 91 places, from Mombasa to Ayutthaya and from Kabul to Male, so that distance on the page stands for days of travel for a merchant by sail, road and river before engines. The median journey between two places is 63 days with departures in the winter monsoon and 78 in the summer monsoon.</p>
+<p class="lede">On the map you can switch the season, slide between geography and travel time, choose between the best fit map for all places and the whole map seen from one place, and colour places by days, by the change between seasons or by how badly the flat map fits them. It opens on Gwadar, on the Makran coast. Click any place to stand there instead.</p>
+</div></section>
+
+<section class="band"><div class="wrap">
+<h2>What the two seasons show</h2>
+<div class="find">
+  <div class="r"><b>63 → 78 days</b>Median journey between two places, averaged both ways, leaving in the winter monsoon and then in the summer monsoon. 69% of all journeys are slower in summer and 24% faster.</div>
+  <div><b>0.11 and 0.16</b>Kruskal stress of the best fit map in winter and in summer. A flat sheet holds the winter world well. Summer, with the west coast of India closed, tears it.</div>
+  <div class="r"><b>12 → 45 days</b>Gwadar to Thatta, winter then summer. Muscat (8), Hormuz (12), Isfahan (37) and Kalat (46) do not change, so from the Makran coast the Gulf and Persia stay put while Sind and India drift away.</div>
+  <div><b>41 out, 116 back</b>Gwadar to Aden and back in the winter monsoon. In summer it is 79 out and 56 back. The monsoon reverses which direction is near.</div>
+  <div class="r"><b>62 → 102 days</b>Average journey from Aceh, Malacca and Pegu to everywhere else, winter then summer. The Bay of Bengal and the Straits lose most to the southwest monsoon.</div>
+  <div><b>98 → 65 days</b>The same average from Aden, Mocha, Shihr and Socotra. Arabia and the Red Sea are better connected in summer, and so is Kashmir (154 → 90) once its passes open.</div>
+</div>
+</div></section>
+
+<section class="band" style="border-top:1px solid var(--line)"><div class="wrap">
+<h2>Where the best fit map is most wrong</h2>
+<p class="note">Each season's best fit map averages outbound and return journeys and places all 91 places at once, so some journeys cannot be drawn at their true length. These are the worst.</p>
+<div class="cols">
+  <div><h3>Winter monsoon</h3><p class="note">Longer than the map can show</p><div class="scroll"><table><thead><tr><th>Between</th><th class='n'>Journey</th><th class='n'>On map</th></tr></thead><tbody><tr><td>Kabul and Srinagar</td><td class='n'>97 d</td><td class='n'>48 d</td></tr><tr><td>Isfahan and Kalat</td><td class='n'>75 d</td><td class='n'>36 d</td></tr><tr><td>Kandahar and Srinagar</td><td class='n'>111 d</td><td class='n'>72 d</td></tr><tr><td>Basra and Mecca</td><td class='n'>117 d</td><td class='n'>82 d</td></tr><tr><td>Isfahan and Mecca</td><td class='n'>126 d</td><td class='n'>92 d</td></tr><tr><td>Tarim and Mombasa</td><td class='n'>58 d</td><td class='n'>24 d</td></tr></tbody></table></div><p class="note">Faster than the map shows</p><div class="scroll"><table><thead><tr><th>Between</th><th class='n'>Journey</th><th class='n'>On map</th></tr></thead><tbody><tr><td>Diu and Mombasa</td><td class='n'>68 d</td><td class='n'>90 d</td></tr><tr><td>Diu and Malindi</td><td class='n'>67 d</td><td class='n'>88 d</td></tr><tr><td>Thatta and Mombasa</td><td class='n'>82 d</td><td class='n'>103 d</td></tr><tr><td>Sehwan and Mombasa</td><td class='n'>90 d</td><td class='n'>111 d</td></tr><tr><td>Thatta and Malindi</td><td class='n'>81 d</td><td class='n'>101 d</td></tr><tr><td>Sehwan and Malindi</td><td class='n'>89 d</td><td class='n'>110 d</td></tr></tbody></table></div></div>
+  <div><h3>Summer monsoon</h3><p class="note">Longer than the map can show</p><div class="scroll"><table><thead><tr><th>Between</th><th class='n'>Journey</th><th class='n'>On map</th></tr></thead><tbody><tr><td>Sana&#x27;a and Mombasa</td><td class='n'>67 d</td><td class='n'>13 d</td></tr><tr><td>Sana&#x27;a and Malindi</td><td class='n'>66 d</td><td class='n'>13 d</td></tr><tr><td>Mecca and Mombasa</td><td class='n'>79 d</td><td class='n'>30 d</td></tr><tr><td>Basra and Mecca</td><td class='n'>111 d</td><td class='n'>63 d</td></tr><tr><td>Mecca and Malindi</td><td class='n'>78 d</td><td class='n'>30 d</td></tr><tr><td>Basra and Jeddah</td><td class='n'>106 d</td><td class='n'>60 d</td></tr></tbody></table></div><p class="note">Faster than the map shows</p><div class="scroll"><table><thead><tr><th>Between</th><th class='n'>Journey</th><th class='n'>On map</th></tr></thead><tbody><tr><td>Bandar Abbas and Ayutthaya</td><td class='n'>115 d</td><td class='n'>146 d</td></tr><tr><td>Hormuz and Ayutthaya</td><td class='n'>114 d</td><td class='n'>146 d</td></tr><tr><td>Kerman and Ayutthaya</td><td class='n'>143 d</td><td class='n'>174 d</td></tr><tr><td>Shiraz and Ayutthaya</td><td class='n'>128 d</td><td class='n'>160 d</td></tr><tr><td>Lar and Ayutthaya</td><td class='n'>121 d</td><td class='n'>152 d</td></tr><tr><td>Muscat and Ayutthaya</td><td class='n'>111 d</td><td class='n'>142 d</td></tr></tbody></table></div></div>
+</div>
+</div></section>
+
+<section class="band" style="border-top:1px solid var(--line)"><div class="wrap cols">
+<div><h2>How it was made</h2>
+<p class="note">Travel times come from a seasonal network model. Sea legs are routed on a 0.1° ocean grid and may sail only inside seasonal windows drawn from Barret's 1584 monsoon calendar, Tavernier, al Mahri and Bay of Bengal sources. Land and river legs use attested journey times from Tavernier and the English factory records where they exist, and terrain rates elsewhere. Rates were then fitted to 109 dated journeys from an attestation register of travellers, merchants, armies, fleets and missionaries, and tested by leaving each journey out of its own fit. 60% of attested times fall within a factor of 1.5 of the model, and 85% within a factor of 2.</p>
+<p class="note">Each season averages departures every seven days: 1 November to 28 February for the winter monsoon, 1 June to 30 September for the summer monsoon. <b>From one place</b> keeps every place on its true compass bearing from the chosen place and sets its distance by the days to reach it. The coast between places is moved by interpolating days per kilometre. <b>Best fit</b> averages outbound and return journeys and fits them to a plane by metric MDS, both seasons on one scale (1 day = 33 km of map), so the slower season draws larger. The coast is stretched with a smoothed thin plate spline.</p>
+<p class="note">Mountains, deserts and rivers come from Natural Earth 1:10m physical regions and rivers, clipped to the land within reach of the network. They move with the coast in both views. Mountain and desert shapes are broad label areas, not surveyed edges, so read them as where a range or a sand sea lies, not where it ends.</p></div>
+<div><h2>Read with care</h2>
+<p class="note">Times are for a merchant moving with caravans or merchant ships. Armies, carts and couriers moved at other speeds. The Makran and Baluchistan roads are estimates from terrain rates, and the sailing seasons out of the Makran ports, the Red Sea and the Bengal coast are partly modelling assumptions. There is no coastal road from Gwadar to Sind by Las Bela yet, so in summer Thatta is reached the long way. Short coastal hops are still too slow in the model. In the view from one place, coast far from any place is left out, and dots sit exactly while the coast between them is an approximation.</p>
+<p class="note">The register, the model, its parameters and every source are published with the map. Register records have been read twice from the texts. None has yet been checked by hand against the printed edition.</p></div>
+</div></section>
+</body>
+</html>

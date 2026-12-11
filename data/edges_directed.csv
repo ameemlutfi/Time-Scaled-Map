@@ -1,0 +1,465 @@
+src,dst,mode,km,base_days,season_rule,departure_windows,source_id,note
+JED,MOC,sea_coastal,1081.9,17.5,R15b out of the Red Sea,01 Jan-31 Dec (fair),MODEL,
+MOC,JED,sea_coastal,1081.9,17.5,R15a into the Red Sea,01 Oct-15 May (working),MODEL,
+JED,MSW,sea_coastal,666.2,11.2,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+MSW,JED,sea_coastal,666.2,11.2,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+MSW,MOC,sea_coastal,506.0,8.7,R15b out of the Red Sea,01 Jan-31 Dec (fair),MODEL,
+MOC,MSW,sea_coastal,506.0,8.7,R15a into the Red Sea,01 Oct-15 May (working),MODEL,
+MOC,ADN,sea_coastal,272.3,5.2,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+ADN,MOC,sea_coastal,272.3,5.2,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+MOC,ZEI,sea_coastal,240.1,4.7,R12 short coastal,01 Jan-31 Dec (coastal),MODEL,
+ZEI,MOC,sea_coastal,240.1,4.7,R12 short coastal,01 Jan-31 Dec (coastal),MODEL,
+ADN,ZEI,sea_coastal,228.6,4.5,R12 short coastal,01 Jan-31 Dec (coastal),MODEL,
+ZEI,ADN,sea_coastal,228.6,4.5,R12 short coastal,01 Jan-31 Dec (coastal),MODEL,
+ADN,BER,sea_coastal,260.2,5.0,R12 short coastal,01 Jan-31 Dec (coastal),MODEL,
+BER,ADN,sea_coastal,260.2,5.0,R12 short coastal,01 Jan-31 Dec (coastal),MODEL,
+ZEI,BER,sea_coastal,194.8,4.0,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+BER,ZEI,sea_coastal,194.8,4.0,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+ADN,SHR,sea_coastal,591.8,10.0,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+SHR,ADN,sea_coastal,591.8,10.0,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+SHR,ZFR,sea_coastal,586.5,10.0,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+ZFR,SHR,sea_coastal,586.5,10.0,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+SHR,SOC,sea_coastal,562.3,9.6,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+SOC,SHR,sea_coastal,562.3,9.6,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+ZFR,MCT,sea_coastal,1133.8,18.3,R05b Arabia to Gulf,01 Apr-20 May (working); 15 Aug-15 Oct (working),MODEL,
+MCT,ZFR,sea_coastal,1133.8,18.3,R05a Gulf to Arabia,01 Nov-15 Mar (fair),BAR1584;MODEL,
+ZFR,SOC,sea_coastal,487.0,8.4,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+SOC,ZFR,sea_coastal,487.0,8.4,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+MCT,HRM,sea_coastal,459.0,8.0,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+HRM,MCT,sea_coastal,459.0,8.0,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+MCT,BAB,sea_coastal,481.5,8.3,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+BAB,MCT,sea_coastal,481.5,8.3,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+HRM,BSR,sea_coastal,1073.2,19.5,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+BSR,HRM,sea_coastal,1073.2,19.5,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+BAB,BSR,sea_coastal,1048.0,19.1,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+BSR,BAB,sea_coastal,1048.0,19.1,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+MCT,GWD,sea_coastal,449.4,7.9,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+GWD,MCT,sea_coastal,449.4,7.9,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+GWD,HRM,sea_coastal,728.1,12.1,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+HRM,GWD,sea_coastal,728.1,12.1,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+GWD,BAB,sea_coastal,750.6,12.5,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+BAB,GWD,sea_coastal,750.6,12.5,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+GWD,LHB,sea_coastal,527.9,9.1,R02 Gulf to India,01 Mar-25 Apr (fair); 01 Sep-28 Feb (working),TAV1676;BAR1584;GUJ2024;BEA2019,
+LHB,GWD,sea_coastal,527.9,9.1,R01 India to Gulf,01 Oct-28 Feb (fair),TAV1676,
+BER,MOG,sea_coastal,2163.4,34.1,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+MOG,BER,sea_coastal,2163.4,34.1,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+MOG,MAL,sea_coastal,817.6,13.5,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+MAL,MOG,sea_coastal,817.6,13.5,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+MAL,MOM,sea_coastal,111.9,2.7,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+MOM,MAL,sea_coastal,111.9,2.7,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+LHB,DIU,sea_coastal,603.4,10.2,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+DIU,LHB,sea_coastal,603.4,10.2,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+DIU,CMB,sea_coastal,291.4,6.5,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+CMB,DIU,sea_coastal,291.4,6.5,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+DIU,SUR,sea_coastal,206.4,5.2,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+SUR,DIU,sea_coastal,206.4,5.2,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+CMB,BRC,sea_coastal,116.1,4.8,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+BRC,CMB,sea_coastal,116.1,4.8,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+BRC,SUR,sea_coastal,93.4,4.5,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+SUR,BRC,sea_coastal,93.4,4.5,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+SUR,DAM,sea_coastal,66.7,3.0,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+DAM,SUR,sea_coastal,66.7,3.0,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+DAM,BAS,sea_coastal,138.9,3.1,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+BAS,DAM,sea_coastal,138.9,3.1,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+BAS,CHL,sea_coastal,97.4,2.5,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+CHL,BAS,sea_coastal,97.4,2.5,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+CHL,DAB,sea_coastal,123.9,2.9,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+DAB,CHL,sea_coastal,123.9,2.9,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+DAB,GOA,sea_coastal,279.1,6.3,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+GOA,DAB,sea_coastal,279.1,6.3,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+GOA,BTK,sea_coastal,181.8,4.8,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+BTK,GOA,sea_coastal,181.8,4.8,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+BTK,MNG,sea_coastal,139.9,3.1,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+MNG,BTK,sea_coastal,139.9,3.1,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+MNG,CLT,sea_coastal,217.9,4.3,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+CLT,MNG,sea_coastal,217.9,4.3,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+CLT,COK,sea_coastal,155.8,3.4,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+COK,CLT,sea_coastal,155.8,3.4,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+COK,QLN,sea_coastal,156.0,3.4,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+QLN,COK,sea_coastal,156.0,3.4,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+QLN,TUT,sea_coastal,287.2,5.4,R12 short coastal,01 Jan-31 Dec (coastal),MODEL,
+TUT,QLN,sea_coastal,287.2,5.4,R12 short coastal,01 Jan-31 Dec (coastal),MODEL,
+QLN,COL,sea_coastal,462.6,8.1,R12 short coastal,01 Jan-31 Dec (coastal),MODEL,
+COL,QLN,sea_coastal,462.6,8.1,R12 short coastal,01 Jan-31 Dec (coastal),MODEL,
+QLN,GAL,sea_coastal,533.0,9.1,R12 short coastal,01 Jan-31 Dec (coastal),MODEL,
+GAL,QLN,sea_coastal,533.0,9.1,R12 short coastal,01 Jan-31 Dec (coastal),MODEL,
+COK,MLE,sea_coastal,779.3,12.9,R12 short coastal,01 Jan-31 Dec (coastal),MODEL,
+MLE,COK,sea_coastal,779.3,12.9,R12 short coastal,01 Jan-31 Dec (coastal),MODEL,
+CLT,MLE,sea_coastal,890.1,14.6,R12 short coastal,01 Jan-31 Dec (coastal),MODEL,
+MLE,CLT,sea_coastal,890.1,14.6,R12 short coastal,01 Jan-31 Dec (coastal),MODEL,
+GAL,MLE,sea_coastal,817.9,13.5,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+MLE,GAL,sea_coastal,817.9,13.5,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+TUT,COL,sea_coastal,295.0,5.5,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+COL,TUT,sea_coastal,295.0,5.5,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+TUT,JAF,sea_coastal,1146.0,18.5,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+JAF,TUT,sea_coastal,1146.0,18.5,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+COL,GAL,sea_coastal,102.6,2.6,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+GAL,COL,sea_coastal,102.6,2.6,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+TUT,NAG,sea_coastal,1193.2,19.2,R12 short coastal,01 Jan-31 Dec (coastal),MODEL,
+NAG,TUT,sea_coastal,1193.2,19.2,R12 short coastal,01 Jan-31 Dec (coastal),MODEL,
+JAF,NAG,sea_coastal,135.8,3.1,R12 short coastal,01 Jan-31 Dec (coastal),MODEL,
+NAG,JAF,sea_coastal,135.8,3.1,R12 short coastal,01 Jan-31 Dec (coastal),MODEL,
+NAG,MAD,sea_coastal,277.9,5.2,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+MAD,NAG,sea_coastal,277.9,5.2,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+MAD,PUL,sea_coastal,44.5,1.7,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+PUL,MAD,sea_coastal,44.5,1.7,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+PUL,MSP,sea_coastal,339.2,6.2,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+MSP,PUL,sea_coastal,339.2,6.2,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+MSP,BLS,sea_coastal,924.0,16.1,R11b Coromandel to Bengal,01 Mar-30 Sep (fair),MODEL,
+BLS,MSP,sea_coastal,924.0,16.1,R11a Bengal to Coromandel,15 Oct-31 Mar (fair),MODEL,
+BLS,HUG,sea_coastal,149.1,7.4,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+HUG,BLS,sea_coastal,149.1,7.4,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+HUG,CTG,sea_coastal,478.2,12.4,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+CTG,HUG,sea_coastal,478.2,12.4,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+CTG,MRU,sea_coastal,280.2,8.4,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+MRU,CTG,sea_coastal,280.2,8.4,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+MRU,SYR,sea_coastal,834.2,16.8,R09 Bay west to east,15 Jan-15 Feb (fair); 01 Apr-20 Sep (fair),CTP;VGL2008;PRA,
+SYR,MRU,sea_coastal,834.2,16.8,R10 Bay east to west,15 Nov-22 Mar (fair),VGL2008;CTP;PRA,
+SYR,MRG,sea_coastal,541.2,10.3,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+MRG,SYR,sea_coastal,541.2,10.3,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+MRG,KED,sea_coastal,813.8,13.4,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+KED,MRG,sea_coastal,813.8,13.4,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+KED,ACH,sea_coastal,564.9,9.6,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+ACH,KED,sea_coastal,564.9,9.6,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+KED,MLK,sea_coastal,556.2,9.5,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+MLK,KED,sea_coastal,556.2,9.5,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+ACH,MLK,sea_coastal,926.1,15.1,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+MLK,ACH,sea_coastal,926.1,15.1,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+MRG,ACH,sea_coastal,901.2,14.8,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+ACH,MRG,sea_coastal,901.2,14.8,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+ADN,SUR,sea_crossing,3346.1,29.9,R04 Red Sea/Aden to India,01 Mar-20 Apr (fair); 20 Jul-10 Sep (fair),BEA2019;BAR1584,
+SUR,ADN,sea_crossing,3346.1,29.9,R03 India to Red Sea/Aden,25 Aug-20 Mar (fair),BAR1584;BEA2019;ATT2026:HAW-06,
+ADN,DIU,sea_crossing,3137.0,27.1,R04 Red Sea/Aden to India,01 Mar-20 Apr (fair); 20 Jul-10 Sep (fair),BEA2019;BAR1584,
+DIU,ADN,sea_crossing,3137.0,27.1,R03 India to Red Sea/Aden,25 Aug-20 Mar (fair),BAR1584;BEA2019;ATT2026:HAW-06,
+ADN,GOA,sea_crossing,3227.5,28.9,R04 Red Sea/Aden to India,01 Mar-20 Apr (fair); 20 Jul-10 Sep (fair),BEA2019;BAR1584,
+GOA,ADN,sea_crossing,3227.5,28.9,R03 India to Red Sea/Aden,25 Aug-20 Mar (fair),BAR1584;BEA2019;ATT2026:HAW-06,
+ADN,CLT,sea_crossing,3410.5,29.4,R04 Red Sea/Aden to India,01 Mar-20 Apr (fair); 20 Jul-10 Sep (fair),BEA2019;BAR1584,
+CLT,ADN,sea_crossing,3410.5,29.4,R03 India to Red Sea/Aden,25 Aug-20 Mar (fair),BAR1584;BEA2019;ATT2026:HAW-06,
+MOC,SUR,sea_crossing,3624.5,32.2,R04 Red Sea/Aden to India,01 Mar-20 Apr (fair); 20 Jul-10 Sep (fair),BEA2019;BAR1584,
+SUR,MOC,sea_crossing,3624.5,32.2,R03 India to Red Sea/Aden,25 Aug-20 Mar (fair),BAR1584;BEA2019;ATT2026:HAW-06,
+MOC,DIU,sea_crossing,3414.5,29.4,R04 Red Sea/Aden to India,01 Mar-20 Apr (fair); 20 Jul-10 Sep (fair),BEA2019;BAR1584,
+DIU,MOC,sea_crossing,3414.5,29.4,R03 India to Red Sea/Aden,25 Aug-20 Mar (fair),BAR1584;BEA2019;ATT2026:HAW-06,
+MOC,GOA,sea_crossing,3495.6,31.1,R04 Red Sea/Aden to India,01 Mar-20 Apr (fair); 20 Jul-10 Sep (fair),BEA2019;BAR1584,
+GOA,MOC,sea_crossing,3495.6,31.1,R03 India to Red Sea/Aden,25 Aug-20 Mar (fair),BAR1584;BEA2019;ATT2026:HAW-06,
+MOC,CLT,sea_crossing,3664.6,31.5,R04 Red Sea/Aden to India,01 Mar-20 Apr (fair); 20 Jul-10 Sep (fair),BEA2019;BAR1584,
+CLT,MOC,sea_crossing,3664.6,31.5,R03 India to Red Sea/Aden,25 Aug-20 Mar (fair),BAR1584;BEA2019;ATT2026:HAW-06,
+MOC,MSP,sea_crossing,5742.9,48.8,R07 west to Bay/Straits,20 Mar-05 May (fair); 08 Aug-30 Sep (fair),BEA2019;BAR1584,
+MSP,MOC,sea_crossing,5742.9,48.8,R08 Bay/Straits to west,01 Dec-01 Mar (reach); 01 Sep-25 Sep (reach),BAR1584,
+JED,SUR,sea_crossing,4734.6,41.4,R04 Red Sea/Aden to India,01 Mar-20 Apr (fair); 20 Jul-10 Sep (fair),BEA2019;BAR1584,
+SUR,JED,sea_crossing,4734.6,41.4,R03 India to Red Sea/Aden,25 Aug-20 Mar (fair),BAR1584;BEA2019;ATT2026:HAW-06,
+JED,DIU,sea_crossing,4522.0,38.6,R04 Red Sea/Aden to India,01 Mar-20 Apr (fair); 20 Jul-10 Sep (fair),BEA2019;BAR1584,
+DIU,JED,sea_crossing,4522.0,38.6,R03 India to Red Sea/Aden,25 Aug-20 Mar (fair),BAR1584;BEA2019;ATT2026:HAW-06,
+SHR,SUR,sea_crossing,2730.2,24.7,R04 Red Sea/Aden to India,01 Mar-20 Apr (fair); 20 Jul-10 Sep (fair),BEA2019;BAR1584,
+SUR,SHR,sea_crossing,2730.2,24.7,R03 India to Red Sea/Aden,25 Aug-20 Mar (fair),BAR1584;BEA2019;ATT2026:HAW-06,
+SHR,CLT,sea_crossing,2995.2,25.9,R04 Red Sea/Aden to India,01 Mar-20 Apr (fair); 20 Jul-10 Sep (fair),BEA2019;BAR1584,
+CLT,SHR,sea_crossing,2995.2,25.9,R03 India to Red Sea/Aden,25 Aug-20 Mar (fair),BAR1584;BEA2019;ATT2026:HAW-06,
+SOC,GOA,sea_crossing,2273.5,20.9,R04 Red Sea/Aden to India,01 Mar-20 Apr (fair); 20 Jul-10 Sep (fair),BEA2019;BAR1584,
+GOA,SOC,sea_crossing,2273.5,20.9,R03 India to Red Sea/Aden,25 Aug-20 Mar (fair),BAR1584;BEA2019;ATT2026:HAW-06,
+SOC,MOG,sea_crossing,1642.0,14.7,R06c Arabia to East Africa,15 Oct-31 Mar (fair),MODEL,
+MOG,SOC,sea_crossing,1642.0,14.7,R06d East Africa to Arabia,01 Apr-30 Sep (fair),MODEL,
+HRM,SUR,sea_crossing,2020.9,18.8,R02 Gulf to India,01 Mar-25 Apr (fair); 01 Sep-28 Feb (working),TAV1676;BAR1584;GUJ2024;BEA2019,
+SUR,HRM,sea_crossing,2020.9,18.8,R01 India to Gulf,01 Oct-28 Feb (fair),TAV1676,
+HRM,DIU,sea_crossing,1814.4,16.1,R02 Gulf to India,01 Mar-25 Apr (fair); 01 Sep-28 Feb (working),TAV1676;BAR1584;GUJ2024;BEA2019,
+DIU,HRM,sea_crossing,1814.4,16.1,R01 India to Gulf,01 Oct-28 Feb (fair),TAV1676,
+HRM,GOA,sea_crossing,2402.6,22.0,R02 Gulf to India,01 Mar-25 Apr (fair); 01 Sep-28 Feb (working),TAV1676;BAR1584;GUJ2024;BEA2019,
+GOA,HRM,sea_crossing,2402.6,22.0,R01 India to Gulf,01 Oct-28 Feb (fair),TAV1676,
+HRM,CHL,sea_crossing,2143.3,18.8,R02 Gulf to India,01 Mar-25 Apr (fair); 01 Sep-28 Feb (working),TAV1676;BAR1584;GUJ2024;BEA2019,
+CHL,HRM,sea_crossing,2143.3,18.8,R01 India to Gulf,01 Oct-28 Feb (fair),TAV1676,
+HRM,LHB,sea_crossing,1236.0,11.3,R02 Gulf to India,01 Mar-25 Apr (fair); 01 Sep-28 Feb (working),TAV1676;BAR1584;GUJ2024;BEA2019,
+LHB,HRM,sea_crossing,1236.0,11.3,R01 India to Gulf,01 Oct-28 Feb (fair),TAV1676,
+BAB,SUR,sea_crossing,2045.6,19.0,R02 Gulf to India,01 Mar-25 Apr (fair); 01 Sep-28 Feb (working),TAV1676;BAR1584;GUJ2024;BEA2019,
+SUR,BAB,sea_crossing,2045.6,19.0,R01 India to Gulf,01 Oct-28 Feb (fair),TAV1676,
+BAB,LHB,sea_crossing,1258.5,11.5,R02 Gulf to India,01 Mar-25 Apr (fair); 01 Sep-28 Feb (working),TAV1676;BAR1584;GUJ2024;BEA2019,
+LHB,BAB,sea_crossing,1258.5,11.5,R01 India to Gulf,01 Oct-28 Feb (fair),TAV1676,
+BAB,GOA,sea_crossing,2425.8,22.2,R02 Gulf to India,01 Mar-25 Apr (fair); 01 Sep-28 Feb (working),TAV1676;BAR1584;GUJ2024;BEA2019,
+GOA,BAB,sea_crossing,2425.8,22.2,R01 India to Gulf,01 Oct-28 Feb (fair),TAV1676,
+BAB,MSP,sea_crossing,4893.4,41.7,R07 west to Bay/Straits,20 Mar-05 May (fair); 08 Aug-30 Sep (fair),BEA2019;BAR1584,
+MSP,BAB,sea_crossing,4893.4,41.7,R08 Bay/Straits to west,01 Dec-01 Mar (reach); 01 Sep-25 Sep (reach),BAR1584,
+HRM,MSP,sea_crossing,4869.9,41.5,R07 west to Bay/Straits,20 Mar-05 May (fair); 08 Aug-30 Sep (fair),BEA2019;BAR1584,
+MSP,HRM,sea_crossing,4869.9,41.5,R08 Bay/Straits to west,01 Dec-01 Mar (reach); 01 Sep-25 Sep (reach),BAR1584,
+MCT,SUR,sea_crossing,1610.0,15.4,R02 Gulf to India,01 Mar-25 Apr (fair); 01 Sep-28 Feb (working),TAV1676;BAR1584;GUJ2024;BEA2019,
+SUR,MCT,sea_crossing,1610.0,15.4,R01 India to Gulf,01 Oct-28 Feb (fair),TAV1676,
+MCT,DIU,sea_crossing,1403.5,12.7,R02 Gulf to India,01 Mar-25 Apr (fair); 01 Sep-28 Feb (working),TAV1676;BAR1584;GUJ2024;BEA2019,
+DIU,MCT,sea_crossing,1403.5,12.7,R01 India to Gulf,01 Oct-28 Feb (fair),TAV1676,
+MCT,CLT,sea_crossing,2407.4,21.0,R02 Gulf to India,01 Mar-25 Apr (fair); 01 Sep-28 Feb (working),TAV1676;BAR1584;GUJ2024;BEA2019,
+CLT,MCT,sea_crossing,2407.4,21.0,R01 India to Gulf,01 Oct-28 Feb (fair),TAV1676,
+BSR,SUR,sea_crossing,2993.8,29.0,R02 Gulf to India,01 Mar-25 Apr (fair); 01 Sep-28 Feb (working),TAV1676;BAR1584;GUJ2024;BEA2019,
+SUR,BSR,sea_crossing,2993.8,29.0,R01 India to Gulf,01 Oct-28 Feb (fair),TAV1676,
+MOM,GOA,sea_crossing,4676.7,40.9,R06b East Africa to India/Gulf,25 Mar-05 May (fair); 01 Aug-15 Sep (fair),BAR1584;MODEL,
+GOA,MOM,sea_crossing,4676.7,40.9,R06a India/Gulf to East Africa,01 Nov-28 Feb (fair),BAR1584,
+MAL,GOA,sea_crossing,4582.4,40.2,R06b East Africa to India/Gulf,25 Mar-05 May (fair); 01 Aug-15 Sep (fair),BAR1584;MODEL,
+GOA,MAL,sea_crossing,4582.4,40.2,R06a India/Gulf to East Africa,01 Nov-28 Feb (fair),BAR1584,
+MAL,DIU,sea_crossing,4487.4,38.3,R06b East Africa to India/Gulf,25 Mar-05 May (fair); 01 Aug-15 Sep (fair),BAR1584;MODEL,
+DIU,MAL,sea_crossing,4487.4,38.3,R06a India/Gulf to East Africa,01 Nov-28 Feb (fair),BAR1584,
+MOG,DIU,sea_crossing,3660.4,31.4,R06b East Africa to India/Gulf,25 Mar-05 May (fair); 01 Aug-15 Sep (fair),BAR1584;MODEL,
+DIU,MOG,sea_crossing,3660.4,31.4,R06a India/Gulf to East Africa,01 Nov-28 Feb (fair),BAR1584,
+MAL,CLT,sea_crossing,4610.5,39.4,R06b East Africa to India/Gulf,25 Mar-05 May (fair); 01 Aug-15 Sep (fair),BAR1584;MODEL,
+CLT,MAL,sea_crossing,4610.5,39.4,R06a India/Gulf to East Africa,01 Nov-28 Feb (fair),BAR1584,
+SUR,ACH,sea_crossing,3775.8,33.4,R07 west to Bay/Straits,20 Mar-05 May (fair); 08 Aug-30 Sep (fair),BEA2019;BAR1584,
+ACH,SUR,sea_crossing,3775.8,33.4,R08 Bay/Straits to west,01 Dec-01 Mar (reach); 01 Sep-25 Sep (reach),BAR1584,
+SUR,MLK,sea_crossing,4701.8,41.1,R07 west to Bay/Straits,20 Mar-05 May (fair); 08 Aug-30 Sep (fair),BEA2019;BAR1584,
+MLK,SUR,sea_crossing,4701.8,41.1,R08 Bay/Straits to west,01 Dec-01 Mar (reach); 01 Sep-25 Sep (reach),BAR1584,
+GOA,MLK,sea_crossing,4002.7,35.3,R07 west to Bay/Straits,20 Mar-05 May (fair); 08 Aug-30 Sep (fair),BEA2019;BAR1584,
+MLK,GOA,sea_crossing,4002.7,35.3,R08 Bay/Straits to west,01 Dec-01 Mar (reach); 01 Sep-25 Sep (reach),BAR1584,
+GOA,SYR,sea_crossing,3654.3,33.5,R07 west to Bay/Straits,20 Mar-05 May (fair); 08 Aug-30 Sep (fair),BEA2019;BAR1584,
+SYR,GOA,sea_crossing,3654.3,33.5,R08 Bay/Straits to west,01 Dec-01 Mar (reach); 01 Sep-25 Sep (reach),BAR1584,
+CLT,ACH,sea_crossing,2535.8,22.1,R07 west to Bay/Straits,20 Mar-05 May (fair); 08 Aug-30 Sep (fair),BEA2019;BAR1584,
+ACH,CLT,sea_crossing,2535.8,22.1,R08 Bay/Straits to west,01 Dec-01 Mar (reach); 01 Sep-25 Sep (reach),BAR1584,
+COK,MLK,sea_crossing,3314.8,28.6,R07 west to Bay/Straits,20 Mar-05 May (fair); 08 Aug-30 Sep (fair),BEA2019;BAR1584,
+MLK,COK,sea_crossing,3314.8,28.6,R08 Bay/Straits to west,01 Dec-01 Mar (reach); 01 Sep-25 Sep (reach),BAR1584,
+MOC,ACH,sea_crossing,6110.9,51.8,R07 west to Bay/Straits,20 Mar-05 May (fair); 08 Aug-30 Sep (fair),BEA2019;BAR1584,
+ACH,MOC,sea_crossing,6110.9,51.8,R08 Bay/Straits to west,01 Dec-01 Mar (reach); 01 Sep-25 Sep (reach),BAR1584,
+DIU,MLK,sea_crossing,4718.7,40.3,R07 west to Bay/Straits,20 Mar-05 May (fair); 08 Aug-30 Sep (fair),BEA2019;BAR1584,
+MLK,DIU,sea_crossing,4718.7,40.3,R08 Bay/Straits to west,01 Dec-01 Mar (reach); 01 Sep-25 Sep (reach),BAR1584,
+SUR,MSP,sea_crossing,3407.7,30.4,R07 west to Bay/Straits,20 Mar-05 May (fair); 08 Aug-30 Sep (fair),BEA2019;BAR1584,
+MSP,SUR,sea_crossing,3407.7,30.4,R08 Bay/Straits to west,01 Dec-01 Mar (reach); 01 Sep-25 Sep (reach),BAR1584,
+GOA,HUG,sea_crossing,3594.7,35.0,R07 west to Bay/Straits,20 Mar-05 May (fair); 08 Aug-30 Sep (fair),BEA2019;BAR1584,
+HUG,GOA,sea_crossing,3594.7,35.0,R08 Bay/Straits to west,01 Dec-01 Mar (reach); 01 Sep-25 Sep (reach),BAR1584,
+MSP,SYR,sea_crossing,1674.7,16.0,R09 Bay west to east,15 Jan-15 Feb (fair); 01 Apr-20 Sep (fair),CTP;VGL2008;PRA,
+SYR,MSP,sea_crossing,1674.7,16.0,R10 Bay east to west,15 Nov-22 Mar (fair),VGL2008;CTP;PRA,
+MSP,MRG,sea_crossing,2039.4,18.0,R09 Bay west to east,15 Jan-15 Feb (fair); 01 Apr-20 Sep (fair),CTP;VGL2008;PRA,
+MRG,MSP,sea_crossing,2039.4,18.0,R10 Bay east to west,15 Nov-22 Mar (fair),VGL2008;CTP;PRA,
+MSP,ACH,sea_crossing,2031.3,17.9,R09 Bay west to east,15 Jan-15 Feb (fair); 01 Apr-20 Sep (fair),CTP;VGL2008;PRA,
+ACH,MSP,sea_crossing,2031.3,17.9,R10 Bay east to west,15 Nov-22 Mar (fair),VGL2008;CTP;PRA,
+PUL,ACH,sea_crossing,2008.6,17.7,R09 Bay west to east,15 Jan-15 Feb (fair); 01 Apr-20 Sep (fair),CTP;VGL2008;PRA,
+ACH,PUL,sea_crossing,2008.6,17.7,R10 Bay east to west,15 Nov-22 Mar (fair),VGL2008;CTP;PRA,
+PUL,MLK,sea_crossing,2934.5,25.4,R09 Bay west to east,15 Jan-15 Feb (fair); 01 Apr-20 Sep (fair),CTP;VGL2008;PRA,
+MLK,PUL,sea_crossing,2934.5,25.4,R10 Bay east to west,15 Nov-22 Mar (fair),VGL2008;CTP;PRA,
+NAG,ACH,sea_crossing,1939.6,17.1,R09 Bay west to east,15 Jan-15 Feb (fair); 01 Apr-20 Sep (fair),CTP;VGL2008;PRA,
+ACH,NAG,sea_crossing,1939.6,17.1,R10 Bay east to west,15 Nov-22 Mar (fair),VGL2008;CTP;PRA,
+NAG,MLK,sea_crossing,2865.5,24.8,R09 Bay west to east,15 Jan-15 Feb (fair); 01 Apr-20 Sep (fair),CTP;VGL2008;PRA,
+MLK,NAG,sea_crossing,2865.5,24.8,R10 Bay east to west,15 Nov-22 Mar (fair),VGL2008;CTP;PRA,
+NAG,KED,sea_crossing,2457.7,21.4,R09 Bay west to east,15 Jan-15 Feb (fair); 01 Apr-20 Sep (fair),CTP;VGL2008;PRA,
+KED,NAG,sea_crossing,2457.7,21.4,R10 Bay east to west,15 Nov-22 Mar (fair),VGL2008;CTP;PRA,
+MAD,SYR,sea_crossing,1886.5,17.7,R09 Bay west to east,15 Jan-15 Feb (fair); 01 Apr-20 Sep (fair),CTP;VGL2008;PRA,
+SYR,MAD,sea_crossing,1886.5,17.7,R10 Bay east to west,15 Nov-22 Mar (fair),VGL2008;CTP;PRA,
+HUG,SYR,sea_crossing,1243.7,15.5,R09 Bay west to east,15 Jan-15 Feb (fair); 01 Apr-20 Sep (fair),CTP;VGL2008;PRA,
+SYR,HUG,sea_crossing,1243.7,15.5,R10 Bay east to west,15 Nov-22 Mar (fair),VGL2008;CTP;PRA,
+HUG,MLK,sea_crossing,2857.6,27.9,R09 Bay west to east,15 Jan-15 Feb (fair); 01 Apr-20 Sep (fair),CTP;VGL2008;PRA,
+MLK,HUG,sea_crossing,2857.6,27.9,R10 Bay east to west,15 Nov-22 Mar (fair),VGL2008;CTP;PRA,
+HUG,ACH,sea_crossing,2142.4,21.9,R09 Bay west to east,15 Jan-15 Feb (fair); 01 Apr-20 Sep (fair),CTP;VGL2008;PRA,
+ACH,HUG,sea_crossing,2142.4,21.9,R10 Bay east to west,15 Nov-22 Mar (fair),VGL2008;CTP;PRA,
+BLS,ACH,sea_crossing,2113.2,19.6,R09 Bay west to east,15 Jan-15 Feb (fair); 01 Apr-20 Sep (fair),CTP;VGL2008;PRA,
+ACH,BLS,sea_crossing,2113.2,19.6,R10 Bay east to west,15 Nov-22 Mar (fair),VGL2008;CTP;PRA,
+BLS,MRG,sea_crossing,1658.3,15.8,R09 Bay west to east,15 Jan-15 Feb (fair); 01 Apr-20 Sep (fair),CTP;VGL2008;PRA,
+MRG,BLS,sea_crossing,1658.3,15.8,R10 Bay east to west,15 Nov-22 Mar (fair),VGL2008;CTP;PRA,
+COL,ACH,sea_crossing,1802.5,16.0,R09 Bay west to east,15 Jan-15 Feb (fair); 01 Apr-20 Sep (fair),CTP;VGL2008;PRA,
+ACH,COL,sea_crossing,1802.5,16.0,R10 Bay east to west,15 Nov-22 Mar (fair),VGL2008;CTP;PRA,
+GAL,ACH,sea_crossing,1699.8,15.1,R09 Bay west to east,15 Jan-15 Feb (fair); 01 Apr-20 Sep (fair),CTP;VGL2008;PRA,
+ACH,GAL,sea_crossing,1699.8,15.1,R10 Bay east to west,15 Nov-22 Mar (fair),VGL2008;CTP;PRA,
+GAL,MLK,sea_crossing,2625.9,22.8,R09 Bay west to east,15 Jan-15 Feb (fair); 01 Apr-20 Sep (fair),CTP;VGL2008;PRA,
+MLK,GAL,sea_crossing,2625.9,22.8,R10 Bay east to west,15 Nov-22 Mar (fair),VGL2008;CTP;PRA,
+CTG,ACH,sea_crossing,2015.7,18.8,R09 Bay west to east,15 Jan-15 Feb (fair); 01 Apr-20 Sep (fair),CTP;VGL2008;PRA,
+ACH,CTG,sea_crossing,2015.7,18.8,R10 Bay east to west,15 Nov-22 Mar (fair),VGL2008;CTP;PRA,
+MLE,ACH,sea_crossing,2484.6,21.7,R09 Bay west to east,15 Jan-15 Feb (fair); 01 Apr-20 Sep (fair),CTP;VGL2008;PRA,
+ACH,MLE,sea_crossing,2484.6,21.7,R10 Bay east to west,15 Nov-22 Mar (fair),VGL2008;CTP;PRA,
+COL,MSP,sea_crossing,1434.4,12.9,R12 around Comorin,01 Jan-31 Dec (working),MODEL,
+MSP,COL,sea_crossing,1434.4,12.9,R12 around Comorin,01 Jan-31 Dec (working),MODEL,
+GAL,HUG,sea_crossing,2231.6,22.7,R11b Coromandel to Bengal,01 Mar-30 Sep (fair),MODEL,
+HUG,GAL,sea_crossing,2231.6,22.7,R11a Bengal to Coromandel,15 Oct-31 Mar (fair),MODEL,
+HNW,BTK,sea_coastal,37.7,1.6,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+BTK,HNW,sea_coastal,37.7,1.6,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+GOA,HNW,sea_coastal,144.1,4.2,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+HNW,GOA,sea_coastal,144.1,4.2,R13c same coast,01 Jan-31 Dec (coastal),MODEL,
+HNW,HRM,sea_crossing,2492.8,21.7,R01 India to Gulf,01 Oct-28 Feb (fair),TAV1676,
+HRM,HNW,sea_crossing,2492.8,21.7,R02 Gulf to India,01 Mar-25 Apr (fair); 01 Sep-28 Feb (working),TAV1676;BAR1584;GUJ2024;BEA2019,
+HNW,MCT,sea_crossing,2084.2,18.3,R01 India to Gulf,01 Oct-28 Feb (fair),TAV1676,
+MCT,HNW,sea_crossing,2084.2,18.3,R02 Gulf to India,01 Mar-25 Apr (fair); 01 Sep-28 Feb (working),TAV1676;BAR1584;GUJ2024;BEA2019,
+HNW,ADN,sea_crossing,3239.5,27.9,R03 India to Red Sea/Aden,25 Aug-20 Mar (fair),BAR1584;BEA2019;ATT2026:HAW-06,
+ADN,HNW,sea_crossing,3239.5,27.9,R04 Red Sea/Aden to India,01 Mar-20 Apr (fair); 20 Jul-10 Sep (fair),BEA2019;BAR1584,
+DAB,MOC,sea_crossing,3513.1,30.2,R03 India to Red Sea/Aden,25 Aug-20 Mar (fair),BAR1584;BEA2019;ATT2026:HAW-06,
+MOC,DAB,sea_crossing,3513.1,30.2,R04 Red Sea/Aden to India,01 Mar-20 Apr (fair); 20 Jul-10 Sep (fair),BEA2019;BAR1584,
+DAB,ADN,sea_crossing,3240.8,28.0,R03 India to Red Sea/Aden,25 Aug-20 Mar (fair),BAR1584;BEA2019;ATT2026:HAW-06,
+ADN,DAB,sea_crossing,3240.8,28.0,R04 Red Sea/Aden to India,01 Mar-20 Apr (fair); 20 Jul-10 Sep (fair),BEA2019;BAR1584,
+DAB,HRM,sea_crossing,2189.5,19.2,R01 India to Gulf,01 Oct-28 Feb (fair),TAV1676,
+HRM,DAB,sea_crossing,2189.5,19.2,R02 Gulf to India,01 Mar-25 Apr (fair); 01 Sep-28 Feb (working),TAV1676;BAR1584;GUJ2024;BEA2019,
+SOC,ADN,sea_crossing,969.9,9.1,R13 same coast,01 Jan-31 Dec (fair),MODEL,
+ADN,SOC,sea_crossing,969.9,9.1,R13 same coast,01 Jan-31 Dec (fair),MODEL,
+SUR,BUR,road/hill,476.0,14.8,monsoon x1.48089 Jun15-Sep30 (S Asia),,TAV1676;ANJ2010,allocated from chain C01
+BUR,SUR,road/hill,476.0,14.8,monsoon x1.48089 Jun15-Sep30 (S Asia),,TAV1676;ANJ2010,allocated from chain C01
+BUR,SRJ,road/hill,465.7,11.32,monsoon x1.48089 Jun15-Sep30 (S Asia),,TAV1676;ANJ2010,allocated from chain C01
+SRJ,BUR,road/hill,465.7,11.32,monsoon x1.48089 Jun15-Sep30 (S Asia),,TAV1676;ANJ2010,allocated from chain C01
+SRJ,GWL,road/plains,300.4,8.19,monsoon x1.48089 Jun15-Sep30 (S Asia),,TAV1676;ANJ2010,allocated from chain C01
+GWL,SRJ,road/plains,300.4,8.19,monsoon x1.48089 Jun15-Sep30 (S Asia),,TAV1676;ANJ2010,allocated from chain C01
+GWL,AGR,road/plains,135.2,3.69,monsoon x1.48089 Jun15-Sep30 (S Asia),,TAV1676;ANJ2010,allocated from chain C01
+AGR,GWL,road/plains,135.2,3.69,monsoon x1.48089 Jun15-Sep30 (S Asia),,TAV1676;ANJ2010,allocated from chain C01
+SUR,AUR,road/hill,403.0,11.14,monsoon x1.48089 Jun15-Sep30 (S Asia),,TAV1676,allocated from chain C02
+AUR,SUR,road/hill,403.0,11.14,monsoon x1.48089 Jun15-Sep30 (S Asia),,TAV1676,allocated from chain C02
+AUR,GOL,road/plains,531.4,15.86,monsoon x1.48089 Jun15-Sep30 (S Asia),,TAV1676,allocated from chain C02
+GOL,AUR,road/plains,531.4,15.86,monsoon x1.48089 Jun15-Sep30 (S Asia),,TAV1676,allocated from chain C02
+BUR,AUR,road/hill,248.5,5.5,monsoon x1.48089 Jun15-Sep30 (S Asia),,TAV1676,allocated from chain C12
+AUR,BUR,road/hill,248.5,5.5,monsoon x1.48089 Jun15-Sep30 (S Asia),,TAV1676,allocated from chain C12
+KDH,KBL,road/mountain,685.9,24.0,,,TAV1676,allocated from chain C03
+KBL,KDH,road/mountain,685.9,24.0,,,TAV1676,allocated from chain C03
+KBL,PSH,road/mountain,342.8,8.36,,,TAV1676,allocated from chain C04
+PSH,KBL,road/mountain,342.8,8.36,,,TAV1676,allocated from chain C04
+PSH,LHR,road/plains,465.8,13.64,,,TAV1676,allocated from chain C04
+LHR,PSH,road/plains,465.8,13.64,,,TAV1676,allocated from chain C04
+LHR,DEL,road/plains,536.6,18.0,,,TAV1676;SAHA,allocated from chain C05
+DEL,LHR,road/plains,536.6,18.0,,,TAV1676;SAHA,allocated from chain C05
+DEL,AGR,road/plains,226.4,6.0,monsoon x1.48089 Jun15-Sep30 (S Asia),,TAV1676,allocated from chain C06
+AGR,DEL,road/plains,226.4,6.0,monsoon x1.48089 Jun15-Sep30 (S Asia),,TAV1676,allocated from chain C06
+AGR,ALL,road/plains,534.7,12.0,monsoon x1.48089 Jun15-Sep30 (S Asia),,TAVTL,allocated from chain C07
+ALL,AGR,road/plains,534.7,12.0,monsoon x1.48089 Jun15-Sep30 (S Asia),,TAVTL,allocated from chain C07
+ALL,BEN,road/plains,147.1,4.0,monsoon x1.48089 Jun15-Sep30 (S Asia),,TAVTL,allocated from chain C08
+BEN,ALL,road/plains,147.1,4.0,monsoon x1.48089 Jun15-Sep30 (S Asia),,TAVTL,allocated from chain C08
+BEN,PAT,road/plains,270.9,7.0,monsoon x1.48089 Jun15-Sep30 (S Asia),,TAVTL,allocated from chain C09
+PAT,BEN,road/plains,270.9,7.0,monsoon x1.48089 Jun15-Sep30 (S Asia),,TAVTL,allocated from chain C09
+GOA,BIJ,road/hill,326.9,8.0,monsoon x1.48089 Jun15-Sep30 (S Asia),,TAV1676,allocated from chain C10
+BIJ,GOA,road/hill,326.9,8.0,monsoon x1.48089 Jun15-Sep30 (S Asia),,TAV1676,allocated from chain C10
+BIJ,GOL,road/plains,365.7,9.0,monsoon x1.48089 Jun15-Sep30 (S Asia),,TAV1676,allocated from chain C11
+GOL,BIJ,road/plains,365.7,9.0,monsoon x1.48089 Jun15-Sep30 (S Asia),,TAV1676,allocated from chain C11
+BAB,LAR,road/desert,258.4,6.0,,,POSO,allocated from chain C13
+LAR,BAB,road/desert,258.4,6.0,,,POSO,allocated from chain C13
+LAR,SHZ,road/mountain,416.0,8.0,,,POSO,allocated from chain C14
+SHZ,LAR,road/mountain,416.0,8.0,,,POSO,allocated from chain C14
+SHZ,ISF,road/mountain,522.9,10.0,,,POSO,allocated from chain C15
+ISF,SHZ,road/mountain,522.9,10.0,,,POSO,allocated from chain C15
+KRM,ISF,road/desert,749.5,25.0,,,TAV1676,allocated from chain C16
+ISF,KRM,road/desert,749.5,25.0,,,TAV1676,allocated from chain C16
+TEN,AYU,road/mountain,454.2,14.0,,,AMR2013,allocated from chain C17
+AYU,TEN,road/mountain,454.2,14.0,,,AMR2013,allocated from chain C17
+AGR,THA,road/desert,1358.1,37.5,,,ANJ2010,allocated from chain C18
+THA,AGR,road/desert,1358.1,37.5,,,ANJ2010,allocated from chain C18
+BAB,HRM,ferry,22.6,1.0,,,MODEL,short strait crossing; 1 day fixed
+HRM,BAB,ferry,22.6,1.0,,,MODEL,short strait crossing; 1 day fixed
+AGR,AJM,road/plains,431.5,12.75,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,
+AJM,AGR,road/plains,431.5,12.75,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,
+AJM,AHM,road/plains,541.9,16.02,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,
+AHM,AJM,road/plains,541.9,16.02,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,
+AHM,CMB,road/plains,99.3,2.94,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,
+CMB,AHM,road/plains,99.3,2.94,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,
+AHM,BRC,road/plains,191.1,5.65,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,via Baroda
+BRC,AHM,road/plains,191.1,5.65,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,via Baroda
+BRC,SUR,road/plains,77.4,2.29,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,Tavernier: 22 coss
+SUR,BRC,road/plains,77.4,2.29,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,Tavernier: 22 coss
+SUR,DAM,road/plains,105.1,3.11,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,
+DAM,SUR,road/plains,105.1,3.11,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,
+AHM,DIU,road/plains,382.3,11.3,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,across Kathiawar
+DIU,AHM,road/plains,382.3,11.3,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,across Kathiawar
+DAM,BAS,road/plains,150.7,4.45,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,
+BAS,DAM,road/plains,150.7,4.45,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,
+BAS,CHL,road/plains,109.7,3.24,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,
+CHL,BAS,road/plains,109.7,3.24,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,
+CHL,AUR,road/hill,396.3,18.01,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,Ghats
+AUR,CHL,road/hill,396.3,18.01,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,Ghats
+DAB,BIJ,road/hill,381.7,17.35,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,Ghats
+BIJ,DAB,road/hill,381.7,17.35,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,Ghats
+GOL,MSP,road/hill,432.4,19.65,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,no wheeled carriages (Tavernier); rate-based estimate
+MSP,GOL,road/hill,432.4,19.65,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,no wheeled carriages (Tavernier); rate-based estimate
+GOL,MAD,road/hill,707.1,32.14,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,via Cuddapah; estimate
+MAD,GOL,road/hill,707.1,32.14,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,via Cuddapah; estimate
+MSP,PUL,road/plains,397.8,11.76,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,coastal road
+PUL,MSP,road/plains,397.8,11.76,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,coastal road
+PUL,MAD,road/plains,53.8,1.59,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,
+MAD,PUL,road/plains,53.8,1.59,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,
+MAD,NAG,road/plains,320.5,9.47,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,
+NAG,MAD,road/plains,320.5,9.47,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,
+NAG,TUT,road/plains,359.3,10.62,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,
+TUT,NAG,road/plains,359.3,10.62,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,
+TUT,QLN,road/hill,229.0,10.41,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,Aramboli pass
+QLN,TUT,road/hill,229.0,10.41,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,Aramboli pass
+QLN,COK,road/plains,158.0,4.67,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,backwaters
+COK,QLN,road/plains,158.0,4.67,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,backwaters
+COK,CLT,road/plains,189.6,5.6,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,
+CLT,COK,road/plains,189.6,5.6,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,
+CLT,MNG,road/plains,258.8,7.65,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,
+MNG,CLT,road/plains,258.8,7.65,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,
+MNG,BTK,road/plains,157.0,4.64,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,
+BTK,MNG,road/plains,157.0,4.64,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,
+BTK,GOA,road/hill,249.3,11.33,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,
+GOA,BTK,road/hill,249.3,11.33,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,
+COL,KDY,road/mountain,143.6,7.62,,,MODEL,
+KDY,COL,road/mountain,143.6,7.62,,,MODEL,
+COL,GAL,road/plains,135.5,4.0,,,MODEL,
+GAL,COL,road/plains,135.5,4.0,,,MODEL,
+COL,JAF,road/plains,379.7,11.22,,,MODEL,
+JAF,COL,road/plains,379.7,11.22,,,MODEL,
+LHR,SXR,road/mountain,422.3,22.41,,,MODEL,Pir Panjal; closed in winter
+SXR,LHR,road/mountain,422.3,22.41,,,MODEL,Pir Panjal; closed in winter
+LHR,MUL,road/plains,391.4,11.57,,,MODEL,
+MUL,LHR,road/plains,391.4,11.57,,,MODEL,
+MUL,BHK,road/plains,469.2,13.87,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,
+BHK,MUL,road/plains,469.2,13.87,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,
+BHK,SEH,road/plains,217.4,6.43,,,MODEL,
+SEH,BHK,road/plains,217.4,6.43,,,MODEL,
+SEH,THA,road/plains,233.4,6.9,,,MODEL,
+THA,SEH,road/plains,233.4,6.9,,,MODEL,
+THA,LHB,road/plains,80.2,2.37,,,MODEL,
+LHB,THA,road/plains,80.2,2.37,,,MODEL,
+KDH,MUL,road/desert,743.1,30.76,,,MODEL,shorter but waterless; caravans seldom used it (Tavernier)
+MUL,KDH,road/desert,743.1,30.76,,,MODEL,shorter but waterless; caravans seldom used it (Tavernier)
+KDH,KLT,road/mountain,449.5,23.86,,,MODEL,estimate; no attested time
+KLT,KDH,road/mountain,449.5,23.86,,,MODEL,estimate; no attested time
+KLT,BHK,road/mountain,400.7,21.27,,,MODEL,via Bolan pass; estimate
+BHK,KLT,road/mountain,400.7,21.27,,,MODEL,via Bolan pass; estimate
+KLT,KEC,road/mountain,727.5,38.61,,,MODEL,estimate; no attested time
+KEC,KLT,road/mountain,727.5,38.61,,,MODEL,estimate; no attested time
+KEC,GWD,road/desert,158.3,6.55,,,MODEL,estimate
+GWD,KEC,road/desert,158.3,6.55,,,MODEL,estimate
+KEC,KRM,road/desert,979.4,40.54,,,MODEL,via Bampur; estimate
+KRM,KEC,road/desert,979.4,40.54,,,MODEL,via Bampur; estimate
+KRM,BAB,road/mountain,529.9,28.12,,,MODEL,estimate
+BAB,KRM,road/mountain,529.9,28.12,,,MODEL,estimate
+KRM,KDH,road/desert,1086.4,44.97,,,MODEL,via Sistan; estimate
+KDH,KRM,road/desert,1086.4,44.97,,,MODEL,via Sistan; estimate
+MEC,JED,road/desert,85.8,3.55,,,MODEL,estimate
+JED,MEC,road/desert,85.8,3.55,,,MODEL,estimate
+MOC,SAN,road/mountain,372.8,19.79,,,MODEL,estimate
+SAN,MOC,road/mountain,372.8,19.79,,,MODEL,estimate
+ADN,SAN,road/mountain,448.1,23.78,,,MODEL,estimate
+SAN,ADN,road/mountain,448.1,23.78,,,MODEL,estimate
+ADN,MOC,road/desert,260.7,10.79,,,MODEL,estimate
+MOC,ADN,road/desert,260.7,10.79,,,MODEL,estimate
+SHR,TRM,road/desert,205.3,8.5,,,MODEL,estimate
+TRM,SHR,road/desert,205.3,8.5,,,MODEL,estimate
+PAT,RAJ,river/river_down,361.5,6.0,,,TAVTL,Tavernier 29 Dec-4 Jan 1666 by boat: 6 days
+RAJ,PAT,river/river_up,361.5,18.0,,,TAVTL;MODEL,upstream x3 (Portuguese frigates)
+PAT,HUG,river/river_down,579.1,5.5,,,ANJ2010,Portuguese frigates 5-6 days downstream (1620s)
+HUG,PAT,river/river_up,579.1,16.5,,,ANJ2010;MODEL,upstream about three times longer
+RAJ,DHK,river/river_down,389.5,7.0,,,TAVTL,Tavernier 6-13 Jan 1666: 7 days
+DHK,RAJ,river/river_up,389.5,21.0,,,TAVTL;MODEL,
+DHK,HUG,river/river_flat,291.7,8.91,,,MODEL,delta channels; estimate
+HUG,DHK,river/river_flat,291.7,8.91,,,MODEL,delta channels; estimate
+DHK,CTG,road/plains,264.1,7.81,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,estimate
+CTG,DHK,road/plains,264.1,7.81,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,estimate
+CTG,MRU,road/hill,323.3,14.7,,,MODEL,estimate
+MRU,CTG,road/hill,323.3,14.7,,,MODEL,estimate
+LHR,MUL,river/river_down,407.1,11.0,,,ANJ2010,Bomford 1639: 11 days downstream
+MUL,LHR,river/river_up,407.1,27.5,,,ANJ2010;MODEL,upstream x2.5
+MUL,SEH,river/river_down,713.1,18.16,,,MODEL,Finch: Lahore-Thatta c. 40 days by boat; remainder allocated by distance
+SEH,MUL,river/river_up,713.1,25.14,,,MODEL,
+SEH,THA,river/river_down,242.7,6.18,,,MODEL,English factors 1635: commonly 10 days by boat
+THA,SEH,river/river_up,242.7,8.56,,,MODEL,
+THA,LHB,river/river_flat,83.5,2.55,,,MODEL,Pelsaert c.1626: 8-10 days by shallow vessels
+LHB,THA,river/river_flat,83.5,2.55,,,MODEL,Pelsaert c.1626: 8-10 days by shallow vessels
+PEG,SYR,road/plains,85.2,2.52,,,MODEL,estimate
+SYR,PEG,road/plains,85.2,2.52,,,MODEL,estimate
+MRG,TEN,river/river_flat,76.6,2.34,,,MODEL,estimate
+TEN,MRG,river/river_flat,76.6,2.34,,,MODEL,estimate
+JAF,NAG,ferry,124.1,2.0,,,MODEL,Palk Strait; 2 days fixed estimate
+NAG,JAF,ferry,124.1,2.0,,,MODEL,Palk Strait; 2 days fixed estimate
+RAJ,KSM,river/river_down,145.8,3.71,,,MODEL,Ganges then Bhagirathi; added v2
+KSM,RAJ,river/river_up,145.8,13.37,,,MODEL,added v2
+KSM,HUG,river/river_down,175.6,4.47,,,MODEL,Bhagirathi; added v2
+HUG,KSM,river/river_up,175.6,16.1,,,MODEL,added v2
+DHK,KSM,river/river_flat,288.5,8.82,,,MODEL,delta channels; added v2
+KSM,DHK,river/river_flat,288.5,8.82,,,MODEL,delta channels; added v2
+SLK,LHR,road/plains,128.4,3.79,,,MODEL,added v2
+LHR,SLK,road/plains,128.4,3.79,,,MODEL,added v2
+SLK,SXR,road/mountain,268.3,14.24,,,MODEL,via Jammu and Banihal; closed in winter; added v2
+SXR,SLK,road/mountain,268.3,14.24,,,MODEL,via Jammu and Banihal; closed in winter; added v2
+SLK,PSH,road/hill,435.0,19.77,,,MODEL,via the Jhelum and Rohtas; added v2
+PSH,SLK,road/hill,435.0,19.77,,,MODEL,via the Jhelum and Rohtas; added v2
+CHD,SRJ,road/plains,102.1,3.02,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,added v2
+SRJ,CHD,road/plains,102.1,3.02,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,added v2
+CHD,GWL,road/hill,225.0,10.23,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,via Narwar; added v2
+GWL,CHD,road/hill,225.0,10.23,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,via Narwar; added v2
+HNW,BIJ,road/hill,424.6,19.3,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,up the Ghats via Hubli; added v2
+BIJ,HNW,road/hill,424.6,19.3,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,up the Ghats via Hubli; added v2
+KLT,KRM,road/desert,1207.6,49.99,,,MODEL,"via Nushki, Kharan and Bampur, the route Pottinger took in 1810; rate based; added v2"
+KRM,KLT,road/desert,1207.6,49.99,,,MODEL,"via Nushki, Kharan and Bampur, the route Pottinger took in 1810; rate based; added v2"
+CHL,DAB,road/hill,147.9,6.72,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,"Konkan coast road, many creeks; rate based; added v2"
+DAB,CHL,road/hill,147.9,6.72,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,"Konkan coast road, many creeks; rate based; added v2"
+DAB,GOA,road/hill,331.0,15.04,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,Konkan coast road; rate based; added v2
+GOA,DAB,road/hill,331.0,15.04,monsoon x1.48089 Jun15-Sep30 (S Asia),,MODEL,Konkan coast road; rate based; added v2

@@ -1,0 +1,19 @@
+chain_id,route,days,days_range,source_id,note
+C01,SUR>BUR>SRJ>GWL>AGR,38,35-40 (Tavernier); Withington 37 (1613); Mundy 47 (1630/1); 50 by cart (1617),TAV1676;ANJ2010,allocated to legs by Tavernier coss: Surat-Burhanpur 132; Burhanpur-Sironj 101; Sironj-Agra 106
+C02,SUR>AUR>GOL,27,27 (Tavernier 1645 journey),TAV1676,allocated by distance
+C03,KDH>KBL,24,24,TAV1676,
+C04,KBL>PSH>LHR,22,22,TAV1676,allocated by distance
+C05,LHR>DEL,18,11-18 (Tavernier 18; Sahapedia normally 15),TAV1676;SAHA,
+C06,DEL>AGR,6,6,TAV1676,
+C07,AGR>ALL,12,12 (25 Nov-7 Dec 1665),TAVTL,
+C08,ALL>BEN,4,4 (7-11 Dec 1665),TAVTL,
+C09,BEN>PAT,7,7 (13-20 Dec 1665),TAVTL,
+C10,GOA>BIJ,8,8,TAV1676,
+C11,BIJ>GOL,9,9,TAV1676,
+C12,BUR>AUR,5.5,5-6,TAV1676,
+C13,BAB>LAR,6,6,POSO,
+C14,LAR>SHZ,8,8 (Lar-Benaru 2; Benaru-Jahrom c.2; Jahrom-Taduan 1; Taduan-Shiraz 3),POSO,sum of stages; Benaru-Jahrom inferred
+C15,SHZ>ISF,10,10,POSO,
+C16,KRM>ISF,25,25 (on horseback),TAV1676,
+C17,TEN>AYU,14,14,AMR2013,
+C18,AGR>THA,37.5,35-40 by camel via Jaisalmer (1639),ANJ2010,direct desert route; no intermediate nodes

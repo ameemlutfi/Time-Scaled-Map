@@ -1,0 +1,18 @@
+origin,destination,depart,attested_days,model_days,model_wait_days,source_id,note
+SUR,HRM,15 Dec,15-20,18.8,0.0,TAV1676,NE monsoon
+HRM,SUR,15 Mar,14-15,18.8,0.0,TAV1676,"March/early April, wind astern"
+HRM,SUR,15 Jan,30-35,33.6,0.0,TAV1676,"Nov-Feb, merchants plan 30-35 days"
+BAB,SUR,20 Mar,<=21,19.0,0.0,GUJ2024,leaving at Navroz
+GOA,MLK,20 Sep,c.35-45,35.3,0.0,BAR1584,"dep 15-30 Sep, arr end Oct"
+GOA,MLK,05 May,c.41,35.3,0.0,BAR1584,"dep c.5 May, arr c.15 Jun"
+MLK,GOA,10 Feb,c.48,45.0,0.0,BAR1584,"dep c.10 Feb, arr end Mar"
+MLK,GOA,10 Sep,c.50,49.0,0.0,BAR1584,"dep c.10 Sep, arr end Oct"
+SYR,GOA,20 Jan,c.60-75,46.0,0.0,BAR1584,"Pegu dep 15-25 Jan, arr c.25 Mar-early Apr"
+MSP,SYR,10 Sep,14-21,16.0,0.0,PRA;VGL2008,"Bay crossing, best 10 Sep"
+SYR,MSP,12 Dec,14-21,16.0,0.0,PRA;VGL2008,Pegu-Coromandel 6-18 Dec
+AGR,SUR,01 Dec,35-40,38.3,1.6,TAV1676;ANJ2010,"Withington 37, Mundy 47"
+AGR,PAT,25 Nov,25 (Tavernier 1665); normal 30-35,23.0,0.0,TAVTL;ANJ2010,
+AGR,LHR,15 Nov,20-22,24.0,0.0,ANJ2010,
+BAB,ISF,15 Jan,c.24 (stage sum),24.0,0.0,POSO,
+LHR,THA,15 Nov,18 (Hamilton) - 40 (Finch) by boat,36.2,0.8,ANJ2010,
+SUR,GOL,19 Jan,27,27.9,0.9,TAV1676,Tavernier left Surat 19 Jan 1645

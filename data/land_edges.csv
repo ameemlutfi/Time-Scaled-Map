@@ -1,0 +1,103 @@
+a,b,mode,terrain,chain_id,directional,notes
+SUR,BUR,road,hill,C01,0,via Navapur; forest stretch
+BUR,SRJ,road,hill,C01,0,crosses Narmada
+SRJ,GWL,road,plains,C01,0,
+GWL,AGR,road,plains,C01,0,
+SUR,AUR,road,hill,C02,0,via Western Ghats
+AUR,GOL,road,plains,C02,0,
+BUR,AUR,road,hill,C12,0,Burhanpur-Daulatabad
+KDH,KBL,road,mountain,C03,0,
+KBL,PSH,road,mountain,C04,0,Khyber
+PSH,LHR,road,plains,C04,0,
+LHR,DEL,road,plains,C05,0,Mughal imperial road
+DEL,AGR,road,plains,C06,0,
+AGR,ALL,road,plains,C07,0,
+ALL,BEN,road,plains,C08,0,
+BEN,PAT,road,plains,C09,0,
+GOA,BIJ,road,hill,C10,0,up the Ghats
+BIJ,GOL,road,plains,C11,0,
+BAB,LAR,road,desert,C13,0,
+LAR,SHZ,road,mountain,C14,0,
+SHZ,ISF,road,mountain,C15,0,
+KRM,ISF,road,desert,C16,0,
+TEN,AYU,road,mountain,C17,0,Tenasserim-Siam portage route
+AGR,THA,road,desert,C18,0,camel route via Jaisalmer
+BAB,HRM,ferry,sea,,0,short strait crossing; 1 day fixed
+AGR,AJM,road,plains,,0,
+AJM,AHM,road,plains,,0,
+AHM,CMB,road,plains,,0,
+AHM,BRC,road,plains,,0,via Baroda
+BRC,SUR,road,plains,,0,Tavernier: 22 coss
+SUR,DAM,road,plains,,0,
+AHM,DIU,road,plains,,0,across Kathiawar
+DAM,BAS,road,plains,,0,
+BAS,CHL,road,plains,,0,
+CHL,AUR,road,hill,,0,Ghats
+DAB,BIJ,road,hill,,0,Ghats
+GOL,MSP,road,hill,,0,no wheeled carriages (Tavernier); rate-based estimate
+GOL,MAD,road,hill,,0,via Cuddapah; estimate
+MSP,PUL,road,plains,,0,coastal road
+PUL,MAD,road,plains,,0,
+MAD,NAG,road,plains,,0,
+NAG,TUT,road,plains,,0,
+TUT,QLN,road,hill,,0,Aramboli pass
+QLN,COK,road,plains,,0,backwaters
+COK,CLT,road,plains,,0,
+CLT,MNG,road,plains,,0,
+MNG,BTK,road,plains,,0,
+BTK,GOA,road,hill,,0,
+COL,KDY,road,mountain,,0,
+COL,GAL,road,plains,,0,
+COL,JAF,road,plains,,0,
+LHR,SXR,road,mountain,,0,Pir Panjal; closed in winter
+LHR,MUL,road,plains,,0,
+MUL,BHK,road,plains,,0,
+BHK,SEH,road,plains,,0,
+SEH,THA,road,plains,,0,
+THA,LHB,road,plains,,0,
+KDH,MUL,road,desert,,0,shorter but waterless; caravans seldom used it (Tavernier)
+KDH,KLT,road,mountain,,0,estimate; no attested time
+KLT,BHK,road,mountain,,0,via Bolan pass; estimate
+KLT,KEC,road,mountain,,0,estimate; no attested time
+KEC,GWD,road,desert,,0,estimate
+KEC,KRM,road,desert,,0,via Bampur; estimate
+KRM,BAB,road,mountain,,0,estimate
+KRM,KDH,road,desert,,0,via Sistan; estimate
+MEC,JED,road,desert,,0,estimate
+MOC,SAN,road,mountain,,0,estimate
+ADN,SAN,road,mountain,,0,estimate
+ADN,MOC,road,desert,,0,estimate
+SHR,TRM,road,desert,,0,estimate
+PAT,RAJ,river,river_down,,1,Tavernier 29 Dec-4 Jan 1666 by boat: 6 days
+RAJ,PAT,river,river_up,,1,upstream x3 (Portuguese frigates)
+PAT,HUG,river,river_down,,1,Portuguese frigates 5-6 days downstream (1620s)
+HUG,PAT,river,river_up,,1,upstream about three times longer
+RAJ,DHK,river,river_down,,1,Tavernier 6-13 Jan 1666: 7 days
+DHK,RAJ,river,river_up,,1,
+DHK,HUG,river,river_flat,,0,delta channels; estimate
+DHK,CTG,road,plains,,0,estimate
+CTG,MRU,road,hill,,0,estimate
+LHR,MUL,river,river_down,,1,Bomford 1639: 11 days downstream
+MUL,LHR,river,river_up,,1,upstream x2.5
+MUL,SEH,river,river_down,,1,Finch: Lahore-Thatta c. 40 days by boat; remainder allocated by distance
+SEH,MUL,river,river_up,,1,
+SEH,THA,river,river_down,,1,English factors 1635: commonly 10 days by boat
+THA,SEH,river,river_up,,1,
+THA,LHB,river,river_flat,,0,Pelsaert c.1626: 8-10 days by shallow vessels
+PEG,SYR,road,plains,,0,estimate
+MRG,TEN,river,river_flat,,0,estimate
+JAF,NAG,ferry,sea,,0,Palk Strait; 2 days fixed estimate
+RAJ,KSM,river,river_down,,1,Ganges then Bhagirathi; added v2
+KSM,RAJ,river,river_up,,1,added v2
+KSM,HUG,river,river_down,,1,Bhagirathi; added v2
+HUG,KSM,river,river_up,,1,added v2
+DHK,KSM,river,river_flat,,0,delta channels; added v2
+SLK,LHR,road,plains,,0,added v2
+SLK,SXR,road,mountain,,0,via Jammu and Banihal; closed in winter; added v2
+SLK,PSH,road,hill,,0,via the Jhelum and Rohtas; added v2
+CHD,SRJ,road,plains,,0,added v2
+CHD,GWL,road,hill,,0,via Narwar; added v2
+HNW,BIJ,road,hill,,0,up the Ghats via Hubli; added v2
+KLT,KRM,road,desert,,0,"via Nushki, Kharan and Bampur, the route Pottinger took in 1810; rate based; added v2"
+CHL,DAB,road,hill,,0,"Konkan coast road, many creeks; rate based; added v2"
+DAB,GOA,road,hill,,0,"Konkan coast road; rate based; added v2"

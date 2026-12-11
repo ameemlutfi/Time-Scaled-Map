@@ -1,0 +1,216 @@
+rec_id,journey_id,profile,mode,ratio_cv,category,grade,attested,usable,why,o,t,proxy,model_days_v1,model_wait_v1,ratio_v1,basis_v1,model_days_v2u,model_wait_v2u,ratio_v2u,basis_v2u,model_days_v2,model_wait_v2,ratio_v2,basis_v2
+GAM-01,GAMA1498,merchant,sea,,N,A,,False,no model origin or destination,,MOM,"MSD: nearest node MOM 1225 km, not used",,,,,,,,,,,,
+GAM-02,GAMA1498,merchant,sea,0.361,N,A,1.0,True,,MOM,MAL,,2.9,0.0,0.349,dated day,2.9,0.0,0.349,dated day,2.7,0.0,0.371,dated day
+GAM-03,GAMA1498,merchant,sea,0.252,N,A,26.0,True,,MAL,CLT,,104.0,38.3,0.25,dated day,103.0,40.3,0.253,dated day,102.9,42.2,0.253,dated day
+SAR-01,SIDIALI1554,merchant,sea,1.313,N,B,90.0,True,,BSR,SUR,,75.4,15.1,1.193,month 7,71.3,15.0,1.262,month 7,69.5,17.4,1.295,month 7
+SAR-02,SIDIALI1554,merchant,sea,1.693,N,B,5.0,True,,DAM,SUR,,3.1,0.0,1.607,best month,3.1,0.0,1.607,best month,3.0,0.0,1.645,best month
+SAR-03,SIDIALI1555,merchant,land,,T,B,,False,no model origin or destination,,,"RDP: nearest node AHM 135 km, not used; PKR: nearest node AHM 239 km, not used",,,,,,,,,,,,
+SAR-04,SIDIALI1555,merchant,land,,T,B,,False,no model origin or destination,,,"PKR: nearest node AHM 239 km, not used",,,,,,,,,,,,
+SAR-05,SIDIALI1555,merchant,river,,T,B,,False,no model origin or destination,THA,,,,,,,,,,,,,,
+SAR-06,SIDIALI1555,merchant,land,,T,B,,False,no model origin or destination,THA,,"UCH: nearest node MUL 114 km, not used",,,,,,,,,,,,
+SAR-07,SIDIALI1555,merchant,land,1.111,T,B,20.0,True,,LHR,DEL,,18.0,0.0,1.111,month 9,18.0,0.0,1.111,month 9,18.0,0.0,1.111,month 9
+IBB-01,IBB1333,merchant,land,1.331,T,B,40.0,True,,MUL,DEL,,32.0,0.0,1.25,best month,32.0,0.0,1.25,best month,30.0,0.4,1.333,best month
+IBB-02,IBB1333,courier,land,0.211,C,B,5.0,True,,MUL,DEL,,32.0,0.0,0.156,best month,32.0,0.0,0.156,best month,14.8,0.3,0.337,best month
+IBB-03,IBB1342,merchant,land,1.705,T,B,60.0,True,,GOA,QLN,,40.6,2.0,1.476,best month,40.6,2.0,1.476,best month,35.7,1.8,1.682,best month
+IBB-04,IBB1345,merchant,sea,,T,B,,False,no model origin or destination,MLE,,"MBR: nearest node TUT 125 km, not used",,,,,,,,,,,,
+IBB-05,IBB1343,merchant,sea,0.672,T,B,10.0,True,,CLT,MLE,,15.8,0.0,0.632,best month,15.8,0.0,0.632,best month,14.6,0.0,0.685,best month
+IBB-06,IBB1346,merchant,river,,T,B,,False,no model origin or destination,,DHK,"KMR: nearest node DHK 199 km, not used; SNG->DHK 21 km",,,,,,,,,,,,
+IBB-07,IBB1346,merchant,land,,T,B,,False,no model origin or destination,CTG,,"KMR: nearest node DHK 199 km, not used",,,,,,,,,,,,
+IBB-08,IBB1346,merchant,sea,,T,B,,False,no model origin or destination,DHK,,SNG->DHK 21 km,,,,,,,,,,,,
+IBB-09,IBB1346,merchant,sea,,T,B,,False,no model origin or destination,DHK,,"SNG->DHK 21 km; PSI: nearest node ACH 207 km, not used",,,,,,,,,,,,
+IBB-10,IBB1334,merchant,land,0.464,T,B,10.0,True,,SEH,MUL,,24.8,0.2,0.404,best month,24.8,0.2,0.404,best month,20.9,0.6,0.479,best month
+IBB-11,IBB1342,army_full,land,,A,B,,False,no model origin or destination,DEL,,"KNJ: nearest node AGR 189 km, not used",,,,,,,,,,,,
+GAM-04,GAMA1498,merchant,sea,2.506,N,A,89.0,True,,HNW,MOG,ANJ->HNW 63 km,35.7,0.1,2.494,dated day,36.0,0.0,2.47,dated day,35.8,0.0,2.488,dated day
+GAM-05,GAMA1498,merchant,sea,0.289,N,A,4.0,True,,MOG,MAL,,14.6,0.0,0.273,dated day,14.6,0.0,0.273,dated day,13.5,0.0,0.297,dated day
+GAM-06,GAMA1498,merchant,sea,3.051,N,A,22.0,True,,CLT,HNW,ANJ->HNW 63 km,14.0,1.0,1.568,dated day,7.6,0.0,2.898,dated day,7.0,0.0,3.127,dated day
+ABR-01,ABDRAZ1442,courier,land,,T,A,,False,no model origin or destination,,KRM,"HRT: nearest node KDH 447 km, not used",,,,,,,,,,,,
+ABR-02,ABDRAZ1442,merchant,land,0.327,T,B,10.0,True,,KRM,BAB,,33.1,0.0,0.302,month 2,33.1,0.0,0.302,month 2,28.1,0.0,0.356,month 2
+ABR-03,ABDRAZ1444,merchant,sea,,T,C,,False,flagged in register,MNG,,"KLH: nearest node MCT 130 km, not used",,,,,,,,,,,,
+CON-01,CONTI1420,merchant,sea,,M,B,,False,no model origin or destination,,CMB,"KLH: nearest node MCT 130 km, not used",,,,,,,,,,,,
+CON-02,CONTI1420,merchant,sea,,M,B,,False,no model origin or destination,CMB,,"ELI: nearest node MNG 102 km, not used",,,,,,,,,,,,
+CON-03,CONTI1420,merchant,land,,M,B,,False,no model origin or destination,,,"VJN: nearest node BIJ 185 km, not used; PNK: nearest node PUL 303 km, not used",,,,,,,,,,,,
+CON-04,CONTI1420,merchant,land,,M,B,,False,no model origin or destination,,,"PNK: nearest node PUL 303 km, not used; MBR: nearest node TUT 125 km, not used",,,,,,,,,,,,
+CON-05,CONTI1420,merchant,sea,0.49,M,B,16.0,True,,COL,TEN,,36.6,2.0,0.438,"best month, all modes",34.6,1.0,0.463,"best month, all modes",32.3,0.2,0.495,"best month, all modes"
+CON-06,CONTI1420,merchant,river,,M,B,,False,no model origin or destination,HUG,,,,,,,,,,,,,,
+CON-07,CONTI1420,merchant,river,,M,B,,False,no model origin or destination,,,,,,,,,,,,,,,
+CON-08,CONTI1420,merchant,river,,M,B,,False,no model origin or destination,,PEG,,,,,,,,,,,,,
+CON-09,CONTI1420,merchant,land,0.623,M,B,3.0,True,,QLN,COK,,5.6,0.0,0.532,best month,5.6,0.0,0.532,best month,4.7,0.0,0.643,best month
+CON-10,CONTI1420,merchant,sea,0.618,M,B,15.0,True,,CLT,CMB,,41.9,1.2,0.358,best month,26.3,0.0,0.571,best month,24.3,0.0,0.618,best month
+CON-11,CONTI1420,merchant,sea,0.542,M,B,5.0,True,,SOC,ADN,,21.9,0.6,0.229,best month,9.1,0.0,0.551,best month,9.1,0.0,0.552,best month
+CON-12,CONTI1420,merchant,sea,1.41,M,B,7.0,True,,ADN,BER,,5.3,0.0,1.312,best month,5.3,0.0,1.312,best month,5.0,0.0,1.41,best month
+CON-13,CONTI1420,merchant,sea,1.24,M,B,30.0,True,,BER,JED,,30.0,1.8,0.999,best month,26.3,0.0,1.142,best month,24.2,0.0,1.241,best month
+NIK-01,NIKITIN1469,merchant,sea,1.327,M,B,10.0,True,,HRM,MCT,,8.6,0.0,1.156,best month,8.6,0.0,1.156,best month,8.0,0.0,1.249,best month
+NIK-02,NIKITIN1469,merchant,sea,,M,B,,False,no model origin or destination,MCT,,,,,,,,,,,,,,
+NIK-03,NIKITIN1469,merchant,sea,,M,B,,False,no model origin or destination,,CHL,,,,,,,,,,,,,
+NIK-04,NIKITIN1469,merchant,land,,M,B,,False,no model origin or destination,CHL,CHL,PAL->CHL 31 km,,,,,,,,,,,,
+NIK-05,NIKITIN1469,merchant,land,,M,B,,False,no model origin or destination,CHL,CHL,PAL->CHL 31 km; UMR->CHL 73 km,,,,,,,,,,,,
+NIK-06,NIKITIN1469,merchant,land,,M,B,,False,no model origin or destination,CHL,,"UMR->CHL 73 km; JNR: nearest node BAS 113 km, not used",,,,,,,,,,,,
+FIT-01,FITCH1583,merchant,sea,0.807,M,A,25.0,True,,HRM,DIU,,31.2,0.0,0.8,dated day,31.2,0.0,0.8,dated day,29.4,0.0,0.85,dated day
+FIT-02,FITCH1583,merchant,sea,0.543,M,A,5.0,True,,DIU,CHL,,16.6,2.1,0.301,dated day,9.5,0.0,0.527,dated day,8.8,0.0,0.57,dated day
+FIT-03,FITCH1583,merchant,land,0.394,M,B,8.0,True,,GOL,MSP,,19.7,0.0,0.407,best month,19.7,0.0,0.407,best month,19.7,0.0,0.407,best month
+FIT-04,FITCH1583,merchant,river,,M,B,,False,flagged in register,AGR,HUG,SGN->HUG 6 km,,,,,,,,,,,,
+FIT-05,FITCH1583,merchant,land,,M,B,,False,no model origin or destination,HUG,,"SGN->HUG 6 km; ORS: nearest node BLS 159 km, not used",,,,,,,,,,,,
+FIT-06,FITCH1583,merchant,land,,M,B,,False,no model origin or destination,,,"KCB: nearest node RAJ 214 km, not used",,,,,,,,,,,,
+FIT-07,FITCH1583,merchant,river,,M,B,,False,no model origin or destination,,PEG,"NGR: nearest node SYR 216 km, not used",,,,,,,,,,,,
+FIT-08,FITCH1583,merchant,sea,0.809,M,A,29.0,True,,PEG,MLK,,41.3,2.4,0.703,"dated day, all modes",37.9,1.0,0.766,"dated day, all modes",34.2,0.5,0.847,"dated day, all modes"
+FIT-09,FITCH1583,merchant,sea,1.003,M,A,11.0,True,,COL,COK,,12.6,0.3,0.873,dated day,11.3,0.0,0.973,dated day,10.4,0.0,1.053,dated day
+MIL-01,MILDENHALL1600,merchant,land,,M,B,,False,no model origin or destination,,,"KSN: nearest node ISF 149 km, not used; YZD: nearest node ISF 267 km, not used",,,,,,,,,,,,
+MIL-02,MILDENHALL1600,merchant,land,,M,B,,False,no model origin or destination,,KRM,"YZD: nearest node ISF 267 km, not used",,,,,,,,,,,,
+MIL-03,MILDENHALL1600,merchant,land,,M,B,,False,no model origin or destination,KRM,,"SIS: nearest node KDH 373 km, not used",,,,,,,,,,,,
+MIL-04,MILDENHALL1600,merchant,land,,M,B,,False,no model origin or destination,,KDH,"SIS: nearest node KDH 373 km, not used",,,,,,,,,,,,
+MIL-05,MILDENHALL1600,merchant,land,0.875,M,B,21.0,True,,LHR,AGR,,24.0,0.0,0.875,best month,24.0,0.0,0.875,best month,24.0,0.0,0.875,best month
+HAW-01,HAWKINS1608,merchant,sea,0.621,M,C,20.0,True,,SOC,SUR,,35.8,0.6,0.559,dated day,32.7,0.0,0.611,dated day,31.7,0.0,0.63,dated day
+HAW-02,HAWKINS1608,merchant,land,1.149,M,A,17.0,True,,SUR,BUR,,14.8,0.0,1.149,dated day,14.8,0.0,1.149,dated day,14.8,0.0,1.149,dated day
+HAW-03,HAWKINS1608,merchant,land,1.823,M,A,45.0,True,,BUR,AGR,,24.7,1.5,1.823,dated day,24.7,1.5,1.823,dated day,24.7,1.5,1.823,dated day
+HAW-04,HAWKINS1608,merchant,land,0.687,M,A,8.0,True,,CMB,SUR,,13.8,0.6,0.581,dated day,13.8,0.6,0.581,dated day,11.3,0.4,0.709,dated day
+HAW-05,HAWKINS1608,merchant,sea,0.572,M,A,5.0,True,,SUR,DAB,,14.1,1.9,0.355,dated day,9.1,0.0,0.549,dated day,8.5,0.0,0.585,dated day
+HAW-06,HAWKINS1608,merchant,sea,0.952,M,A,29.0,True,,DAB,MOC,,192.5,145.4,0.151,dated day,30.3,0.0,0.958,dated day,30.2,0.0,0.96,dated day
+HAW-07,HAWKINS1608,merchant,sea,,M,A,,False,no model origin or destination,MOC,,"TIK: nearest node MLK 386 km, not used",,,,,,,,,,,,
+AKB-01,AKBAR1573,army_forced,land,0.293,A,C,9.0,True,,AGR,AHM,,35.4,0.6,0.255,best month,35.4,0.6,0.255,best month,12.7,0.7,0.711,best month
+FIN-01,FINCH1610,cart,land,1.2,M,A,21.0,True,,SUR,BUR,,14.8,0.0,1.419,dated day,14.8,0.0,1.419,dated day,17.7,0.0,1.185,dated day
+FIN-02,FINCH1610,merchant,land,1.377,M,A,34.0,True,,BUR,AGR,,24.7,1.5,1.377,dated day,24.7,1.5,1.377,dated day,24.7,1.5,1.377,dated day
+FIN-03,FINCH1611,cart,land,0.871,M,A,26.0,True,,AGR,LHR,,24.0,0.0,1.083,dated day,24.0,0.0,1.083,dated day,29.6,0.8,0.88,dated day
+FIN-04,FINCH1611,merchant,river,,M,B,,False,used to build the model,LHR,THA,,,,,,,,,,,,,
+CAN-01,CANNING1613,merchant,land,1.871,M,A,70.0,True,,SUR,AGR,,39.7,1.7,1.764,dated day,39.7,1.7,1.764,dated day,38.8,2.0,1.806,dated day
+KAF-01,KAFUR1311,army_full,land,,A,C,,False,flagged in register,AUR,,"HLB: nearest node MNG 130 km, not used",,,,,,,,,,,,
+KAF-02,KAFUR1311,army_full,land,,A,C,,False,no model origin or destination,,AUR,,,,,,,,,,,,,
+KAF-03,KAFUR1311,army_full,land,,A,D,,False,flagged in register,,DEL,"MBR: nearest node TUT 125 km, not used",,,,,,,,,,,,
+AKB-02,AKBAR1573,army_forced,land,0.244,A,C,11.0,True,,AGR,AHM,,53.0,0.9,0.207,month 8,53.0,0.9,0.207,month 8,17.9,0.1,0.616,month 8
+NAD-01,NADIR1738,army_full,land,,A,C,,False,no model origin or destination,LHR,,"KRN: nearest node DEL 118 km, not used",,,,,,,,,,,,
+NAD-02,NADIR1738,army_full,land,0.856,A,C,27.0,True,,PSH,SLK,WZB->SLK 39 km,13.6,0.0,1.98,dated day,18.6,0.4,1.453,dated day,30.6,0.2,0.882,dated day
+MON-01,JESUIT1579,merchant,sea,1.46,R,C,20.0,True,,GOA,SUR,,21.1,2.3,0.947,dated day,14.8,0.0,1.354,dated day,13.8,0.0,1.444,dated day
+MON-02,JESUIT1579,merchant,land,,R,C,,False,flagged in register,SUR,AGR,FTS->AGR 37 km,,,,,,,,,,,,
+GOE-01,GOES1602,merchant,land,1.583,R,C,38.0,True,,AGR,LHR,,24.0,0.0,1.583,dated day,24.0,0.0,1.583,dated day,24.0,0.0,1.583,dated day
+GOE-02,GOES1602,merchant,land,,R,C,,False,no model origin or destination,LHR,,,,,,,,,,,,,,
+TIM-01,TIMUR1398,army_full,land,,A,D,,False,no model origin or destination,,DEL,,,,,,,,,,,,,
+TIM-02,TIMUR1398,army_full,land,,A,D,,False,no model origin or destination,,DEL,"BHT: nearest node LHR 223 km, not used",,,,,,,,,,,,
+ZHE-01,ZHENGHE7,merchant,sea,,N,C,,False,no model origin or destination,MLK,,"PSI: nearest node ACH 207 km, not used",,,,,,,,,,,,
+ZHE-02,ZHENGHE7,merchant,sea,,N,C,,False,no model origin or destination,,COL,"PSI: nearest node ACH 207 km, not used; BRW->COL 53 km",,,,,,,,,,,,
+ZHE-03,ZHENGHE7,merchant,sea,0.615,N,C,8.0,True,,COL,CLT,BRW->COL 53 km,16.6,0.7,0.482,dated day,13.9,0.0,0.575,dated day,12.8,0.0,0.624,dated day
+ZHE-04,ZHENGHE7,merchant,sea,1.219,N,C,34.0,True,,CLT,HRM,,30.6,0.9,1.109,dated day,28.4,0.0,1.199,dated day,27.8,0.0,1.224,dated day
+ZHE-05,ZHENGHE7,merchant,sea,0.789,N,C,22.0,True,,HRM,CLT,,30.1,0.3,0.732,dated day,28.4,0.0,0.776,dated day,27.8,0.0,0.792,dated day
+ZHE-06,ZHENGHE7,merchant,sea,,N,C,,False,no model origin or destination,CLT,,"PSI: nearest node ACH 207 km, not used",,,,,,,,,,,,
+ZHE-07,ZHENGHE7,merchant,sea,,N,C,,False,no model origin or destination,,MLK,"PSI: nearest node ACH 207 km, not used",,,,,,,,,,,,
+STC-01,STEELCROWTHER1615,merchant,land,0.739,M,A,10.0,True,,AJM,AGR,,15.4,0.0,0.649,dated day,15.4,0.0,0.649,dated day,12.8,0.0,0.784,dated day
+STC-02,STEELCROWTHER1615,merchant,land,0.875,M,A,21.0,True,,AGR,LHR,,24.0,0.0,0.875,dated day,24.0,0.0,0.875,dated day,24.0,0.0,0.875,dated day
+STC-03,STEELCROWTHER1615,merchant,land,0.733,M,A,9.0,True,,LHR,MUL,,14.0,0.0,0.644,dated day,14.0,0.0,0.644,dated day,11.6,0.0,0.778,dated day
+STC-04,STEELCROWTHER1615,merchant,land,1.329,M,A,40.0,True,,MUL,KDH,,31.0,0.0,1.292,dated day,31.0,0.0,1.292,dated day,30.8,0.0,1.3,dated day
+STC-05,STEELCROWTHER1615,merchant,land,,M,A,,False,no model origin or destination,KDH,,"FRH: nearest node KDH 350 km, not used",,,,,,,,,,,,
+STC-06,STEELCROWTHER1615,merchant,land,,M,A,,False,no model origin or destination,,ISF,"FRH: nearest node KDH 350 km, not used",,,,,,,,,,,,
+ALB-01,ALBUQ1511,army_full,sea,1.275,A,C,60.0,True,,COK,MLK,,51.9,0.4,1.156,dated day,49.5,0.0,1.212,dated day,47.3,0.0,1.269,dated day
+ALB-02,ALBUQ1515,army_full,sea,1.558,A,C,34.0,True,,GOA,HRM,,22.0,0.0,1.544,month 2,22.0,0.0,1.544,month 2,22.0,0.0,1.545,month 2
+ALB-03,ALBUQ1513,army_full,sea,,A,C,,False,no duration,GOA,ADN,,,,,,,,,,,,,
+OTT-01,OTTOMAN1538,army_full,sea,0.585,A,C,16.0,True,,ADN,DIU,,27.1,0.0,0.589,dated day,27.1,0.0,0.589,dated day,27.1,0.0,0.591,dated day
+OTT-02,OTTOMAN1538,army_full,sea,,A,C,,False,no duration,JED,ADN,,,,,,,,,,,,,
+EGA-01,ESTEVAO1541,army_full,sea,0.933,A,C,27.0,True,,GOA,ADN,,28.9,0.0,0.934,dated day,28.9,0.0,0.934,dated day,28.9,0.0,0.935,dated day
+EGA-02,ESTEVAO1541,army_full,sea,1.253,A,C,16.0,True,,ADN,MSW,,15.4,0.5,1.037,dated day,14.0,0.0,1.145,dated day,12.9,0.0,1.241,dated day
+DES-01,DESIDERI1714,merchant,land,0.944,R,C,17.0,True,,DEL,LHR,,18.0,0.0,0.944,dated day,18.0,0.0,0.944,dated day,18.0,0.0,0.944,dated day
+DES-02,DESIDERI1714,merchant,land,,R,A,,False,no model origin or destination,SXR,,"LEH: nearest node SXR 256 km, not used",,,,,,,,,,,,
+GUL-01,GULBADAN1577,merchant,sea,0.671,R,C,28.0,True,,SUR,JED,,41.5,0.0,0.675,best month,41.5,0.0,0.675,best month,41.4,0.0,0.676,best month
+GUL-02,GULBADAN1577,merchant,land,0.694,R,C,2.5,True,,JED,MEC,,3.6,0.0,0.699,best month,3.6,0.0,0.699,best month,3.5,0.0,0.704,best month
+PYR-01,PYRARD1607,merchant,sea,0.754,T,B,30.0,True,,MLE,CTG,,40.8,0.3,0.735,dated day,39.5,0.0,0.759,dated day,39.5,0.0,0.76,dated day
+POT-01,POTTINGER1810,merchant,land,,T,B,,False,no model origin or destination,KEC,,"PJG: nearest node KEC 150 km, not used",,,,,,,,,,,,
+POT-02,POTTINGER1810,merchant,land,0.791,T,B,40.0,True,,KLT,KRM,NSH->KLT 80 km,74.3,0.9,0.539,best month,50.3,0.0,0.795,best month,50.0,0.0,0.8,best month
+POT-03,POTTINGER1810,merchant,land,,T,B,,False,no model origin or destination,KLT,,"NSH->KLT 80 km; HRT: nearest node KDH 447 km, not used",,,,,,,,,,,,
+NIE-01,NIEBUHR1763,merchant,land,,T,C,,False,no model origin or destination,SAN,,"BFQ: nearest node SAN 133 km, not used",,,,,,,,,,,,
+SAF-01,SAFI1676,merchant,any,1.452,R,D,120.0,True,,DEL,MOC,,84.2,3.2,1.425,"month 9, all modes",84.2,3.2,1.425,"month 9, all modes",82.9,1.3,1.448,"month 9, all modes"
+JOU-01,JOURDAIN1609,merchant,land,0.551,M,A,15.0,True,,ADN,SAN,,28.0,0.0,0.536,dated day,28.0,0.0,0.536,dated day,23.8,0.0,0.631,dated day
+JOU-02,JOURDAIN1609,merchant,land,0.574,M,A,13.0,True,,SAN,MOC,,23.3,0.0,0.558,dated day,23.3,0.0,0.558,dated day,19.8,0.0,0.657,dated day
+JOU-03,JOURDAIN1609,merchant,sea,0.879,M,B,8.0,True,,SOC,ADN,,21.9,0.6,0.366,dated day,9.1,0.0,0.881,dated day,9.1,0.0,0.883,dated day
+SAR-08,SIDIALI1555,merchant,land,,T,B,,False,no model origin or destination,AHM,,,,,,,,,,,,,,
+POT-04,POTTINGER1810,merchant,sea,,T,A,,False,no model origin or destination,BAS,,"BOM->BAS 43 km; PBD: nearest node DIU 176 km, not used",,,,,,,,,,,,
+POT-05,POTTINGER1810,merchant,sea,,T,A,,False,no model origin or destination,,,"PBD: nearest node DIU 176 km, not used; SNM: nearest node LHB 128 km, not used",,,,,,,,,,,,
+POT-06,POTTINGER1810,merchant,land,,T,A,,False,no model origin or destination,,,"SNM: nearest node LHB 128 km, not used; BLA: nearest node SEH 156 km, not used",,,,,,,,,,,,
+POT-07,POTTINGER1810,merchant,land,,T,A,,False,no model origin or destination,,,"BLA: nearest node SEH 156 km, not used; KZD: nearest node KLT 135 km, not used",,,,,,,,,,,,
+POT-08,POTTINGER1810,merchant,land,,T,A,,False,no model origin or destination,,KLT,"KZD: nearest node KLT 135 km, not used",,,,,,,,,,,,
+POT-09,POTTINGER1810,merchant,land,,T,A,,False,no model origin or destination,,KLT,"BLA: nearest node SEH 156 km, not used",,,,,,,,,,,,
+POT-10,POTTINGER1810,merchant,land,,T,A,,False,no model origin or destination,KLT,KLT,NSH->KLT 80 km,,,,,,,,,,,,
+POT-11,POTTINGER1810,merchant,land,,T,A,,False,no model origin or destination,KLT,,"NSH->KLT 80 km; BMP: nearest node KEC 289 km, not used",,,,,,,,,,,,
+POT-12,POTTINGER1810,merchant,land,,T,A,,False,no model origin or destination,,,"BMP: nearest node KEC 289 km, not used; BAM: nearest node KRM 180 km, not used",,,,,,,,,,,,
+POT-13,POTTINGER1810,merchant,land,,T,A,,False,no model origin or destination,,KRM,"BAM: nearest node KRM 180 km, not used",,,,,,,,,,,,
+POT-14,POTTINGER1810,merchant,land,0.791,T,A,40.0,True,,KLT,KRM,NSH->KLT 80 km,74.3,0.9,0.539,dated day,50.3,0.0,0.795,dated day,50.0,0.0,0.8,dated day
+POT-15,POTTINGER1810,merchant,land,1.127,T,A,57.0,True,,KLT,KRM,,74.3,0.9,0.768,dated day,50.3,0.0,1.133,dated day,50.0,0.0,1.14,dated day
+MUN-01,MUNDY1630,cart,land,1.047,M,A,19.0,True,,SUR,BUR,,14.8,0.0,1.284,dated day,14.8,0.0,1.284,dated day,17.7,0.0,1.072,dated day
+MUN-02,MUNDY1630,cart,land,1.008,M,A,14.0,True,,BUR,SRJ,,11.3,0.0,1.237,dated day,11.3,0.0,1.237,dated day,13.6,0.0,1.033,dated day
+MUN-03,MUNDY1630,cart,land,0.796,M,A,8.0,True,,SRJ,GWL,,8.2,0.0,0.976,dated day,8.2,0.0,0.976,dated day,9.8,0.0,0.815,dated day
+MUN-04,MUNDY1630,cart,land,0.663,M,A,3.0,True,,GWL,AGR,,3.7,0.0,0.813,dated day,3.7,0.0,0.813,dated day,4.4,0.0,0.679,dated day
+MUN-05,MUNDY1630,cart,land,1.175,M,A,53.0,True,,SUR,AGR,,39.7,1.7,1.335,dated day,39.7,1.7,1.335,dated day,45.3,1.3,1.171,dated day
+MUN-06,MUNDY1632,cart,land,1.043,M,A,21.0,True,,AGR,ALL,,18.0,0.0,1.167,dated day,18.0,0.0,1.167,dated day,21.3,0.0,0.987,dated day
+MUN-07,MUNDY1632,cart,land,1.043,M,A,7.0,True,,ALL,BEN,,6.0,0.0,1.167,dated day,6.0,0.0,1.167,dated day,7.1,0.0,0.987,dated day
+MUN-08,MUNDY1632,cart,land,1.021,M,A,12.0,True,,BEN,PAT,,10.5,0.0,1.143,dated day,10.5,0.0,1.143,dated day,12.4,0.0,0.967,dated day
+MUN-09,MUNDY1632,cart,land,1.044,M,A,42.0,True,,AGR,PAT,,34.5,0.0,1.217,dated day,34.5,0.0,1.217,dated day,42.4,1.6,0.99,dated day
+MUN-10,MUNDY1632,cart,land,1.899,M,A,15.0,True,,PAT,BEN,,7.0,0.0,2.143,dated day,7.0,0.0,2.143,dated day,8.4,0.0,1.789,dated day
+MUN-11,MUNDY1632,cart,land,1.108,M,A,5.0,True,,BEN,ALL,,4.0,0.0,1.25,dated day,4.0,0.0,1.25,dated day,4.8,0.0,1.044,dated day
+MUN-12,MUNDY1632,cart,land,1.034,M,A,14.0,True,,ALL,AGR,,12.0,0.0,1.167,dated day,12.0,0.0,1.167,dated day,14.4,0.0,0.974,dated day
+MUN-13,MUNDY1632,cart,land,1.344,M,A,36.0,True,,PAT,AGR,,23.0,0.0,1.565,dated day,23.0,0.0,1.565,dated day,28.4,0.8,1.269,dated day
+MUN-14,MUNDY1633,merchant,land,1.402,M,A,17.0,True,,AGR,AJM,,15.4,0.0,1.103,dated day,15.4,0.0,1.103,dated day,12.8,0.0,1.333,dated day
+MUN-15,MUNDY1633,cart,land,,M,A,,False,flagged in register,AGR,AHM,,,,,,,,,,,,,
+MUN-16,MUNDY1633,cart,land,1.078,M,A,10.0,True,,AHM,SUR,,9.8,0.2,1.024,dated day,9.8,0.2,1.024,dated day,9.7,0.2,1.027,dated day
+MUN-17,MUNDY1633,cart,land,1.089,M,A,7.0,True,,AHM,BRC,,6.8,0.0,1.026,dated day,6.8,0.0,1.026,dated day,6.8,0.0,1.035,dated day
+TAV-01,TAVERNIER1665,merchant,land,,M,A,,False,used to build the model,AGR,BEN,,,,,,,,,,,,,
+TAV-02,TAVERNIER1665,merchant,land,,M,A,,False,used to build the model,BEN,PAT,,,,,,,,,,,,,
+TAV-03,TAVERNIER1665,cart,land,,M,A,,False,used to build the model,AGR,PAT,,,,,,,,,,,,,
+TAV-04,TAVERNIER1665,merchant,river,,M,A,,False,used to build the model,PAT,RAJ,,,,,,,,,,,,,
+TAV-05,TAVERNIER1666,merchant,river,,M,A,,False,used to build the model,RAJ,DHK,,,,,,,,,,,,,
+TAV-06,TAVERNIER1665,merchant,river,,M,A,,False,used to build the model,PAT,DHK,,,,,,,,,,,,,
+TAV-07,TAVERNIER1666,merchant,river,1.463,M,A,14.0,True,,DHK,KSM,,,,,,9.6,0.0,1.456,dated day,8.8,0.0,1.588,dated day
+TAV-08,TAVERNIER1666,merchant,river,0.618,M,A,3.0,True,,KSM,HUG,,,,,,4.9,0.0,0.615,dated day,4.5,0.0,0.671,dated day
+TAV-09,TAVERNIER1666,merchant,river,0.172,M,A,3.0,True,,HUG,KSM,,,,,,17.6,0.0,0.171,dated day,16.1,0.0,0.186,dated day
+TAV-10,TAVERNIER1645,merchant,land,,M,A,,False,used to build the model,SUR,GOL,,,,,,,,,,,,,
+TAV-11,TAVERNIER1653,merchant,land,0.933,M,A,26.0,True,,SUR,GOL,,27.9,0.9,0.933,dated day,27.9,0.9,0.933,dated day,27.9,0.9,0.933,dated day
+TAV-12,TAVERNIER1665,merchant,land,,M,B,,False,used to build the model,SUR,AGR,,,,,,,,,,,,,
+TAV-13,TAVERNIER1665,courier,land,0.774,C,B,67.0,True,,ISF,AGR,,140.0,0.8,0.479,best month,140.0,0.8,0.479,best month,69.9,2.9,0.958,best month
+ABR-04,ABDALRAZZAQ1442,merchant,sea,3.037,T,B,65.0,True,,HNW,HRM,,28.0,1.0,2.32,best month,21.8,0.0,2.985,best month,21.7,0.0,2.991,best month
+ABR-05,ABDALRAZZAQ1442,merchant,land,,T,A,,False,no model origin or destination,,MNG,"VJN: nearest node BIJ 185 km, not used",,,,,,,,,,,,
+ABR-06,ABDALRAZZAQ1442,merchant,sea,,T,B,,False,no model origin or destination,,CLT,"KLH: nearest node MCT 130 km, not used",,,,,,,,,,,,
+WIT-02,WITHINGTON1614,merchant,land,1.593,M,A,13.0,True,,AHM,SUR,,9.8,0.2,1.331,dated day,9.8,0.2,1.331,dated day,8.3,0.4,1.568,dated day
+WIT-03,WITHINGTON1614,cart,land,0.818,M,A,37.0,True,,SUR,AGR,,41.5,1.7,0.891,dated day,41.5,1.7,0.891,dated day,45.3,1.3,0.817,dated day
+WIT-04,WITHINGTON1614,merchant,land,,M,A,,False,no model origin or destination,,,"PKR: nearest node AHM 239 km, not used; RDP: nearest node AHM 135 km, not used",,,,,,,,,,,,
+NIK-07,NIKITIN1469,merchant,any,2.202,M,B,6.0,True,,CHL,DAB,,3.1,0.0,1.958,"best month, all modes",3.1,0.0,1.958,"best month, all modes",2.9,0.0,2.083,"best month, all modes"
+NIK-08,NIKITIN1469,merchant,sea,1.968,M,B,25.0,True,,DAB,CLT,,21.6,2.0,1.156,best month,14.6,0.0,1.707,best month,13.5,0.0,1.851,best month
+NIK-09,NIKITIN1469,merchant,land,,M,B,,False,no model origin or destination,DAB,,,,,,,,,,,,,,
+NIK-10,NIKITIN1472,merchant,sea,1.133,M,B,9.0,True,,MCT,HRM,,8.6,0.0,1.04,best month,8.6,0.0,1.04,best month,8.0,0.0,1.124,best month
+NIK-11,NIKITIN1472,merchant,land,1.5,M,B,12.0,True,,LAR,SHZ,,8.0,0.0,1.5,best month,8.0,0.0,1.5,best month,8.0,0.0,1.5,best month
+NIK-12,NIKITIN1472,merchant,land,,M,B,,False,no model origin or destination,SHZ,,"ABQ: nearest node SHZ 183 km, not used",,,,,,,,,,,,
+NIK-13,NIKITIN1472,merchant,land,,M,B,,False,no model origin or destination,,,"ABQ: nearest node SHZ 183 km, not used; YZD: nearest node ISF 267 km, not used",,,,,,,,,,,,
+NIK-14,NIKITIN1472,merchant,land,,M,B,,False,no model origin or destination,,ISF,"YZD: nearest node ISF 267 km, not used",,,,,,,,,,,,
+NIK-15,NIKITIN1472,merchant,land,,M,B,,False,flagged in register,SHZ,ISF,,,,,,,,,,,,,
+SST-01,SANTOSTEFANO1494,merchant,land,,M,B,,False,no model origin or destination,,,,,,,,,,,,,,,
+SST-02,SANTOSTEFANO1494,merchant,sea,,M,B,,False,no model origin or destination,,MSW,,,,,,,,,,,,,
+SST-03,SANTOSTEFANO1494,merchant,sea,1.986,M,B,25.0,True,,MSW,ADN,,15.5,0.6,1.609,best month,14.0,0.0,1.789,best month,12.9,0.0,1.94,best month
+SST-04,SANTOSTEFANO1494,merchant,sea,1.201,M,B,35.0,True,,ADN,CLT,,29.4,0.0,1.19,best month,29.4,0.0,1.19,best month,29.4,0.0,1.192,best month
+SST-05,SANTOSTEFANO1494,merchant,sea,,M,B,,False,no model origin or destination,CLT,,,,,,,,,,,,,,
+SST-06,SANTOSTEFANO1494,merchant,sea,,M,B,,False,no model origin or destination,,,,,,,,,,,,,,,
+SST-07,SANTOSTEFANO1494,merchant,sea,,M,B,,False,no model origin or destination,,PEG,,,,,,,,,,,,,
+SST-08,SANTOSTEFANO1497,merchant,sea,,M,B,,False,no model origin or destination,PEG,,"PSI: nearest node ACH 207 km, not used",,,,,,,,,,,,
+SST-09,SANTOSTEFANO1497,merchant,sea,,M,B,,False,no model origin or destination,,MLE,"PSI: nearest node ACH 207 km, not used",,,,,,,,,,,,
+SST-10,SANTOSTEFANO1498,merchant,sea,2.807,M,B,60.0,True,,CMB,HRM,,23.1,0.1,2.595,best month,22.0,0.0,2.73,best month,21.6,0.0,2.781,best month
+BAB-01,BABUR932,army_full,land,1.393,A,A,22.0,True,,KBL,PSH,,8.4,0.0,2.631,dated day,8.4,0.0,2.631,dated day,14.6,0.0,1.51,dated day
+BAB-02,BABUR932,army_full,land,,A,A,,False,no model origin or destination,PSH,,,,,,,,,,,,,,
+BAB-03,BABUR932,army_full,land,,A,A,,False,no model origin or destination,,SLK,,,,,,,,,,,,,
+BAB-04,BABUR932,army_full,land,0.851,A,A,42.0,True,,KBL,SLK,,,,,,27.6,1.0,1.523,dated day,45.6,0.7,0.921,dated day
+BAB-05,BABUR932,army_full,land,,A,A,,False,no model origin or destination,DEL,DEL,PNP->DEL 86 km,,,,,,,,,,,,
+BAB-06,BABUR932,army_full,land,0.529,A,A,6.0,True,,DEL,AGR,,6.0,0.0,1.0,dated day,6.0,0.0,1.0,dated day,10.5,0.0,0.574,dated day
+BAB-07,BABUR934,army_full,land,1.972,A,A,43.0,True,,AGR,CHD,,12.2,0.3,3.526,dated day,14.2,0.3,3.023,dated day,24.8,0.6,1.733,dated day
+MAH-01,MAHUAN1433,merchant,sea,,N,B,,False,no model origin or destination,ACH,,"NIC: nearest node ACH 232 km, not used",,,,,,,,,,,,
+MAH-02,MAHUAN1433,merchant,sea,,N,B,,False,no model origin or destination,,GAL,"NIC: nearest node ACH 232 km, not used",,,,,,,,,,,,
+MAH-03,MAHUAN1433,merchant,sea,,N,B,,False,no model origin or destination,,GAL,"PSI: nearest node ACH 207 km, not used",,,,,,,,,,,,
+MAH-04,MAHUAN1433,merchant,sea,,N,B,,False,no model origin or destination,,MLE,"PSI: nearest node ACH 207 km, not used",,,,,,,,,,,,
+MAH-05,MAHUAN1433,merchant,sea,0.289,N,B,1.0,True,,QLN,COK,,3.6,0.0,0.278,best month,3.6,0.0,0.278,best month,3.4,0.0,0.297,best month
+MAH-06,MAHUAN1433,merchant,sea,0.867,N,C,3.0,True,,COK,CLT,,3.6,0.0,0.834,best month,3.6,0.0,0.834,best month,3.4,0.0,0.891,best month
+IBB-12,IBNBATTUTA1344,merchant,sea,0.654,T,B,9.0,True,,MLE,GAL,,14.6,0.0,0.615,best month,14.6,0.0,0.615,best month,13.5,0.0,0.667,best month
+IBB-13,IBNBATTUTA1346,merchant,sea,1.094,T,B,43.0,True,,MLE,CTG,,40.8,0.3,1.054,best month,39.5,0.0,1.089,best month,39.5,0.0,1.089,best month
+IBB-14,IBNBATTUTA1344,merchant,sea,,T,B,,False,no model origin or destination,,,,,,,,,,,,,,,
+MON-03,JESUITS1579,merchant,sea,0.977,R,B,8.0,True,,GOA,CHL,,10.1,0.3,0.795,dated day,8.7,0.0,0.918,dated day,8.2,0.0,0.978,dated day
+MON-04,JESUITS1579,merchant,land,0.613,R,B,2.0,True,,DAM,SUR,,3.8,0.0,0.533,dated day,3.8,0.0,0.533,dated day,3.1,0.0,0.644,dated day
+MON-05,JESUITS1579,merchant,land,0.862,R,A,35.0,True,,SUR,AGR,,39.7,1.7,0.882,dated day,39.7,1.7,0.882,dated day,38.8,2.0,0.903,dated day
+MON-06,JESUITS1579,merchant,land,,R,B,,False,no model origin or destination,SUR,,,,,,,,,,,,,,
+TIM-03,TIMUR1398,army_full,land,,A,B,,False,no model origin or destination,,MUL,TLM->MUL 82 km,,,,,,,,,,,,
+TIM-04,TIMUR1398,army_full,land,,A,B,,False,no model origin or destination,MUL,MUL,TLM->MUL 82 km,,,,,,,,,,,,
+TIM-05,TIMUR1398,army_full,land,,A,B,,False,no model origin or destination,,DEL,"BHT: nearest node LHR 223 km, not used; PNP->DEL 86 km",,,,,,,,,,,,
+TIM-06,TIMUR1398,army_full,land,,A,B,,False,no model origin or destination,DEL,DEL,PNP->DEL 86 km,,,,,,,,,,,,
+WIT-01,WITHINGTON1613,merchant,land,1.169,M,B,10.0,True,,SUR,AHM,,9.8,0.2,1.018,dated day,9.8,0.2,1.018,dated day,8.6,0.7,1.156,dated day
+KAF-04,KAFUR710,army_full,land,1.339,A,A,77.0,True,,DEL,AUR,,36.5,1.8,2.11,dated day,36.5,1.8,2.11,dated day,62.6,2.1,1.23,dated day
+KAF-05,KAFUR710,army_full,land,,A,A,,False,no model origin or destination,AUR,,"HLB: nearest node MNG 130 km, not used",,,,,,,,,,,,
+KAF-06,KAFUR710,army_full,land,,A,A,,False,flagged in register,,DEL,"MBR: nearest node TUT 125 km, not used",,,,,,,,,,,,
+KAF-07,KAFUR709,army_full,land,,A,A,,False,no model origin or destination,DEL,,"WGL: nearest node GOL 143 km, not used",,,,,,,,,,,,

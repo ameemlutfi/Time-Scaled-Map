@@ -1,0 +1,27 @@
+rule,departure_windows,source_id
+"R01 India to Gulf, NE monsoon",01 Oct-28 Feb (fair),TAV1676
+R02 Gulf to India,01 Mar-25 Apr (fair); 01 Sep-28 Feb (working),TAV1676;BAR1584;GUJ2024;BEA2019
+R03 India to Red Sea/Aden,25 Aug-15 Feb (fair),BAR1584;BEA2019
+R04 Red Sea/Aden to India,01 Mar-20 Apr (fair); 20 Jul-10 Sep (fair),BEA2019;BAR1584
+R05a Gulf to Arabia,01 Nov-15 Mar (fair),BAR1584;MODEL
+R05b Arabia to Gulf,01 Apr-20 May (working); 15 Aug-15 Oct (working),MODEL
+R06a India/Gulf to East Africa,01 Nov-28 Feb (fair),BAR1584
+R06b East Africa to India/Gulf,25 Mar-05 May (fair); 01 Aug-15 Sep (fair),BAR1584;MODEL
+R06c Arabia to East Africa,15 Oct-31 Mar (fair),MODEL
+R06d East Africa to Arabia,01 Apr-30 Sep (fair),MODEL
+R07 west to Bay/Straits,20 Mar-05 May (fair); 08 Aug-30 Sep (fair),BEA2019;BAR1584
+R08 Bay/Straits to west,01 Dec-01 Mar (reach); 01 Sep-25 Sep (reach),BAR1584
+R09 Bay west-to-east,15 Jan-15 Feb (fair); 01 Apr-20 Sep (fair),CTP;VGL2008;PRA
+R10 Bay east-to-west,15 Nov-22 Mar (fair),VGL2008;CTP;PRA
+R11a Bengal to Coromandel,15 Oct-31 Mar (fair),MODEL
+R11b Coromandel to Bengal,01 Mar-30 Sep (fair),MODEL
+R12 around Comorin,01 Jan-31 Dec (working),MODEL
+R12 short coastal,01 Jan-31 Dec (coastal),MODEL
+R13 same-coast,01 Jan-31 Dec (coastal),MODEL
+R15a into the Red Sea,01 Oct-15 May (working),MODEL
+R15b out of the Red Sea,01 Jan-31 Dec (fair),MODEL
+Port closure GJ,10 May-15 Aug (no departures or arrivals),BAR1584;GUJ2024
+Port closure SI,10 May-15 Aug (no departures or arrivals),BAR1584;GUJ2024
+Port closure KK,15 May-10 Aug (no departures or arrivals),BAR1584
+Port closure ML,15 May-10 Aug (no departures or arrivals),BAR1584
+Port closure CO,15 Oct-10 Dec (no departures or arrivals),CTP;MODEL

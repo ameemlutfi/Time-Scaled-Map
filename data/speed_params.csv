@@ -1,0 +1,30 @@
+parameter,value,unit,source_id
+sea speed fair,120.2,km/day,v1 120 km/day divided by fitted open sea scale 0.999; ATT2026 fit (n=20 of 109 fitting records; 90% interval 0.926 to 1.092); prior centred on v1
+sea speed reach,85.1,km/day,v1 85 km/day divided by fitted open sea scale 0.999; ATT2026 fit (n=20 of 109 fitting records; 90% interval 0.926 to 1.092); prior centred on v1
+sea speed working,60.1,km/day,v1 60 km/day divided by fitted open sea scale 0.999; ATT2026 fit (n=20 of 109 fitting records; 90% interval 0.926 to 1.092); prior centred on v1
+sea speed coastal,65.4,km/day,ATT2026 fit (n=35 of 109 fitting records; 90% interval 57.21 to 76.977); prior centred on v1
+sea handling per leg,0.99,days,ATT2026 fit (n=46 of 109 fitting records; 90% interval 0.879 to 1.093); prior centred on v1
+port access scale,1.03,x port_access_days in Nodes,ATT2026 fit (n=15 of 109 fitting records; 90% interval 0.981 to 1.13); prior centred on v1
+land plains rate,33.8,km/day,ATT2026 fit (n=25 of 109 fitting records; 90% interval 29.186 to 39.975); prior centred on v1
+land hill rate,22.0,km/day,ATT2026 fit (n=3 of 109 fitting records; 90% interval 20.624 to 23.801); prior centred on v1
+land mountain rate,18.8,km/day,ATT2026 fit (n=3 of 109 fitting records; 90% interval 16.0 to 26.255); prior centred on v1
+land desert rate,24.2,km/day,ATT2026 fit (n=6 of 109 fitting records; 90% interval 22.966 to 25.248); prior centred on v1
+land river_flat rate,30.0,km/day,MODEL
+land plains sinuosity,1.25,road km / straight km,MODEL
+land hill sinuosity,1.35,road km / straight km,MODEL
+land mountain sinuosity,1.5,road km / straight km,MODEL
+land desert sinuosity,1.3,road km / straight km,MODEL
+land river_flat sinuosity,1.3,road km / straight km,MODEL
+river indus_down,36.0,km/day,ANJ2010 (Bomford 1639 Lahore-Multan 11 d)
+river indus_up,26.0,km/day,ANJ2010 (Hamilton: Thatta-Lahore 6-7 weeks)
+river ganges_down,36.0,km/day,MODEL (set equal to Indus downstream)
+river ganges_up_factor,3.0,x,ANJ2010 (Portuguese frigates c.3x; Mundy c.5x)
+river scale,0.92,x,ATT2026 fit (n=4 of 109 fitting records; 90% interval 0.741 to 1.0); prior centred on v1
+chain scale,1.0,x attested chain days,attested chains used as given
+monsoon road penalty,1.48,"x, Jun 15-Sep 30, S Asia non-desert",ATT2026 fit (n=6 of 109 fitting records; 90% interval 1.446 to 1.503); prior centred on v1
+winter penalty Kandahar-Kabul-Peshawar,1.3,x Dec-Feb,MODEL
+profile merchant,1.0,x land leg time,base profile (=1): merchant with caravans or on merchant ships; attested chains define it
+profile cart,1.2,x land leg time,ATT2026 fit (n=18 of 109 fitting records; 90% interval 1.056 to 1.272); prior centred on v1
+profile army_full,1.74,x land leg time,ATT2026 fit (n=6 of 109 fitting records; 90% interval 1.261 to 2.235); prior centred on v1
+profile army_forced,0.42,x land leg time,ATT2026 fit (n=2 of 109 fitting records; 90% interval 0.295 to 1.0); prior centred on v1
+profile courier,0.49,x land leg time,ATT2026 fit (n=2 of 109 fitting records; 90% interval 0.192 to 1.0); prior centred on v1

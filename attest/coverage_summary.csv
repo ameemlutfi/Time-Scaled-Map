@@ -1,0 +1,36 @@
+measure,count
+Records,215
+category M (merchant),106
+category T (traveller),41
+category A (army),32
+category N (navigator / fleet),21
+category R (religious),13
+category C (courier),2
+grade A,86
+grade B,94
+grade C,31
+grade D,4
+verified V0,194
+verified V1,21
+verified V2,0
+12th century,0
+13th century,0
+14th century,27
+15th century,63
+16th century,41
+17th century,64
+18th century,5
+19th century,15
+outside 1150-1750 window (flagged),16
+"superseded, upper bound or flagged implausible",8
+comparable with model,122
+comparable and used in calibration,118
+land: n,67
+land: median ratio attested/model,1.15
+land: IQR,0.88 to 1.38
+sea: n,44
+sea: median ratio attested/model,0.95
+sea: IQR,0.63 to 1.31
+river: n,7
+river: median ratio attested/model,1.0
+river: IQR,0.83 to 1.13

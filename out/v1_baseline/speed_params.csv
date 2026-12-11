@@ -1,0 +1,22 @@
+parameter,value,unit,source_id
+sea speed fair,120.0,km/day,"MODEL; calibrated against TAV1676, BAR1584, PRA"
+sea speed reach,85.0,km/day,"MODEL; calibrated against TAV1676, BAR1584, PRA"
+sea speed working,60.0,km/day,"MODEL; calibrated against TAV1676, BAR1584, PRA"
+sea speed coastal,60.0,km/day,"MODEL; calibrated against TAV1676, BAR1584, PRA"
+sea handling per leg,1.0,days,MODEL
+land plains rate,28.0,km/day,MODEL; Agra-Surat 35-40 d (TAV1676) implies c. 29 km/day
+land hill rate,22.0,km/day,MODEL; Agra-Surat 35-40 d (TAV1676) implies c. 29 km/day
+land mountain rate,16.0,km/day,MODEL; Agra-Surat 35-40 d (TAV1676) implies c. 29 km/day
+land desert rate,24.0,km/day,MODEL; Agra-Surat 35-40 d (TAV1676) implies c. 29 km/day
+land river_flat rate,30.0,km/day,MODEL; Agra-Surat 35-40 d (TAV1676) implies c. 29 km/day
+land plains sinuosity,1.25,road km / straight km,MODEL
+land hill sinuosity,1.35,road km / straight km,MODEL
+land mountain sinuosity,1.5,road km / straight km,MODEL
+land desert sinuosity,1.3,road km / straight km,MODEL
+land river_flat sinuosity,1.3,road km / straight km,MODEL
+Indus downstream,36.0,km/day,ANJ2010 (Bomford 1639 Lahore-Multan 11 d)
+Indus upstream,26.0,km/day,ANJ2010 (Hamilton: Thatta-Lahore 6-7 weeks)
+Ganges upstream factor,3.0,x downstream,ANJ2010 (Portuguese frigates c.3x; Mundy c.5x)
+monsoon road penalty,1.5,"x, Jun 15-Sep 30, S Asia non-desert",TAV1676 (rains 3-4 months; rivers unfordable 6 weeks-2 months); MODEL
+Lahore-Kashmir closure,Dec 1-Mar 31,,MODEL
+Kandahar-Kabul-Peshawar winter,1.3,x Dec-Feb,MODEL

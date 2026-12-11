@@ -1,0 +1,74 @@
+n,date,pass,query_or_url,target_source,hits,records_added,note
+1,2026-12-03,6a locate,WebSearch: Ibn Battuta full text Lee 1829 OR Gibb,Ibn Battuta,"archive.org Gibb vols (PD mark), Wellcome Lee 1829, franpritchett Lee selections",0,Gibb fuller but long; Lee abridged via franpritchett used first
+2,2026-12-03,6a locate,WebSearch: India in the Fifteenth Century Major 1857,"Abd al-Razzaq, Conti, Nikitin, Santo Stefano",archive IA indiainfifteenth00majorich,0,
+3,2026-12-03,6a locate,WebSearch: Journal of the first voyage of Vasco da Gama Ravenstein,da Gama roteiro,Project Gutenberg #46440,0,
+4,2026-12-03,6a locate,WebSearch: Seydi Ali Reis Mirror of Countries Vambery,Seydi Ali Reis,Fordham sourcebook full text (Horne reprint of Vambery),0,
+5,2026-12-03,6a locate,WebSearch: Foster Early Travels in India 1583-1619,"Fitch, Mildenhall, Hawkins, Finch, Withington, Coryat, Terry",archive.org djvu txt earlytravelsinin00fostuoft,0,
+6,2026-12-03,6a extract,https://www.gutenberg.org/cache/epub/46440/pg46440.txt (0-100000),da Gama roteiro,outbound legs to Calicut,3,return voyage in next offset
+7,2026-12-03,6a extract,https://sourcebooks.web.fordham.edu/source/16CSidi1.asp,Seydi Ali Reis,34 legs listed,7,"rejected: 'Ahmedabad-Patna 5 days' (Patna = Patan, Gujarat; reader confusion), 'Mahmudabad-Ahmedabad 50 days' (context unclear). Kept clear named legs only"
+8,2026-12-03,6a extract,"franpritchett Ibn Battuta 03india, 06china, 08maldives, 10bengal",Ibn Battuta (Lee 1829),route statements,11,Lee abridgement has known numeric corruptions vs Gibb; flagged conflicts
+9,2026-12-03,6a extract,PG #46440 offset 100000,da Gama return,return legs,3,Anjediva-Somali coast 89 days: off-season crossing
+10,2026-12-03,6a extract,"archive Major 1857 djvu offsets 0,100000,300000","Abd al-Razzaq, Conti, Nikitin","Abd al-Razzaq partial (truncated), Conti full, Nikitin to Junnar",22,offset 200000 (rest of Abd al-Razzaq) and 400000 (Nikitin return) not yet read
+11,2026-12-03,6a extract,archive Foster Early Travels djvu offsets 0-500000,"Fitch, Mildenhall, Hawkins, Finch, Canning",many,28,"Finch daily coss itinerary could be coded stage by stage later; offsets 600000+ (Coryat, Terry) pending"
+12,2026-12-03,6b corridor/campaign,WebSearch: Malik Kafur campaign 1310 1311 dates,Khusrau via Lal 1950,Wikipedia campaign pages with dated stages,3,grade C until Khusrau checked; departure date from Delhi conflicts (17 Nov vs 19 Oct 1310)
+13,2026-12-03,6b corridor/campaign,WebSearch: Akbar 1573 Gujarat expedition eleven days,Akbarnama,secondary only,1,need Beveridge Akbarnama III for dates
+14,2026-12-03,6b corridor/campaign,WebSearch: Nadir Shah 1738 1739 itinerary,"Sarkar, Nadir Shah in India",dated stages Peshawar-Lahore-Karnal,2,
+15,2026-12-03,6a religious,WebSearch: Monserrate 1579 Goa Fatehpur dates,Monserrate Commentary; Bartoli,"Hosten note (JASB) with Goa-Surat 20 d, Surat-Fatehpur 43 d",2,Hoyland 1922 Commentary on archive.org for V1
+16,2026-12-03,6a religious,WebSearch: Bento de Goes 1602 1603 dates,"Yule Cathay IV (Jarric, Trigautius)",conflicting dates documented by Yule,2,
+17,2026-12-03,6b corridor/campaign,WebSearch: Timur 1398 itinerary,Zafarnama / Malfuzat,secondary dates,2,"campaign durations, not travel; grade D"
+18,2026-12-03,6a navigators,WebSearch: Ma Huan sailing days; then fetch en.wikipedia Ming_treasure_voyages,Xia Xiyang (7th voyage),fully dated 7th voyage itinerary,7,Ma Huan's own day counts not found online in PD translation (Mills 1970 is copyright); Rockhill 1915 T'oung Pao to try
+19,2026-12-03,6a merchants,https://depts.washington.edu/silkroad/texts/steel_crowther.html,Steel & Crowther 1615,daily dated journal Ajmer-Agra-Lahore-Multan-Kandahar-Farah-Isfahan,6,fills Multan-Kandahar gap; documents escort waits
+20,2026-12-03,6a navigators/armies,franpritchett Kerr vol06 ch1 s5,Albuquerque via Kerr,"Cochin-Malacca 1511, Goa-Hormuz, Goa-Aden 1513",3,year error in Kerr for Hormuz expedition
+21,2026-12-03,6b campaign,WebSearch: Hadim Suleiman Pasha 1538 dates,Ottoman Diu expedition,Aden-Diu dated; Estevao da Gama 1541 dated,4,
+22,2026-12-03,6a religious,WebSearch: Desideri 1714 1715 dates,Desideri/Freyre,Delhi-Lahore 17 d; Kashmir-Leh dated,2,
+23,2026-12-03,6a religious,WebSearch: Gulbadan Begum hajj dates,Akbarnama; Lal 2024,approximate durations only,2,Akbarnama III pp.569-70 for exact dates
+24,2026-12-03,6a merchants,WebSearch: Hovhannes Joughayetsi itinerary,Joughayetsi ledger,no dated legs online,0,needs Khachikian 1966 (JASB) - flag for library
+25,2026-12-03,6b corridor 1 Makran,WebSearch (extended): Makran Kech Gwadar caravan days 17th c,any,none in window,0,GAP CONFIRMED for 1150-1750; fallback to Pottinger 1810
+26,2026-12-03,6b corridor 1 Makran,WebSearch: Pottinger 1810 itinerary,Pottinger 1816 (QDL),route statements and dated stays,3,"outside window, flagged; Pottinger's dated daily stages Sonmiani-Kalat-Nushki-Kerman should be extracted from QDL pages next"
+27,2026-12-03,6b corridor 2 Red Sea/Yemen,WebSearch (extended): Mocha Sanaa days 17th c,Niebuhr; Anis al-Hujjaj,Niebuhr via Taylor; Safi ibn Vali month dates,2,Yemen interior still thin within window; try Jourdain 1609 and Middleton 1610 (Mocha-Sanaa marches)
+28,2026-12-03,6c snowball Geniza,WebSearch (extended): Geniza Aden India voyage duration; Margariti,Goitein & Friedman; Margariti 2007,season information only,0,durations require the India Book volumes (Brill 2008) - library task
+29,2026-12-03,6b corridor 5 Bay,WebSearch (extended): VOC Masulipatnam Pegu Arakan voyage days,Prakash; van Galen; Dijk,departure dates without arrivals,0,DAS covers only Europe-Asia; intra-Asian VOC dagregisters needed
+30,2026-12-03,6a traveller,WebSearch: Pyrard Maldives Chittagong,Pyrard (Gray & Bell),month's voyage Male-Chittagong,1,
+31,2026-12-03,6b corridor 2 Red Sea/Yemen,WebSearch: Jourdain 1609 journal; fetch distantreader uc2 text offsets 100000-300000,Journal of John Jourdain (Hakluyt 1905),dated daily stages Aden-Sana'a-Mocha,3,fills the Yemen interior gap within the window
+32,2026-12-03,6b corridor 1 Makran,WebSearch: Pottinger Christie dates 1810,Pottinger 1816; IOR/L/PS/9/67/3 abstract of routes,dated stays; route abstract exists in BL,0,daily stages need page-by-page QDL reading: follow-up
+33,2026-12-03,verify V1,8 independent re-reads (Gutenberg da Gama; Foster offsets 100000 and 400000; Steel & Crowther; Major offset 300000; Jourdain offset 300000; Fordham Seydi Ali; franpritchett Ibn Battuta),sample of 15 A/B records,all numbers matched,1,Seydi Ali 'Patna' resolved as Patan (Gujarat): added SAR-08. No numeric discrepancies found in the sample
+34,2026-12-03,2,WebFetch sanipanhwar Pottinger 1816 PDF offset 0,Pottinger 1816,13,POT-04..06,Bombay to Bela dated daily
+35,2026-12-03,2,WebFetch sanipanhwar Pottinger 1816 PDF offset 100000,Pottinger 1816,10,POT-07..09,Bela to Kalat with daily miles
+36,2026-12-03,2,WebFetch sanipanhwar Pottinger 1816 PDF offset 200000,Pottinger 1816,5,POT-10,Kalat stay and Kalat to Nushki; Christie leaves 22 Mar
+37,2026-12-03,2,WebFetch sanipanhwar Pottinger 1816 PDF offset 300000,Pottinger 1816,20,POT-11,Nushki to Kharan desert daily miles
+38,2026-12-03,2,WebFetch sanipanhwar Pottinger 1816 PDF offset 400000,Pottinger 1816,18,POT-11..15,"Bampur, Bazman, Regan, Bam, Kerman 3 May 1810"
+39,2026-12-03,2,WebFetch archive.org travelsofpetermu02mund djvu offset 100000,Mundy vol. II,22,,intro summary; dates reused for MUN-16
+40,2026-12-03,2,WebFetch archive.org travelsofpetermu02mund djvu offset 200000,Mundy vol. II,17,MUN-01,Surat to Navi daily
+41,2026-12-03,2,WebFetch archive.org travelsofpetermu02mund djvu offset 300000,Mundy vol. II,40,MUN-02..05,"Navi to Agra 1630/31, Agra to Koil 1631, Agra to Kora 1632"
+42,2026-12-03,2,WebFetch archive.org travelsofpetermu02mund djvu offset 400000,Mundy vol. II,24,MUN-06..08,Bindki to Sasaram Aug-Sep 1632
+43,2026-12-03,2,WebFetch archive.org travelsofpetermu02mund djvu offset 500000,Mundy vol. II,27,MUN-08..10,"Patna arrival 17 Sep, Patna departure 16 Nov 1632"
+44,2026-12-03,2,WebFetch archive.org travelsofpetermu02mund djvu offset 600000,Mundy vol. II,24,MUN-11..13,Mughal Sarai to Agra 22 Dec 1632
+45,2026-12-03,2,WebFetch archive.org travelsofpetermu02mund djvu offset 700000,Mundy vol. II,33,MUN-14,Agra to Ud Feb-Apr 1633
+46,2026-12-03,2,WebFetch archive.org travelsofpetermu02mund djvu offset 800000,Mundy vol. II,30,MUN-15..17,Sirohi to Ahmadabad to Surat 1633
+47,2026-12-03,2,WebFetch archive.org travelsinindia00tave djvu offset 200000,Tavernier vol I,4,TAV-12 (partial),"route statements Surat-Agra, coss tables"
+48,2026-12-03,2,WebFetch archive.org travelsinindia00tave djvu offset 300000,Tavernier vol I,10,"TAV-12, TAV-13","Surat-Agra 35-40 days, Isfahan-Agra 60-75 days"
+49,2026-12-03,2,WebFetch archive.org travelsinindia00tave djvu offset 400000,Tavernier vol I,45,TAV-01..11,"Agra-Patna-Dhaka 1665-66 dated daily; Surat-Golconda 1645, 1653"
+50,2026-12-03,2,WebFetch archive.org indiainfifteenth00majorich djvu offset 200000,Major 1857 Abd al-Razzaq,14,ABR-04..06,Honawar-Hormuz 65 days conflicts with Hijri dates
+51,2026-12-03,2,WebFetch archive.org earlytravelsinin00fostuoft djvu offset 600000,"Foster: Withington, Coryat intro",12,WIT-02..04,"Withington dated; Coryat only months; WIT-01 Surat-Ahmadabad 1613 ambiguous, held for V1"
+52,2026-12-03,2,WebFetch archive.org earlytravelsinin00fostuoft djvu offset 800000,"Foster: Terry, Coryat",8,none,Terry gives Surat-Mocha season (Mar-Sep round trip) only
+53,2026-12-03,2,WebFetch archive.org indiainfifteenth00majorich djvu offset 400000,"Major: Nikitin, Santo Stefano",50,"NIK-07..15, SST-01..10","SST-04 Aden-Calicut 10 days implausible, flagged"
+54,2026-12-03,2,WebSearch Rockhill 1915 T'oung Pao Ma Huan,Ma Huan sailing days,0,,"found Nilakanta Sastri, Foreign Notices of South India (archive.org PDF)"
+55,2026-12-03,2,WebFetch archive.org NilakantaSastriBooks Foreign Notices offset 0,Nilakanta Sastri 1939,0,,front matter only
+56,2026-12-03,2,WebFetch archive.org NilakantaSastri offset 600000,Ibn Battuta extracts,8,MAH-* (below),"Calicut-Maldives 10, Maldives-Ceylon 9, Maldives-Bengal 43; some duplicate IBB-05"
+57,2026-12-03,2,WebFetch archive.org NilakantaSastri offset 700000,"Ma Huan, Fei Xin via Rockhill and Phillips",6,MAH-01..06,
+58,2026-12-03,2,WebFetch en.wikipedia.org Ibn_Jubayr,Ibn Jubayr,3,,no Aidhab-Jeddah dates; Broadhurst not online; GAP
+59,2026-12-03,2,WebFetch www.gutenberg.org/ebooks/44608 Babur,Babur Gutenberg,0,,robots unreachable
+60,2026-12-03,2,"WebFetch archive.org baburnamainengli02babuuoft offsets 0,100000,200000,300000",Babur vol II,80,BAB-01..07,
+61,2026-12-03,2,WebFetch gutenberg.org Kerr vol VI (13225) html and txt,Kerr: Venetian officer on Suleiman Pasha 1538; Castro on Estevao da Gama 1541,0,,robots unreachable twice; retry next session: would upgrade OTT and EGA to A
+62,2026-12-03,2,WebFetch gutenberg.org/files/13225 (third try),Kerr vol VI,0,,robots unreachable; deferred
+63,2026-12-03,2,WebFetch archive.org commentaryoffath00monsuoft offset 0,Monserrate Commentary,14,MON-03..06,"MON-02 superseded, MON-01 conflict noted"
+64,2026-12-03,2,WebFetch altaica.ru Pelliot 1933 offset 0,Pelliot on Zheng He,4,,no Qianwen ji port dates; ZHE stays C; need Duyvendak 1938 or Mills 1970
+65,2026-12-03,2,WebSearch Elliot Dowson vol III archive,E&D vol III,1,,cu31924073036737
+66,2026-12-03,2,WebSearch Akbarnama Beveridge vol III archive,Akbarnama III,0,,nvli.in part PDFs only; AKB-02 upgrade deferred
+67,2026-12-03,2,"WebFetch archive.org cu31924073036737 djvu offsets 0,100000","E&D III: Wassaf, Khusrau",3,,Khaza'in al-Futuh march dates not in these chunks (Article XIV pp.67-92 lies beyond 200000); KAF upgrade deferred
+68,2026-12-03,2,"WebFetch archive.org cu31924073036737 djvu offsets 900000,1000000",E&D III: Malfuzat-i Timuri,30,TIM-03..06,
+69,2026-12-03,2,WebFetch archive.org cu31924073036737 djvu offset 200000,Khusrau Khaza'in al-Futuh,25,KAF-04..07,"KAF-01, KAF-03 superseded"
+70,2026-12-03,2,V1 WebFetch Major offset 200000,Abd al-Razzaq,3,ABR-04 V1,
+71,2026-12-03,2,V1 WebFetch Major offset 400000,Santo Stefano,3,"SST-04 corrected to 35, SST-10 V1",
+72,2026-12-03,2,V1 WebFetch Foster offset 600000,Withington,4,"WIT-01 added, WIT-02/03 V1",
+73,2026-12-03,2,scripts/compare_attest.py rerun,model comparison,115,,PROXY_KM 100; DETOUR exclusion added
